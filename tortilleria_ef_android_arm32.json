@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.11+12",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.11-12/TortilleriaEF_1.0.11-12_arm32.apk",
-  "sha256": "4286d308533202873f534eb7db62e8152eb8f8a3ddf06e76ecb060bdd8d9daad",
-  "firma": "EACABA36A39B593730735CB0CC0A7E918D6136EF5A7B0F4398F3AE90521FE48300BB07D64862D1FC51898C5C63E5B313B6C478AD30047C75406D469C4BD7B60D",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. IVA completo (tickets, cortes y reportes; la tasa del negocio de fábrica es 0 %) y sin barra de desplazamiento en pantalla táctil."
+  "version": "1.0.12+13",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.12-13/TortilleriaEF_1.0.12-13_arm32.apk",
+  "sha256": "847f422ffeab79bf3a23333124ec36a13ad6e16da42be6d463e3083e396004e0",
+  "firma": "2C2401C0BFB9B1F09BA459F472BCD376AD154FF1D56E7D0B2842DB0E465CEBEFC2FCC1149CC49A8FF595889111205A83A93B60E7BE4E6869C8B88B99CCAA7004",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
