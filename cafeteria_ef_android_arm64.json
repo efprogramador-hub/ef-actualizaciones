@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm64",
-  "version": "1.0.18+19",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.18-19/CafeteriaEF_1.0.18-19_arm64.apk",
-  "sha256": "c46fcf9ab15a937a70540b02b87a93831475b104be72d2ae5c3794bafb1c1dcb",
-  "firma": "DA5F84C1DABF3EE0F14B2D82B4B3240BAA2019F660975A6ADEAC7F2B10485768AEC9D375DE12771010BE4EFEBF9F02081AC101CDA8870F1479DF2D96F3DCC109",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.19+20",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.19-20/CafeteriaEF_1.0.19-20_arm64.apk",
+  "sha256": "068fe5fc9ad58baf5e5c483010d86197d4cc4d74f37662c2bbf5d5e9c6cf5a70",
+  "firma": "1CFF013D28D32AFD427B731D47678755E802FEB4E4FEC0A96FAAADA1DCC7D0564F67E6ACAA05474A3CE5779CEB751A8D1EB88FBD9B833BEB61D169743F221F03",
+  "notas": "CAJA 1.0.19: nueva sección VIGÍAS en Config → MESEROS. El Vigía es un programa pequeño que viaja con el mesero y cuenta cómo está cada tableta (semáforo verde, amarillo o rojo)."
 }
