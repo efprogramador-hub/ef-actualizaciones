@@ -1,8 +1,8 @@
 {
   "programa": "vigia_ef_android_arm32",
-  "version": "0.2.0+4",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/vigia_ef-android-v0.2.0-4/VigiaEF_0.2.0-4_arm32.apk",
-  "sha256": "f5293d53267226435075be24c91a260d3fff0c9fda57c944bf5e611272d17aef",
-  "firma": "D581394F5BCCF941FC7AC4F6A2CAF47BD80E6C912169D7A47C1AD2AAC65F80F71DECE25A22DCB1E8DBB26F7E2EFE119BAC03102861D498647517FCBF12B7DF0E",
-  "notas": "VIGÍA EF: se enlaza con la caja (QR o código), manda su reporte cada 15 minutos y se actualiza solo."
+  "version": "0.2.1+5",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/vigia_ef-android-v0.2.1-5/VigiaEF_0.2.1-5_arm32.apk",
+  "sha256": "79b865ebca460d291e2f1b5f3720a062629c3f43cf5f3da95881f41c3fc5a606",
+  "firma": "45D135E057C873A46BB90A3F97B5DC049F9725D1FD2C1A6F818EE5FB3B1D39B31380408FE2DF77E2F7DD6221835BA72BC3387F6B51E5F7AF77E46A49634FCE02",
+  "notas": "VIGÍA EF 0.2.1: igual que la 0.2.0 (prueba de la actualización automática)."
 }
