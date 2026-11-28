@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.14+15",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.14-15/BoutiqueEF_1.0.14-15_arm32.apk",
-  "sha256": "abfbfd0de4be1287a995ce5aa7c645940a2724382df803d28c251af15c33a695",
-  "firma": "C1D2728704825209FA7DC92E4AE1E171D69E449969701C6905D0BB3ABE0F3855B0A7A56B3C2C6F0D6ACC3842C81A9ECF9198A23ADC2E863A9D0A2A1A0E43CF06",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. IVA completo (tickets, cortes y reportes), impresoras apagables, lo que hay en el cajón al final de cada bloque del cuadre, y sin barra de desplazamiento en pantalla táctil."
+  "version": "1.0.15+16",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.15-16/BoutiqueEF_1.0.15-16_arm32.apk",
+  "sha256": "6d9765416eeade3049198e57b02f14a5b01862b0d6af0a7b1fd4db061d2d83f4",
+  "firma": "2BD0B6542BBBD4EF577DA4F79D0E2488A9592E8F193D6008E1BD79EC327D98D1D761D5F85EB1FEF417C5F3BD601CB735B05FAE20382D0803A8C4BDA52F60EC0B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
