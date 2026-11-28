@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm64",
-  "version": "1.0.17+18",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.17-18/CafeteriaEF_1.0.17-18_arm64.apk",
-  "sha256": "63cc9ab8124a1f6a26008db0b58fac308ec541df1536f46b80444069636d2df6",
-  "firma": "F269648B21343A09320A54642B401A65CD6FC9C90C144201729E6BF73E471C05CE5041924119C062D52794F2D62168F3D74643BA342EC73C3D54684EF830A805",
-  "notas": "Servicio de 10% (apagado de fábrica; se prende en Configuración → SERVICIO): se calcula en la cuenta, se cobra, entra al cuadre y a los cortes, y va a la propina del mesero con su concepto SERVICIO 10%."
+  "version": "1.0.18+19",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.18-19/CafeteriaEF_1.0.18-19_arm64.apk",
+  "sha256": "c46fcf9ab15a937a70540b02b87a93831475b104be72d2ae5c3794bafb1c1dcb",
+  "firma": "DA5F84C1DABF3EE0F14B2D82B4B3240BAA2019F660975A6ADEAC7F2B10485768AEC9D375DE12771010BE4EFEBF9F02081AC101CDA8870F1479DF2D96F3DCC109",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
