@@ -1,8 +1,8 @@
 {
   "programa": "vigia_ef_android_arm32",
-  "version": "0.2.1+5",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/vigia_ef-android-v0.2.1-5/VigiaEF_0.2.1-5_arm32.apk",
-  "sha256": "79b865ebca460d291e2f1b5f3720a062629c3f43cf5f3da95881f41c3fc5a606",
-  "firma": "45D135E057C873A46BB90A3F97B5DC049F9725D1FD2C1A6F818EE5FB3B1D39B31380408FE2DF77E2F7DD6221835BA72BC3387F6B51E5F7AF77E46A49634FCE02",
-  "notas": "VIGÍA EF 0.2.1: igual que la 0.2.0 (prueba de la actualización automática)."
+  "version": "0.2.2+6",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/vigia_ef-android-v0.2.2-6/VigiaEF_0.2.2-6_arm32.apk",
+  "sha256": "e11d112b326ddb8125014c01b1910a39de7263ddb2a0ab826c30f1e031e54bfc",
+  "firma": "B3FF92F82F74D8E5F0F3C078539660852706E2947A0B4E1A4723B78326CE8A4AFF7D80C9F943828D765712E996FAA7B9B75C93538025D69F3104B4598418530F",
+  "notas": "VIGÍA EF 0.2.2: arregla el cierre al escanear el QR y conserva los datos leídos."
 }
