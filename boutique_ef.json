@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.14+15",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.14-15/BoutiqueEF_1.0.14-15.zip",
-  "sha256": "5b18eed997af01b64392c82646eaa44440c492efeedb2c97914a7978e7ea5c8c",
-  "firma": "4E33435F3E603249F09412193ABF9B67225035861A5636C21ADFD13443A8E393DAA32DD7CFE943DE350D8BA414F2235155B2F003C94A513A5ED8BA7832FF5300",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. IVA completo (tickets, cortes y reportes), impresoras apagables, lo que hay en el cajón al final de cada bloque del cuadre, y sin barra de desplazamiento en pantalla táctil."
+  "version": "1.0.15+16",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.15-16/BoutiqueEF_1.0.15-16.zip",
+  "sha256": "86fe938349d967cc216be5d17c2e32c6e00a04d9d2fc3cbbed53ce719016fb3f",
+  "firma": "42543FD1F281A200559069BF2DC2CFCD53CFFA48E3620B9871DE331DC3214CAB91DC2B12A734CB7E4DD6B1789AFC693691B1B1D0E8E6A89334539C0371035701",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
