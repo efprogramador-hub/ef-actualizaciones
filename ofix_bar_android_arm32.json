@@ -1,8 +1,8 @@
 {
   "programa": "ofix_bar_android_arm32",
-  "version": "1.0.8+9",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-android-v1.0.8-9/OFIX_BAR_1.0.8-9_arm32.apk",
-  "sha256": "065da61e32b2cebcc8a9f45c3378200a20e4494c6f5234b445ec204dc6de2e84",
-  "firma": "EC855D74D7B741319921CBF9C7BB2F2EE91FF61F0C029BE095E5352233A5E057A11E78F28D12E36501E997E16ED2604C834E5A6628791701A87529D74EB2AD01",
-  "notas": "IVA completo: descuentos, por mesero impreso, OFIX por producto y mesero"
+  "version": "1.0.9+10",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-android-v1.0.9-10/OFIX_BAR_1.0.9-10_arm32.apk",
+  "sha256": "4b35c1676c8d7709a31d0bd384a79f81047279855b8ac23d13648d2b9b9a1fae",
+  "firma": "36B4D7068F6F0DF3EBB4B748BF2A2E552D776CF147886504104B6EB927264862D08437DA66920A2EFC9D9C18B1A001492C341363EA9126BBEC86B95F2AD9C508",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
