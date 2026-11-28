@@ -1,8 +1,8 @@
 {
   "programa": "ruta_tortilleria_ef_android_arm32",
-  "version": "1.0.3+4",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ruta_tortilleria_ef-android-v1.0.3-4/RutaTortilleriaEF_1.0.3-4_arm32.apk",
-  "sha256": "db2136ba521ab5665f4f6bffa3d1de54634014d1dd206e667ee019210fe1d0f9",
-  "firma": "2F4ADF33DAF762D113DC34CF6DBABC4A6DE1DE1E25C4B09C5F1B36652693176678DC55EAB0D31E38FBAFB2062E4C69C5AFD2E48D961B3C47C52CD2DEA2D0FA06",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin barra de desplazamiento en pantalla táctil."
+  "version": "1.0.4+5",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ruta_tortilleria_ef-android-v1.0.4-5/RutaTortilleriaEF_1.0.4-5_arm32.apk",
+  "sha256": "4a1fe4f46548b510e4108735a61eeb2a08b0c7808aad59b100787d9fffd8ce02",
+  "firma": "7C69F4C116298E61DAEC9127B92E881C717865AD06FDF75B7B5A02AF6A5F563184034FBD467EE933EEAB3A7AA659C319724BD48CD8D7B5C33C48B434F6C36E03",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
