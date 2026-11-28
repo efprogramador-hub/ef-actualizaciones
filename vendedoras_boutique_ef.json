@@ -1,8 +1,8 @@
 {
   "programa": "vendedoras_boutique_ef",
-  "version": "1.0.3+4",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/vendedoras_boutique_ef-v1.0.3-4/VendedorasEF_1.0.3-4.zip",
-  "sha256": "798e1f1a1a13e61a25419ed22b86864f31b5209ff4d5a7f2d82cfde1adc0ab07",
-  "firma": "E1F583D45F41C1AAD1A20314EAB4499F56A11B72DC0894B0325303E4A05AA3C73141587359512C786AA329E25D1A9A215E6B8F2484BA26CFA9430DA3305BAD0B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin barra de desplazamiento en pantalla táctil."
+  "version": "1.0.4+5",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/vendedoras_boutique_ef-v1.0.4-5/VendedorasEF_1.0.4-5.zip",
+  "sha256": "4a1131692b17ad749f5190a7a29d392cb4f0505d5738b9cbe176a11c17ef88e4",
+  "firma": "8E3FC5010DC3C1B723C625BC61EF2EBF3977C45CA1B654B30B130F25217A08A83E2801E34D6C010FA73E5D269CF5EF0CC3B8EB6C661262F284143D2BC1F66403",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet. Ahora se llama Piso EF."
 }
