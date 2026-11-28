@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.25+26",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.25-26/RestauranteBarEF_1.0.25-26_arm64.apk",
-  "sha256": "28ae166077bc1b5c8c93e40afcf6d7260a216af1587514d8f99c6050c2772068",
-  "firma": "303EDBCA7EA9142D0DCED0060A299BFA1D444B5181054F7C8D005D4B4901B3CC48D86E088D46BA6802ED14305F92DA6F4C2BC6135C45D3B49B6E1F39B44F3609",
-  "notas": "Propinas: la columna MÉTODO pasa a CONCEPTO (SERVICIO 10% / PROPINA 15% / PROPINA 20%), en la ventana de entregar, el recibo, la pestaña PROPINAS y el Excel."
+  "version": "1.0.26+27",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.26-27/RestauranteBarEF_1.0.26-27_arm64.apk",
+  "sha256": "7d49f179612a8e9002f84783868ab4537ea70925b00b264ae6e00c4919478279",
+  "firma": "8F037124D2296ED0C34F2FE5545C9BD972A4F10589BF5A1853C5A11C022DC370FC1FE24F5E0A34263A42C0BB49F2007D1C6649D6DC85AD9D33EEC471E1F7E203",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
