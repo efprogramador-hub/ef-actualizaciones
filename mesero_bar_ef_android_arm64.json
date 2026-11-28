@@ -1,8 +1,8 @@
 {
   "programa": "mesero_bar_ef_android_arm64",
-  "version": "1.0.7+8",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_bar_ef-android-v1.0.7-8/MeseroBarEF_1.0.7-8_arm64.apk",
-  "sha256": "6e0f23d707994061768d4cfd39ec5286e0972c646796039c1297c72a25474859",
-  "firma": "0DF8D7CF418CC225CF009044A0323D73F25AC66EF0401B7F5B15AE88FC9B949888AE421002B91B55AB07F2A0BE6DF264471FFBA72346DED0C0F942A548FC5F01",
-  "notas": "Sin barra de desplazamiento en pantalla táctil; mesas en tablet acostada (4 columnas) y de pie (3); IVA sin líneas repetidas"
+  "version": "1.0.8+9",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_bar_ef-android-v1.0.8-9/MeseroBarEF_1.0.8-9_arm64.apk",
+  "sha256": "2613a5822bd1a181bef91c88831d3f6741e8f0de52982d726801d6e05a723fe0",
+  "firma": "9D88BE6A6134FC328A7E07F3D1758AEBA3D1DCD8F0A5A6D9D2E42929ECF3A95B7B0CB0679410D6F5D98E684E334513CBAFF8B297BE6C8BAF522A1AE1DFEDD30D",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
