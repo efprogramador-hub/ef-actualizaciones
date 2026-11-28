@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.25+26",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.25-26/RestauranteBarEF_1.0.25-26.zip",
-  "sha256": "71ae927e60f2a56bee5987b48f74621f3515ec6815a712b94db6005eb4c690e1",
-  "firma": "9AC8CCE7E6F32F662D928A2D6EA3F7ED8276F263F89786C4DDFAB73396A9176778E67F3867B8A9ECFB686497356DDFE74E41852BD24FC790DC09F41DD046C201",
-  "notas": "Propinas: la columna MÉTODO pasa a CONCEPTO (SERVICIO 10% / PROPINA 15% / PROPINA 20%), en la ventana de entregar, el recibo, la pestaña PROPINAS y el Excel."
+  "version": "1.0.26+27",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.26-27/RestauranteBarEF_1.0.26-27.zip",
+  "sha256": "27f1069e3a82705e5d91bf68c5b07bd7f9e6383925f1fed97c9a513976654dd4",
+  "firma": "76F799D174D1715A02F9518F264FC5E9EF7A1E58C8952CE56CCDFF3CBDBAEF7621A866DFA94B714A253F7A87088E21D11AFB35257264F600300E6B057421410B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
