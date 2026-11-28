@@ -1,8 +1,8 @@
 {
   "programa": "ofix_bar",
-  "version": "1.0.8+9",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.8-9/OFIX_BAR_1.0.8-9.zip",
-  "sha256": "46d2379a673e5ac1136f62c057ef5942227da1ddc6e1c8bfae320c71a387333d",
-  "firma": "980E48EF17BAC4E35B15836EB52AEA3FE4218FD2FCC8E2B3A7C72BA05C06CF3A47BE4B4903A69D649E0C97D2E0BF0D3E57D7F3837E63079966C08B78A135DB0C",
-  "notas": "IVA completo: descuentos, por mesero impreso, OFIX por producto y mesero"
+  "version": "1.0.9+10",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.9-10/OFIX_BAR_1.0.9-10.zip",
+  "sha256": "85cb4bd72c52da89a8a92c88b90c0b272ab91a96828704d881b2f4abee8ef9ef",
+  "firma": "39763124DB40C6D5D5098A20B5783A50448E02C97C1DF23C22C495FA75AA46E2B2708219E6734FD583B1DAF9423C9450D6B5FFA756BD73E97AF02EA1381A3C08",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
