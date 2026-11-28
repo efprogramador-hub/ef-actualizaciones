@@ -1,8 +1,8 @@
 {
   "programa": "ofix_masa",
-  "version": "1.0.5+6",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-v1.0.5-6/OFIX_MASA_1.0.5-6.zip",
-  "sha256": "6379d9e562b0e617b1249a0fa2eb053f5267fde3b9eca4b03acaae5b3e569d18",
-  "firma": "FC131C03139979245EBEA6FA5FEDFEA7E9F24F27A607C7FC38A82E484BBF1059FB1578E490287C5AD0D8A9922EFC59D744A7AE259F2EB309429CCD15E476AE06",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Muestra el IVA (resumen y por producto) y sin barra de desplazamiento en pantalla táctil."
+  "version": "1.0.6+7",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-v1.0.6-7/OFIX_MASA_1.0.6-7.zip",
+  "sha256": "aca3e88587ebf35cc9d947addcc69950888a845424ad326de24b35dc63c90f1a",
+  "firma": "8A68624658083EC04FC5643B22A21D904A83386E6EC95E7D7953C1CE4196D225D6863113137AB4BA0DAA5C672C54C42865E53803184E02BAEB0BC384C9C4E308",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
