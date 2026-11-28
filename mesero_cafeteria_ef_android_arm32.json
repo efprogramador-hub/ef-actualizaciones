@@ -1,8 +1,8 @@
 {
   "programa": "mesero_cafeteria_ef_android_arm32",
-  "version": "1.0.4+5",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_cafeteria_ef-android-v1.0.4-5/MeseroEF_1.0.4-5_arm32.apk",
-  "sha256": "74c7fb30b150a63eac5c1480dc7a4dbce75f2af0a9826a5b77704df3dd3079a2",
-  "firma": "5729DBC4607F12482F69EBE3A8FE79AA4C088CC4A929F9E9E2EC1F4D9AB6B403C3A76699D871FFD48E4AF5A38748FD9C4D9C3F3DA33FC471934D847CC4020507",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Versión recompilada."
+  "version": "1.0.5+6",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_cafeteria_ef-android-v1.0.5-6/MeseroEF_1.0.5-6_arm32.apk",
+  "sha256": "a8cb3ed60adcc4cc2355042fea030c3d762c6ddf5fb34b40d648925d3f361221",
+  "firma": "301C8B43D5F54EABDAD0E36A2E235E8B0B302BB7D34FA5F01C88553DBCCDE7F66B50C623B8EDB663FC27AD77A29DBC54A5DF6271D78E05B9AA691928D270800C",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
