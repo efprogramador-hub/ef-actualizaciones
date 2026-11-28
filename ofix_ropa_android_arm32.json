@@ -1,8 +1,8 @@
 {
   "programa": "ofix_ropa_android_arm32",
-  "version": "1.0.6+7",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.6-7/OFIX_ROPA_1.0.6-7_arm32.apk",
-  "sha256": "dd77018019e6ae40dbfa453823493d7760a59c86846122fe8af922a1d424cb3a",
-  "firma": "C4098D205A40D77F3EA708643A1F26031C9F5634ACCB8D6735B5953CDA90C5FE5A8F7F3F3CA18A1F04EAAF67C4FA02603874368BAB227A0F8BE5456D3FB80809",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Muestra el IVA (resumen, por producto y por vendedor) y sin barra de desplazamiento en pantalla táctil."
+  "version": "1.0.7+8",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.7-8/OFIX_ROPA_1.0.7-8_arm32.apk",
+  "sha256": "d1c0bc053916c2379ac00276edf8d7621e177576e33ba296fee33109c192a27a",
+  "firma": "E0374D61B89459CF07EA8E582D99BD9F2173C8381C26B38BD9980FB944D3392728ADEF24B9442AFA4C554894C8F93B721C7A693B4059D70271FD28DA3DA5B705",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
