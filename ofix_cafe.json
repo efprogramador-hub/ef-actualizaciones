@@ -1,8 +1,8 @@
 {
   "programa": "ofix_cafe",
-  "version": "1.0.7+8",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-v1.0.7-8/OFIX_CAFE_1.0.7-8.zip",
-  "sha256": "4dbdc3fc075a7b04881074a3883b53b4f8a1ad5b0296ae5f90aa0a4b5e0e19bd",
-  "firma": "BA62DC9E599D8B62DF61B3D460E5E292CAC05052D85A2071C0AC916609AFD79DD526654428FE675440B40F643790EDF1A75478E165B0BC59AFF4BB61BCEF5D0B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Muestra el IVA (resumen, por producto y por mesero) y sin barra de desplazamiento en pantalla táctil."
+  "version": "1.0.8+9",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-v1.0.8-9/OFIX_CAFE_1.0.8-9.zip",
+  "sha256": "2693f47f7c9f69982585e81bf12e987cad078c77e93b28e3929a081798091503",
+  "firma": "4125CFB84AC5BE89EFE28B79C683FF566F2BA7EE63819E2B74BEFB8EBB7D1CB776E6D94616727B9E9D724C386B9BE96ABC01D86C3BD496ABBCC9EE04F3005109",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
 }
