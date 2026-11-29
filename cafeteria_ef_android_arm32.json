@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.23+24",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.23-24/CafeteriaEF_1.0.23-24_arm32.apk",
-  "sha256": "a90be047e1adce803cfca1a662bf50e76e8df2b67cc89041806cbdb9de157d5f",
-  "firma": "A1F8239B7C26000AF6931C55A9ADEA25357EEC0B9A031642EF7011222449A4399FC9D83E22861370EF4B99FC916E288EAD3A56E71B1CFEADE67FB893B32AE704",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
+  "version": "1.0.24+25",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.24-25/CafeteriaEF_1.0.24-25_arm32.apk",
+  "sha256": "bba0775a7658e5b8d7a6879635bc0d80f2065aab1391a7d978d3033fd7255a55",
+  "firma": "0D21F7A825C3EE86F231C85FE92210D3977CA8222E007917EF85799537EBB2B0568E37F1DDF8DB4FF99133F09BE4AB3FAA29EE57C8055BA6F6ACB5CE134FEE04",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
 }
