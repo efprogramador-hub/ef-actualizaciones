@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.14+15",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.14-15/TortilleriaEF_1.0.14-15.zip",
-  "sha256": "ccbfc6bd91d9b56197ecf33d84612c2a3bd13ba17cf4c2af0442ccf17cbdb530",
-  "firma": "2B89EF3FE6CE94B76BCF7D8A73C35CFB411DF99AB31757A2B3CE960623E7E5F6B4551B098BB875E9FE8EBD51488E2C541AEA3BBFE0ED99B919074D8AB083770E",
-  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
+  "version": "1.0.15+16",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.15-16/TortilleriaEF_1.0.15-16.zip",
+  "sha256": "eff82be2ae4a443e82a9a3ec27eabf4fde345412875baec66693a0ae7172dd8e",
+  "firma": "7A7305F5C2972142F62D898CDE15B63BED0FC0112116C562B9F5459407C84FE259EF2DE126D7251B07F150671F85DCA70490F633B8995FC73D0CD36E8626C609",
+  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
 }
