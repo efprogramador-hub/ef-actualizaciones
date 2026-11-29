@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.27+28",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.27-28/RestauranteBarEF_1.0.27-28_arm64.apk",
-  "sha256": "ec54938d51a387a6810206b61d94e5dad3cbbaff701b4d8bdb92812c0fc97642",
-  "firma": "E177D0A1524530017AEFF630571230D061FD979B2BAFD737B41CB204C9136A123E13A3B96BBC087DDB15F5BBFD7E3CC8D004DE3D4981F3925CE4B9BBDD839B0B",
-  "notas": "CAJA: nueva sección VIGÍAS en Config. El Vigía es un programa pequeño que viaja con la app de cada tableta y cuenta cómo está el equipo (semáforo verde, amarillo o rojo)."
+  "version": "1.0.28+29",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.28-29/RestauranteBarEF_1.0.28-29_arm64.apk",
+  "sha256": "b4fbb2f3eebb21087874c661f47e9274728410ae60d8d0a594fc05abeed7bed7",
+  "firma": "30BDE48693C13122BC6C8A61B60738EA0EA7E7794811725782928D04C088C9B272B0F2BFFD0CEFF35FF0EFA5C7580300CF88B9256F35BCB992260C5A8B43F307",
+  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
 }
