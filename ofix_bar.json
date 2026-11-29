@@ -1,8 +1,8 @@
 {
   "programa": "ofix_bar",
-  "version": "1.0.9+10",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.9-10/OFIX_BAR_1.0.9-10.zip",
-  "sha256": "85cb4bd72c52da89a8a92c88b90c0b272ab91a96828704d881b2f4abee8ef9ef",
-  "firma": "39763124DB40C6D5D5098A20B5783A50448E02C97C1DF23C22C495FA75AA46E2B2708219E6734FD583B1DAF9423C9450D6B5FFA756BD73E97AF02EA1381A3C08",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.10+11",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.10-11/OFIX_BAR_1.0.10-11.zip",
+  "sha256": "19075669a8092eb585004c07b18b5e14bf55b83ba5c1bc372eac77fc195b6877",
+  "firma": "9B9AA698F648868057AEF9CF70BA93993501EA49C07EC6F9CD49B3A3EF8659852676AC577DADC5EBF2D01B9833582A747F945006E049959025A79B00FB0ED807",
+  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
 }
