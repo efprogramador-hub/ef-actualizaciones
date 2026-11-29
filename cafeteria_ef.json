@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.20+21",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.20-21/CafeteriaEF_1.0.20-21.zip",
-  "sha256": "23ca06b3e240d7eb4b7c1d585b899f4e6fc15e9afbc8b498720492b876807dad",
-  "firma": "3B7017E26AFDF7CF57C3C12C83DFFD042FFF1DC9F89BAFDCB333D8CB655011D40D7A9A5CC64BF34621A75FB6E556C35DEBFB287DA6A73A2A6F64DFB21E9A430C",
-  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
+  "version": "1.0.21+22",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.21-22/CafeteriaEF_1.0.21-22.zip",
+  "sha256": "cd9e8a4b98bd177428c77b5fc6163387ca02da3fb8e341fb892c6ebe9f0b102a",
+  "firma": "F6618906F667578775D064942FEB8C7D15613FE4F77F9DF67C973306973043C0E00E4166ADB681A3DE5BBF4183BE94485B81E24A745C47ACC5DB96F41FA34804",
+  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
 }
