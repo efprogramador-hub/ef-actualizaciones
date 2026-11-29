@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.31+32",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.31-32/RestauranteBarEF_1.0.31-32_arm64.apk",
-  "sha256": "457bec96a629343122e2c5e0153e4f8ae74a9f0774e2fffd9b9eb1deac1eb4be",
-  "firma": "CD897181CD1CC278F2196BDC5B396ADFFA68DD03C8CDB511903FCA11C53B8BAFF30531D206C79EB92DC8AEFEA8C19E311B6BB6BCAC8B1AE13D72C5D771904706",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
+  "version": "1.0.32+33",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.32-33/RestauranteBarEF_1.0.32-33_arm64.apk",
+  "sha256": "aeeff4240acb8a19b1e6feb53035ebdbf99e2bcd9ddb5b452346b891b44cab68",
+  "firma": "6A04BDEBE73E740E88F9609CF5F59AD00F2789F5FC49C24EC15D591E8C7A7A908F45C4A77B2E78DDD5B9EBE841FE593D36D352CF5099543006FD2889DD70F705",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
 }
