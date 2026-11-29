@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.28+29",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.28-29/RestauranteBarEF_1.0.28-29.zip",
-  "sha256": "8554d7c40cd11de35af1d1f511ee9dea39ba34c409533b17c197577c7d7f34d2",
-  "firma": "17E687B8582E00690BC0B71D072EFA27A445FA6C7FDA5EEA2FF0309B2E15CB39E2C9030FF4CC1143430A02B1BEFD9F09169D65196D8302EF3019BF520111460D",
-  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
+  "version": "1.0.29+30",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.29-30/RestauranteBarEF_1.0.29-30.zip",
+  "sha256": "dbd55f494e2f986c8ab209e48e313ec6e4938ba738c55f72daa6f7457085dcfa",
+  "firma": "6C7501D950C4D7CE6AA37741296FD3FA54B8F149F77C363F8E323FA1703DEC3AC65AAB17D30D3DC197EC84135E96C52E14441276AF358501E329BD0FBAE3AA09",
+  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
 }
