@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.15+16",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.15-16/TortilleriaEF_1.0.15-16_arm32.apk",
-  "sha256": "891db6e2af4d6ec2a9c90346a07922285cee9b3af3ad81a844de8eb4e6f58705",
-  "firma": "D1505244A2122B7165ECCDFC8440856B7B8881347AFEFBF3BB7811415907F92902D56CB184E9BF4274B15698673186F196164CFDDC84894A89F22E68DB7EE502",
-  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
+  "version": "1.0.16+17",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.16-17/TortilleriaEF_1.0.16-17_arm32.apk",
+  "sha256": "1320342c52955cb5634362de2b982f69802f1d7a7be7c197c30f5fb12cfcea4d",
+  "firma": "B3D69E837FB233FD4410B75C917F8694137D3A8942586E0789168D9F14DED24A82F8A680345596158CB44E26EEFC19FC58144408777A074E385A19DA6CF0F70E",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva sección VISITA DEL TÉCNICO en Configuración: el técnico anota qué encontró y qué hizo, y la nota llega a Empresa EF y queda en el historial de este cliente."
 }
