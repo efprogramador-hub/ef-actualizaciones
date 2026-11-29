@@ -1,8 +1,8 @@
 {
   "programa": "ofix_masa_android_arm64",
-  "version": "1.0.6+7",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.6-7/OFIX_MASA_1.0.6-7_arm64.apk",
-  "sha256": "bf538b79e6bc1589fc32d892ee6f47aa69667a32145deff993596cd652720beb",
-  "firma": "E2412B876CCDD14ECB0AB1A4A64B99086F0EB990FC520FA5B3E5F02819B4B571CED1422EB9E4633BDC07F3CB888385C3B826C8FC48F2A5FAFFD9D94911A67002",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.7+8",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.7-8/OFIX_MASA_1.0.7-8_arm64.apk",
+  "sha256": "9769ef76938e0e56530f26f4f9a5f5af6f312e292aa7f9bc664b3e87979bfeb9",
+  "firma": "501599FD9CF5F89EBF576C78291682CEF7611A1C4F52EC2FEB8EDE15A0122DF598BDA8E8B1C9E42563EF6DDFAF88B58DFE76745F140C8F9E048978F59EBF970F",
+  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
 }
