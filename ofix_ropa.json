@@ -1,8 +1,8 @@
 {
   "programa": "ofix_ropa",
-  "version": "1.0.7+8",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-v1.0.7-8/OFIX_ROPA_1.0.7-8.zip",
-  "sha256": "2592861a70f6b076521503d70965a3f0a2ce15f4b966bac7f37146eecebd346e",
-  "firma": "E4DBD2C0F0AE74E556446550347E4DB610A0F01C4C3ED4389FF8FBAB0B271E954FEB700A1BE6DB02B208C3FA8348C09E4C39760F92D4F799F9140136B6CA090F",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.8+9",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-v1.0.8-9/OFIX_ROPA_1.0.8-9.zip",
+  "sha256": "2191d746a309eebbee1b793e202bdf3f017ae1808b65498351cb2eb284e44e4e",
+  "firma": "A16F3798A8AFA27743FBAB7E998DC8CF898AD63BA511CFDCD5FDAB82541547E1AFE5956B7D0D41EA175C1DDE55C11F4820198168519D571A1FA438F125B4CD0C",
+  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
 }
