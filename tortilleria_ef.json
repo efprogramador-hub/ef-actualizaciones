@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.13+14",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.13-14/TortilleriaEF_1.0.13-14.zip",
-  "sha256": "fa399a4cb4d8ad6e3136cad1c37e6e858d8605f31186f2195c971e6e711139d5",
-  "firma": "632DC34D51DE5A5B48C74B023A138FC494CD5D619243E4ED1547474E6C815F55B6D957ABE09635CECABBDCEDA95A68CF85C1581BFFCB5D60408C7972FA9AB30E",
-  "notas": "CAJA: nueva sección VIGÍAS en Config. El Vigía es un programa pequeño que viaja con la app de cada tableta y cuenta cómo está el equipo (semáforo verde, amarillo o rojo)."
+  "version": "1.0.14+15",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.14-15/TortilleriaEF_1.0.14-15.zip",
+  "sha256": "ccbfc6bd91d9b56197ecf33d84612c2a3bd13ba17cf4c2af0442ccf17cbdb530",
+  "firma": "2B89EF3FE6CE94B76BCF7D8A73C35CFB411DF99AB31757A2B3CE960623E7E5F6B4551B098BB875E9FE8EBD51488E2C541AEA3BBFE0ED99B919074D8AB083770E",
+  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
 }
