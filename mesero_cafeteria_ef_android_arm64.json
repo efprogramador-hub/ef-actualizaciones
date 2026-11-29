@@ -1,8 +1,8 @@
 {
   "programa": "mesero_cafeteria_ef_android_arm64",
-  "version": "1.0.5+6",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_cafeteria_ef-android-v1.0.5-6/MeseroEF_1.0.5-6_arm64.apk",
-  "sha256": "05849268085d1ec6a0a57f45d86ea95a101f6a59d423e2441a8ae01ca5ff0119",
-  "firma": "98430B56BDC76F66EAD65F6B8215BF6F3C8B81151FC5BB191508D8CBAD54EE7B2998B940E7FBD98821819609007C36169143771EC15766A814CD7F135760F601",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.6+7",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_cafeteria_ef-android-v1.0.6-7/MeseroEF_1.0.6-7_arm64.apk",
+  "sha256": "c480cd1cbb6cb86aa9a240ab132864413d3bd194c636a26b8046680565579869",
+  "firma": "D94B3D88974057F536EC88192073391F179C0E5929A7727769E789A2F46ACFE9B0AD05B80AE0D5163D3D700266B5BE697718A898AA700B15F8B9776A4C1DCD09",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. MESERO: cada mesa se ve como tarjeta tipo ticket con lo que lleva y su total (Cafetería). En el bar, la cuenta ya no dice servicio: muestra el total que lo incluye, igual que el ticket del cliente. CAJA CAFETERÍA: manda al Mesero los renglones de cada mesa."
 }
