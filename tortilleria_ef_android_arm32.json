@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.16+17",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.16-17/TortilleriaEF_1.0.16-17_arm32.apk",
-  "sha256": "1320342c52955cb5634362de2b982f69802f1d7a7be7c197c30f5fb12cfcea4d",
-  "firma": "B3D69E837FB233FD4410B75C917F8694137D3A8942586E0789168D9F14DED24A82F8A680345596158CB44E26EEFC19FC58144408777A074E385A19DA6CF0F70E",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva sección VISITA DEL TÉCNICO en Configuración: el técnico anota qué encontró y qué hizo, y la nota llega a Empresa EF y queda en el historial de este cliente."
+  "version": "1.0.17+18",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.17-18/TortilleriaEF_1.0.17-18_arm32.apk",
+  "sha256": "e668b637952be487a3643699f83b04eeacdd1eb72b186cc76c7f449d9ac80ac1",
+  "firma": "EA4C47791E8D84CA6F4BDF93F031364046DABA7F2E8E57CC11048E444E1FB92FE981095F154FAA8962F16A30112AB6D748795CF7A5D65618251878E57B69750B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
 }
