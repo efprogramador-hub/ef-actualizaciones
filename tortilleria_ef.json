@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.17+18",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.17-18/TortilleriaEF_1.0.17-18.zip",
-  "sha256": "960c799ba185e5db0f8a0695f18510f2fb2406ba9d2cf7386dc4336c7ff90056",
-  "firma": "39A202918B0381EAF80F741CD16B0C2A953A35C2EEB5AE4311EE590DC3494924F0249627217072EDAEF5361A97B557AD9526C8E0297098254787F333220BAC09",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
+  "version": "1.0.18+19",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.18-19/TortilleriaEF_1.0.18-19.zip",
+  "sha256": "04af64385a21530ea527b390a743179106758eed4530ddd818cf9fc00d25f5c1",
+  "firma": "1D714E719EC24A31C81866B63543A5A57148274DBFD26C6C2A11A6CBDDC39912EA6DBDB49211FAD388A63DD2C55F6058EDF75204D25488942B0FE9F4956E7808",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
 }
