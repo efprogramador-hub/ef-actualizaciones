@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm32",
-  "version": "1.0.30+31",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.30-31/RestauranteBarEF_1.0.30-31_arm32.apk",
-  "sha256": "ece9931ac6ed972830bdf9b9fed7139baeed54c10079c640a27169c95f51b6c0",
-  "firma": "344B7A27529AD4F5B0D6F648D955C1943853F030ACCD5CC78EE15E83C1623EF450BF99957DD898C419B16F67D751AE2BE66C05557505D5E2832C478D91111904",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva sección VISITA DEL TÉCNICO en Configuración: el técnico anota qué encontró y qué hizo, y la nota llega a Empresa EF y queda en el historial de este cliente."
+  "version": "1.0.31+32",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.31-32/RestauranteBarEF_1.0.31-32_arm32.apk",
+  "sha256": "237d104ce03f4ab927c586cc406258baced92810b014c3b000f5fcb3f5d2f102",
+  "firma": "AAB498454866C1D373AD3CDFFCC216769E597293D18FD4E9C1B074B938F8DA6710A33E692EFBF42636F59697CC49A3285B92764A057A5DDBCBB3BD8FB3AD3F0C",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
 }
