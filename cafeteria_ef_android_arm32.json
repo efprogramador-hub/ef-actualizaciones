@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.19+20",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.19-20/CafeteriaEF_1.0.19-20_arm32.apk",
-  "sha256": "cc12f452a37012ddb852e23aa6976db10265d26961143dc81b8ba1628e8a6ef0",
-  "firma": "C00BA58BF6EC6BDA64FC08583B9556F528D6CBD0AA685E5C5FAC6FC78FD386D123770F1717C62961F3CEC3820053F86C788FB6E8FB41B5810790FAF25B7BCD0B",
-  "notas": "CAJA 1.0.19: nueva sección VIGÍAS en Config → MESEROS. El Vigía es un programa pequeño que viaja con el mesero y cuenta cómo está cada tableta (semáforo verde, amarillo o rojo)."
+  "version": "1.0.20+21",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.20-21/CafeteriaEF_1.0.20-21_arm32.apk",
+  "sha256": "536f575df458b06ce2b1215eafec1e04f7c8d996edd8b309cfc3220513971017",
+  "firma": "C0C2B532B710B169FF6FF189732C245BA904D36CBAF6EC2745667C6597CD7A29599A62F5751C7E7846C5CDD94E6922747511F74140E39A3A8E434098BA10990D",
+  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
 }
