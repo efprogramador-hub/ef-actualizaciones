@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.21+22",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.21-22/CafeteriaEF_1.0.21-22.zip",
-  "sha256": "cd9e8a4b98bd177428c77b5fc6163387ca02da3fb8e341fb892c6ebe9f0b102a",
-  "firma": "F6618906F667578775D064942FEB8C7D15613FE4F77F9DF67C973306973043C0E00E4166ADB681A3DE5BBF4183BE94485B81E24A745C47ACC5DB96F41FA34804",
-  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
+  "version": "1.0.22+23",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.22-23/CafeteriaEF_1.0.22-23.zip",
+  "sha256": "59599dbe45c74be9e042601cff1957a9c94768d9116dccc0863c40ccdd2c4439",
+  "firma": "121CDF29973882C06D44D30E6A70F5696A03E4A874C5AB75C136E198C9865F6D3359C00F4A3A0578DFD8A89FEC19DB410E650591AF665AF6BFABB8DE48059006",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva sección VISITA DEL TÉCNICO en Configuración: el técnico anota qué encontró y qué hizo, y la nota llega a Empresa EF y queda en el historial de este cliente."
 }
