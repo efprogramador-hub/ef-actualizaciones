@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.17+18",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.17-18/TortilleriaEF_1.0.17-18_arm32.apk",
-  "sha256": "e668b637952be487a3643699f83b04eeacdd1eb72b186cc76c7f449d9ac80ac1",
-  "firma": "EA4C47791E8D84CA6F4BDF93F031364046DABA7F2E8E57CC11048E444E1FB92FE981095F154FAA8962F16A30112AB6D748795CF7A5D65618251878E57B69750B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
+  "version": "1.0.18+19",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.18-19/TortilleriaEF_1.0.18-19_arm32.apk",
+  "sha256": "0a7d689ab4232c27701b49e3fa91c4d0d41b8fce40fe5c2977a70acc89b501b1",
+  "firma": "6A76706F94DE85C65F638885EBE7A5F04E690DDBEEE7F286148F8F31A045A41F75348FDF69959C4DBB3F0196DD7C8D41D742DB589D396911223061C2C8627705",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
 }
