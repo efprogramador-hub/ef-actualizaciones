@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.20+21",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.20-21/CafeteriaEF_1.0.20-21_arm32.apk",
-  "sha256": "536f575df458b06ce2b1215eafec1e04f7c8d996edd8b309cfc3220513971017",
-  "firma": "C0C2B532B710B169FF6FF189732C245BA904D36CBAF6EC2745667C6597CD7A29599A62F5751C7E7846C5CDD94E6922747511F74140E39A3A8E434098BA10990D",
-  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
+  "version": "1.0.21+22",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.21-22/CafeteriaEF_1.0.21-22_arm32.apk",
+  "sha256": "c103972c843f99f5f50e9c0e3eb891be1101e7c38daee7a001c35366dce22c67",
+  "firma": "D4B7EB27C757AB1C3935C12EE52E875FA6422A343E97AD9173D6DE280BE4984676D5E876A175A95A9F9C068F7601D4071A7D10AF34D86610935D51F8A8F0EB09",
+  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
 }
