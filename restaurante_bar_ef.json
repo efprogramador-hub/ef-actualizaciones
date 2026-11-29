@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.31+32",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.31-32/RestauranteBarEF_1.0.31-32.zip",
-  "sha256": "b2a4da62a56f76e8c03893a28b63def9302ad4cc87c9016d60a75a17ecebf8a8",
-  "firma": "8C649546479B1C06A35CA843A0A03F63D4342526C104F3A0EAF8200D613A476CC515E414ADD6BACF4D8A9D6E57B2D1A53B3CF7FF783955FC5366F477A4AB420A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
+  "version": "1.0.32+33",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.32-33/RestauranteBarEF_1.0.32-33.zip",
+  "sha256": "7778c8e79135e054c8860d9c1088ec371e2fb33b93fc47a3b6aec277c94d93a5",
+  "firma": "867DC601DC3AC973A30BDDDF45B46090DE74F96404454D4D0D263950F7C2008E36D84A053AD2DE16D3A91A04B62FEAC231951782383F67AAC39259A6A617F404",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
 }
