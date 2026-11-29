@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm64",
-  "version": "1.0.13+14",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.13-14/TortilleriaEF_1.0.13-14_arm64.apk",
-  "sha256": "8983362e7db9c871aba225f4bee909998b6519a4db866ce11641f3c700dab397",
-  "firma": "3B3D2CF4E3EC9182D5A407D3B29225779D4EE625FAF6822B9DD4098E3B09DF490E590587887F105AC8A8A759F995EA98624E14280779D699C245C65760A50307",
-  "notas": "CAJA: nueva sección VIGÍAS en Config. El Vigía es un programa pequeño que viaja con la app de cada tableta y cuenta cómo está el equipo (semáforo verde, amarillo o rojo)."
+  "version": "1.0.14+15",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.14-15/TortilleriaEF_1.0.14-15_arm64.apk",
+  "sha256": "c44db855391657e9954d1e5003614300ac5db401e0e0a1c1a13677fcc8a8a3ca",
+  "firma": "17BF8A5B1607D115F5A4ECA98D78460BFBD8336CFB81B01EBFD659A6743EEE50878C60D8302A6C4643F3C6DE1FFF8C0ADBCA6D6E576EB8684CBF4FC5AC2A4301",
+  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
 }
