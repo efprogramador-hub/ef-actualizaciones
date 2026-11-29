@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.18+19",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.18-19/BoutiqueEF_1.0.18-19_arm64.apk",
-  "sha256": "127774a14cb3597b5efbaa9a84db283034b9d938bd6edda7c52f0eade35ff647",
-  "firma": "CC9D66AD7CBD100D667A650B4D0049F462F11D173FCCBB74CA1DB74F3D7AF8A1198752A23B7FF83DF9B0CE06A520C405D35737C7D265922CC0E8F37583891501",
-  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
+  "version": "1.0.19+20",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.19-20/BoutiqueEF_1.0.19-20_arm64.apk",
+  "sha256": "236ddd88a4a388b87340c4facddb7da08c3711785ba164bb032f0523381935cf",
+  "firma": "3776403FFA111102270A8D8F88304F2A4E6F18BAAAE1AF77C977E4C7060FA5510D9C007613FD4ECBC646944B10A0014389A3A02C8A60EC5FF1961EBA171C000E",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva sección VISITA DEL TÉCNICO en Configuración: el técnico anota qué encontró y qué hizo, y la nota llega a Empresa EF y queda en el historial de este cliente."
 }
