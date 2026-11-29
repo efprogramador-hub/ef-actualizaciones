@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.24+25",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.24-25/CafeteriaEF_1.0.24-25.zip",
-  "sha256": "ed206c781b6fc08983b1e03759b6d6e798e18966b57a7d96ca2ede832a236efb",
-  "firma": "D6EFC593C5D6B0596404721AEBD5BCD259D7BF2996E1D1D23B22D1F9D508086A85D537859DC6F149C9797D697E69EE5C250CC02F40035FE31F268628EB45320A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
+  "version": "1.0.25+26",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.25-26/CafeteriaEF_1.0.25-26.zip",
+  "sha256": "68776f654bf499a749e98868c7bcec274b22d418581f6900b57222dcd76f89da",
+  "firma": "FEDFE5D0C3841E4A2C67B47C776A390BBEBEE018581F9F4915729497B8AD800A2A9B5DE4E26920C82F08B057FDE23D5A6277D3CFCE985CE22F9FAA95403C9D01",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. MESERO: cada mesa se ve como tarjeta tipo ticket con lo que lleva y su total (Cafetería). En el bar, la cuenta ya no dice servicio: muestra el total que lo incluye, igual que el ticket del cliente. CAJA CAFETERÍA: manda al Mesero los renglones de cada mesa."
 }
