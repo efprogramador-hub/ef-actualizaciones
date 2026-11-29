@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.16+17",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.16-17/BoutiqueEF_1.0.16-17_arm32.apk",
-  "sha256": "dbda3bc468575ff72a25d3e6de3c2478b5bd169679c7bc064223204277317783",
-  "firma": "7B204521477184D3BE36975B428FFBC3F857A31737C60F5495352EBB8AE847EC57FFC8A13043870D2E176502A7C880D93BEF01FBBC63CE897D22D75A3E8EB404",
-  "notas": "CAJA: nueva sección VIGÍAS en Config. El Vigía es un programa pequeño que viaja con la app de cada tableta y cuenta cómo está el equipo (semáforo verde, amarillo o rojo)."
+  "version": "1.0.17+18",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.17-18/BoutiqueEF_1.0.17-18_arm32.apk",
+  "sha256": "2ddc0a0ac0b9034ba48d891072d2f1380770fdaa6ba3d4e6593b67388bec04b4",
+  "firma": "CB81A7FF70DF4567F10C691D60520267DACAD7E652C4D72138C533AF82AF01D23B76C5ED2749C90EBC89D1E5DD08EF209B318CD7C964DB6FB8C205CAEB36EC0F",
+  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
 }
