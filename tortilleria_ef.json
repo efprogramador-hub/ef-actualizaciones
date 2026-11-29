@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.12+13",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.12-13/TortilleriaEF_1.0.12-13.zip",
-  "sha256": "c33a76edfdd8a48750f6ec4d660aaa142d4ec7e1551e5a7cd673f15b2ac0f855",
-  "firma": "FC27420C594E5CF867FEA10DF40E534DC8DC8805BFDBB355FDCA1A97F3EFB9C096AA15253833F0F1211EEB50A0D9D12F9D1F54E9391E97E4A72E8B9F0E2B020A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.13+14",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.13-14/TortilleriaEF_1.0.13-14.zip",
+  "sha256": "fa399a4cb4d8ad6e3136cad1c37e6e858d8605f31186f2195c971e6e711139d5",
+  "firma": "632DC34D51DE5A5B48C74B023A138FC494CD5D619243E4ED1547474E6C815F55B6D957ABE09635CECABBDCEDA95A68CF85C1581BFFCB5D60408C7972FA9AB30E",
+  "notas": "CAJA: nueva sección VIGÍAS en Config. El Vigía es un programa pequeño que viaja con la app de cada tableta y cuenta cómo está el equipo (semáforo verde, amarillo o rojo)."
 }
