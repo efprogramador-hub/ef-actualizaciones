@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.17+18",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.17-18/BoutiqueEF_1.0.17-18_arm32.apk",
-  "sha256": "2ddc0a0ac0b9034ba48d891072d2f1380770fdaa6ba3d4e6593b67388bec04b4",
-  "firma": "CB81A7FF70DF4567F10C691D60520267DACAD7E652C4D72138C533AF82AF01D23B76C5ED2749C90EBC89D1E5DD08EF209B318CD7C964DB6FB8C205CAEB36EC0F",
-  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
+  "version": "1.0.18+19",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.18-19/BoutiqueEF_1.0.18-19_arm32.apk",
+  "sha256": "886640aa62e41b0ef808bdceef3f08695584254d0ed39a30cf35a83c2c4ce5e9",
+  "firma": "1E8AA8853206C01B7E782667512FF58159C4D866F88EEE2B36C3C604467FB872746462BBFD327A5C7F66FD8E7F8DB363165417CDB804127AFCAFBE51501EAC08",
+  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
 }
