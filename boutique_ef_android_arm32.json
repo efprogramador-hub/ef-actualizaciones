@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.15+16",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.15-16/BoutiqueEF_1.0.15-16_arm32.apk",
-  "sha256": "6d9765416eeade3049198e57b02f14a5b01862b0d6af0a7b1fd4db061d2d83f4",
-  "firma": "2BD0B6542BBBD4EF577DA4F79D0E2488A9592E8F193D6008E1BD79EC327D98D1D761D5F85EB1FEF417C5F3BD601CB735B05FAE20382D0803A8C4BDA52F60EC0B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.16+17",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.16-17/BoutiqueEF_1.0.16-17_arm32.apk",
+  "sha256": "dbda3bc468575ff72a25d3e6de3c2478b5bd169679c7bc064223204277317783",
+  "firma": "7B204521477184D3BE36975B428FFBC3F857A31737C60F5495352EBB8AE847EC57FFC8A13043870D2E176502A7C880D93BEF01FBBC63CE897D22D75A3E8EB404",
+  "notas": "CAJA: nueva sección VIGÍAS en Config. El Vigía es un programa pequeño que viaja con la app de cada tableta y cuenta cómo está el equipo (semáforo verde, amarillo o rojo)."
 }
