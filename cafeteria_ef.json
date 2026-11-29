@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.19+20",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.19-20/CafeteriaEF_1.0.19-20.zip",
-  "sha256": "f2a9373a98d25370ea3f2e0298edf34f56ee3a0ddeaea97a8fa5c04b5dbe5e01",
-  "firma": "3E10EA4A15CD3E81792CEB1FF6513AD7B75D57B8BE09C9B75A907E25D80EF5C3F6F7BEF464CDFFD69DB7C4F39EB1D1934E88AF28D0263145E9877E4AD8166F03",
-  "notas": "CAJA 1.0.19: nueva sección VIGÍAS en Config → MESEROS. El Vigía es un programa pequeño que viaja con el mesero y cuenta cómo está cada tableta (semáforo verde, amarillo o rojo)."
+  "version": "1.0.20+21",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.20-21/CafeteriaEF_1.0.20-21.zip",
+  "sha256": "23ca06b3e240d7eb4b7c1d585b899f4e6fc15e9afbc8b498720492b876807dad",
+  "firma": "3B7017E26AFDF7CF57C3C12C83DFFD042FFF1DC9F89BAFDCB333D8CB655011D40D7A9A5CC64BF34621A75FB6E556C35DEBFB287DA6A73A2A6F64DFB21E9A430C",
+  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
 }
