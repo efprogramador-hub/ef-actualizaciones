@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.22+23",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.22-23/CafeteriaEF_1.0.22-23_arm32.apk",
-  "sha256": "600ac008ea6ee28fa60f12d021f173a2f209f42d382df541f33b57b90a8c5e7e",
-  "firma": "FAC2C769D5B059EB00EE598D53A03E2497FD5872E5374124C4168BB3A3C8CE42F1D306511045F6888A506F3C04D1E54131689271E4ABD4C5D8F3D0F134DB4E0A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva sección VISITA DEL TÉCNICO en Configuración: el técnico anota qué encontró y qué hizo, y la nota llega a Empresa EF y queda en el historial de este cliente."
+  "version": "1.0.23+24",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.23-24/CafeteriaEF_1.0.23-24_arm32.apk",
+  "sha256": "a90be047e1adce803cfca1a662bf50e76e8df2b67cc89041806cbdb9de157d5f",
+  "firma": "A1F8239B7C26000AF6931C55A9ADEA25357EEC0B9A031642EF7011222449A4399FC9D83E22861370EF4B99FC916E288EAD3A56E71B1CFEADE67FB893B32AE704",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
 }
