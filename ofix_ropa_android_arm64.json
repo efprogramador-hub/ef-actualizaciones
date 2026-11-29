@@ -1,8 +1,8 @@
 {
   "programa": "ofix_ropa_android_arm64",
-  "version": "1.0.7+8",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.7-8/OFIX_ROPA_1.0.7-8_arm64.apk",
-  "sha256": "e40857a68a28a9213e56f081506973b9510048f5531da9a701a7c80760469754",
-  "firma": "7BA65A710BBC1FEB1A96E2D37A47A226BD07DCBC553F060CD76E2C80D960D6720DE012F5B87833401C75FBDAF1E53354DA04485D0CA279DF0E81032388B54A0D",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.8+9",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.8-9/OFIX_ROPA_1.0.8-9_arm64.apk",
+  "sha256": "2165e512f91687173a3ca5b6cea05e0b0ec5fb2a8c70d89cc03134ba42373f6a",
+  "firma": "521C5DFAE844E326621D9C85CFCF4B8706D10670B5F1DDB04FA1FA8D189D2E394D785308F8527CC74E03B14A09A3ADAA5580BFCA81B9145C36735D5C5EA0C903",
+  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
 }
