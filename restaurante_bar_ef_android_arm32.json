@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm32",
-  "version": "1.0.28+29",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.28-29/RestauranteBarEF_1.0.28-29_arm32.apk",
-  "sha256": "e04b55e96b462d242ed3fdca4c47314b62a1183af3daeeac965ec3751efc7eb4",
-  "firma": "91B815A6528F0DF1375973A06873F9ED7D3F53B1C0DB5AE10D18226ADF344CF8600F90A0BECB473932FBC0034BCE2EAF4E839DE3730ADAAEC36377C8C04F8B01",
-  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
+  "version": "1.0.29+30",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.29-30/RestauranteBarEF_1.0.29-30_arm32.apk",
+  "sha256": "935852aecd66a8236cd481b3dc2320e8c93f5321c0d17f963f45a0d1bd1019c7",
+  "firma": "4101A9742B891D8258515F70623AEE605E61C325784861720F375297A2492B057C8CEA215FCB6BA8A34396B0DA906D6B2F326065B38E2F2B4E0A3CB3E8C86A0C",
+  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
 }
