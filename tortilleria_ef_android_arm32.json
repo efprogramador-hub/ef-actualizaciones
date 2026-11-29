@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.14+15",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.14-15/TortilleriaEF_1.0.14-15_arm32.apk",
-  "sha256": "db5344986c3c02d92454b2818c7bae8e76f6aaf65963b3788a8615aea258f901",
-  "firma": "A54F958B4A92712555E0D206F7B26BDBA5493C1894B3C7BE5FE55A7604CD2E692DD275BEA4DACE09D9A9D9700C9CDFABFCC9029082E5E90E5B0DBDC95D1AED0E",
-  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
+  "version": "1.0.15+16",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.15-16/TortilleriaEF_1.0.15-16_arm32.apk",
+  "sha256": "891db6e2af4d6ec2a9c90346a07922285cee9b3af3ad81a844de8eb4e6f58705",
+  "firma": "D1505244A2122B7165ECCDFC8440856B7B8881347AFEFBF3BB7811415907F92902D56CB184E9BF4274B15698673186F196164CFDDC84894A89F22E68DB7EE502",
+  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
 }
