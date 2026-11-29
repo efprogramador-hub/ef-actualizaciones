@@ -1,8 +1,8 @@
 {
   "programa": "ofix_cafe",
-  "version": "1.0.8+9",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-v1.0.8-9/OFIX_CAFE_1.0.8-9.zip",
-  "sha256": "2693f47f7c9f69982585e81bf12e987cad078c77e93b28e3929a081798091503",
-  "firma": "4125CFB84AC5BE89EFE28B79C683FF566F2BA7EE63819E2B74BEFB8EBB7D1CB776E6D94616727B9E9D724C386B9BE96ABC01D86C3BD496ABBCC9EE04F3005109",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.9+10",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-v1.0.9-10/OFIX_CAFE_1.0.9-10.zip",
+  "sha256": "64753ba3807fa901b6958bed06117dd6ca3b03bd362cdae13c6251a4bfebbdf5",
+  "firma": "22BEED760DF8B1850A60C833ABED12473E5028471E80367AF5D2F1965277CAB18B2301DE139D8A084465A628C05BA329D297D227A4A38A4BFAA37FCC1CAF800B",
+  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
 }
