@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.29+30",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.29-30/RestauranteBarEF_1.0.29-30.zip",
-  "sha256": "dbd55f494e2f986c8ab209e48e313ec6e4938ba738c55f72daa6f7457085dcfa",
-  "firma": "6C7501D950C4D7CE6AA37741296FD3FA54B8F149F77C363F8E323FA1703DEC3AC65AAB17D30D3DC197EC84135E96C52E14441276AF358501E329BD0FBAE3AA09",
-  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
+  "version": "1.0.30+31",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.30-31/RestauranteBarEF_1.0.30-31.zip",
+  "sha256": "7cba675c111a49fb70e8e076dcfff0be83b2b578442958f3c66946e8f9aa71fc",
+  "firma": "4E309A46A8B301F3056E4C33ACB1611200406956164A9BC6BACF588AE4BE3451C914B2DC0F3BC44156130253A7AA53124AC0D1EB53019244F604629E4E76540A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva sección VISITA DEL TÉCNICO en Configuración: el técnico anota qué encontró y qué hizo, y la nota llega a Empresa EF y queda en el historial de este cliente."
 }
