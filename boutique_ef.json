@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.17+18",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.17-18/BoutiqueEF_1.0.17-18.zip",
-  "sha256": "5754a09817f008a9b3221220c64b94dc15d41bf61b71beeab8b9364df5fcb16e",
-  "firma": "3D925290FB298338D20D8AD15CD8D7ADCF8942291A4618A7E83C8AF13B99EF4B181C3BA7912810194B3FBEB9CF469940EB587621F83E92CDA4A2FB9E510C670C",
-  "notas": "CAJA: Vigía de la caja. El reporte diario a Empresa EF ahora incluye la salud de la caja (espacio, errores del día, tabletas) y avisa si la caja se cerró sin avisar, con la causa que deja Windows."
+  "version": "1.0.18+19",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.18-19/BoutiqueEF_1.0.18-19.zip",
+  "sha256": "7d1da13d6ebcea0e6695567e931a3c410a4db0bed5fc629af17c5b8b16174fa0",
+  "firma": "825586E11FF8E2A48AD5CA9ECE6651201B425FD290CEFA1077BE265D6C9614D804E6876B9E027962090F1E29FC12262E7E814259E362B89CC6F82F712479670E",
+  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
 }
