@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.26+27",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.26-27/RestauranteBarEF_1.0.26-27.zip",
-  "sha256": "27f1069e3a82705e5d91bf68c5b07bd7f9e6383925f1fed97c9a513976654dd4",
-  "firma": "76F799D174D1715A02F9518F264FC5E9EF7A1E58C8952CE56CCDFF3CBDBAEF7621A866DFA94B714A253F7A87088E21D11AFB35257264F600300E6B057421410B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.27+28",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.27-28/RestauranteBarEF_1.0.27-28.zip",
+  "sha256": "fbe506e6dcbcf77495a11c7eea060e51c2b28303ffe675e58837ff9626939ef3",
+  "firma": "681AD4A7C3D42EB7906AA1A6036B9AE1B195ADAA1760FDA9238FEF656B2289AB1D94DCDDAC10990A1E67FBD55C1716426CCA6B25A736B062A4931ACC5126EC09",
+  "notas": "CAJA: nueva sección VIGÍAS en Config. El Vigía es un programa pequeño que viaja con la app de cada tableta y cuenta cómo está el equipo (semáforo verde, amarillo o rojo)."
 }
