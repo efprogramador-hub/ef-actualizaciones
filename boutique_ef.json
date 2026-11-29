@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.20+21",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.20-21/BoutiqueEF_1.0.20-21.zip",
-  "sha256": "ad64f48c3ecacade105d6d2ad4c196e7e63f66e1900734bc923389b5b5e1c552",
-  "firma": "D6FA6C60668BD890F8C41FBEAFB5B427A4674279F9659760C3B240269AA8578A1DC13DFF63D17BF95FA609D8C1F2822E93B05583F46A62C853910C543A5A2608",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
+  "version": "1.0.21+22",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.21-22/BoutiqueEF_1.0.21-22.zip",
+  "sha256": "87232a32464b575dfded5d85baa39e3c8fb0c2fd17d0f868dcf79d20a42ca550",
+  "firma": "B22ED08F75EDB55E3A971A7C3D6D2BA7E8AFBA535D8AE81269E5248F36AEAB03C0D3C70C36595130328BD25392C42AA5BC9816481106B2374B5FDE242D5C7800",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
 }
