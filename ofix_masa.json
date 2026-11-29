@@ -1,8 +1,8 @@
 {
   "programa": "ofix_masa",
-  "version": "1.0.6+7",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-v1.0.6-7/OFIX_MASA_1.0.6-7.zip",
-  "sha256": "aca3e88587ebf35cc9d947addcc69950888a845424ad326de24b35dc63c90f1a",
-  "firma": "8A68624658083EC04FC5643B22A21D904A83386E6EC95E7D7953C1CE4196D225D6863113137AB4BA0DAA5C672C54C42865E53803184E02BAEB0BC384C9C4E308",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.7+8",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-v1.0.7-8/OFIX_MASA_1.0.7-8.zip",
+  "sha256": "0ab6f6249da0776b604d37119e85c01f14c64a7bd43399144ddc9f23df369579",
+  "firma": "7F1DD5AC86219BD0E8C36C740867E5C9C71DD2B40A30EEDD8EA9206E6225FEF4E45833401061EF07CB0EE02B3F95F3B69376BBA25204F2E3854DB708F9D37A0E",
+  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
 }
