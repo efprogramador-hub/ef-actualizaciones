@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm64",
-  "version": "1.0.21+22",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.21-22/CafeteriaEF_1.0.21-22_arm64.apk",
-  "sha256": "f9f021690ae1c4d7f7212937b7cb1d99ccb0f59732baf13178165e42531d4ea5",
-  "firma": "69AB0FBFEDF8B979DF239F6599CB8AD981A7433A730A1D95E0D57B506E85E6E6C50911B80B449B2ACDB9E21BC8FBD6E5A3B77569A54AD6EE7322CC17F356170B",
-  "notas": "CAJA: reloj propio. La caja vigila la hora de la computadora (internet y cronómetro propio): con la hora mal no deja abrir turno sin autorización de un administrador, y avisa a Empresa EF. Sección nueva en Config: HORA DE LA COMPUTADORA."
+  "version": "1.0.22+23",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.22-23/CafeteriaEF_1.0.22-23_arm64.apk",
+  "sha256": "64b90002128b2ed3c96adcdb77471e7c6e8211f6cdb4e9deefc208045835427c",
+  "firma": "9A8952D8D083D46F5C5CBAB13BA63C92DF9B9C5061B3E8D678E409EB7933513B68E0C60F5AF94D5539152346AAD9DBDC10D323F6BA3D9277D3A656CE5AC77300",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva sección VISITA DEL TÉCNICO en Configuración: el técnico anota qué encontró y qué hizo, y la nota llega a Empresa EF y queda en el historial de este cliente."
 }
