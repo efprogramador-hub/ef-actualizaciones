@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.22+23",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.22-23/CafeteriaEF_1.0.22-23.zip",
-  "sha256": "59599dbe45c74be9e042601cff1957a9c94768d9116dccc0863c40ccdd2c4439",
-  "firma": "121CDF29973882C06D44D30E6A70F5696A03E4A874C5AB75C136E198C9865F6D3359C00F4A3A0578DFD8A89FEC19DB410E650591AF665AF6BFABB8DE48059006",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva sección VISITA DEL TÉCNICO en Configuración: el técnico anota qué encontró y qué hizo, y la nota llega a Empresa EF y queda en el historial de este cliente."
+  "version": "1.0.23+24",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.23-24/CafeteriaEF_1.0.23-24.zip",
+  "sha256": "8c8852d31edb8ea40c48ea31c8a801156e2f82b083551e4fcd509bba85307fe0",
+  "firma": "81DE22B37AC8E057B32B16071929D7AEFD1467C7C886C24DFE4382BCE04B8F5481F2EDBD0AEF93CE38FDD0EF8CB720ED1D375F241014668D2B527C2C6A9EE405",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
 }
