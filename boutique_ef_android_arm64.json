@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.20+21",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.20-21/BoutiqueEF_1.0.20-21_arm64.apk",
-  "sha256": "42e72ac8e86bb3d1ecf52db42eae24a32db2c695f77a7d9ad9ed5fba945c74f4",
-  "firma": "0A3C141EE112C0DF4B3C8711BC823FA91699E241D6A09E72D1786A5D4D8FFB7DAF3C05A0AEF76B5007C1755F93D20E68D00DCDB28E7C422B16B7AA6BC6DBDB05",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
+  "version": "1.0.21+22",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.21-22/BoutiqueEF_1.0.21-22_arm64.apk",
+  "sha256": "370f03444113600ba918f4bdb83a645f988e98a9971ef0d8e0244b05f11e7c19",
+  "firma": "6D9FD3915484510B2982C0355A79A676E13D16FA4C4C08A1BAE733A98F191240354792C7C918CD3E3E3EF064E5297E2DF396552279D09E9B94E5F09446376604",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
 }
