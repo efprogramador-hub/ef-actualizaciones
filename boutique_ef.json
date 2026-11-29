@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.19+20",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.19-20/BoutiqueEF_1.0.19-20.zip",
-  "sha256": "8f12a28f90c5fe21fddc0239ce92f87410dbf10456bdf4cd1fb9dfcff032dbfe",
-  "firma": "2E3AA0D04D2CF31A8F9ECA2F1E16A0672077874D527072E8199B3FDA280044AFC5D15F770A58EC19B8CE07EE8CAEC778328232299F1A0B09E12DC64F09718D02",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva sección VISITA DEL TÉCNICO en Configuración: el técnico anota qué encontró y qué hizo, y la nota llega a Empresa EF y queda en el historial de este cliente."
+  "version": "1.0.20+21",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.20-21/BoutiqueEF_1.0.20-21.zip",
+  "sha256": "ad64f48c3ecacade105d6d2ad4c196e7e63f66e1900734bc923389b5b5e1c552",
+  "firma": "D6FA6C60668BD890F8C41FBEAFB5B427A4674279F9659760C3B240269AA8578A1DC13DFF63D17BF95FA609D8C1F2822E93B05583F46A62C853910C543A5A2608",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al actualizarse, la caja avisa enseguida a Empresa EF su versión nueva (ya no hay que esperar al día siguiente)."
 }
