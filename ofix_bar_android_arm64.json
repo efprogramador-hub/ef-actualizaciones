@@ -1,8 +1,8 @@
 {
   "programa": "ofix_bar_android_arm64",
-  "version": "1.0.9+10",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-android-v1.0.9-10/OFIX_BAR_1.0.9-10_arm64.apk",
-  "sha256": "a26de377878553766b805792a24c78a72abdee50fe874a5d8929395d631dba5d",
-  "firma": "722D8D09F1229C1833FC0D6AD15305B0A43D542688DCAB0CD1623AA7C219199D1770CFC3A3F7D56FF634750A9BE1ED63594C7ACAA349B321FCAD19CCE1A3A10B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet."
+  "version": "1.0.10+11",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-android-v1.0.10-11/OFIX_BAR_1.0.10-11_arm64.apk",
+  "sha256": "4c5f683ca67fabd18438b1674ec867e327dd1242c0da67803de99ea3a7b18056",
+  "firma": "5F23D31ACA1FFF1CE35F8F90E9A68A2B5BD857F8662AD3FB5AA7AFEAF01C5B8E0D8C9A2B537DF34D8C33BA9CEC05F66B9042A1462D8B874BA7F24DA08BF4E607",
+  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
 }
