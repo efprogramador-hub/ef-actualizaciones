@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.18+19",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.18-19/TortilleriaEF_1.0.18-19.zip",
-  "sha256": "04af64385a21530ea527b390a743179106758eed4530ddd818cf9fc00d25f5c1",
-  "firma": "1D714E719EC24A31C81866B63543A5A57148274DBFD26C6C2A11A6CBDDC39912EA6DBDB49211FAD388A63DD2C55F6058EDF75204D25488942B0FE9F4956E7808",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
+  "version": "1.0.19+20",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.19-20/TortilleriaEF_1.0.19-20.zip",
+  "sha256": "5b5e444a07093e5dd4804c5af790ed9b4a5de857d76d3071d780c76e75a6154a",
+  "firma": "4DD998249DF9C1D551C00F28B7057E8DD8EEBC0732C98866CF3B1F36CE3AA2901CF41F5745F836EBF78A9B24BEB3BBC0DC4BEC1FAD29CE6CE4B579912CE1EE00",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo botón SUSPENDIDOS en Configuración → Usuarios: un usuario suspendido deja de verse y de poder entrar, conserva su historial y se restaura con autorización."
 }
