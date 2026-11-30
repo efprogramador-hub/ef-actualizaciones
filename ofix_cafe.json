@@ -1,8 +1,8 @@
 {
   "programa": "ofix_cafe",
-  "version": "1.0.9+10",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-v1.0.9-10/OFIX_CAFE_1.0.9-10.zip",
-  "sha256": "64753ba3807fa901b6958bed06117dd6ca3b03bd362cdae13c6251a4bfebbdf5",
-  "firma": "22BEED760DF8B1850A60C833ABED12473E5028471E80367AF5D2F1965277CAB18B2301DE139D8A084465A628C05BA329D297D227A4A38A4BFAA37FCC1CAF800B",
-  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
+  "version": "1.0.10+11",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-v1.0.10-11/OFIX_CAFE_1.0.10-11.zip",
+  "sha256": "1f4af1ec8fbdd6ed3c73c5e87534277edc8f87d4d8f6cd573e4a052c57d89f84",
+  "firma": "96E518013EA9B59E3501C13B89A8B2233AE0E48DDEF720C8078D6E2C47F7121E650D9D2CEB24432433EE805A9908102D41A3A0985556209ABF93BFC603CA0E01",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
 }
