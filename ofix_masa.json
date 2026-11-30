@@ -1,8 +1,8 @@
 {
   "programa": "ofix_masa",
-  "version": "1.0.7+8",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-v1.0.7-8/OFIX_MASA_1.0.7-8.zip",
-  "sha256": "0ab6f6249da0776b604d37119e85c01f14c64a7bd43399144ddc9f23df369579",
-  "firma": "7F1DD5AC86219BD0E8C36C740867E5C9C71DD2B40A30EEDD8EA9206E6225FEF4E45833401061EF07CB0EE02B3F95F3B69376BBA25204F2E3854DB708F9D37A0E",
-  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
+  "version": "1.0.8+9",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-v1.0.8-9/OFIX_MASA_1.0.8-9.zip",
+  "sha256": "d8b9d97e86de46fccb596d6b6e1cd31d87ee0311c84e9b6b8083939eebd7dd90",
+  "firma": "FA6754F689D4E0113BCA08E9B43CD9A1F14CAF6AB5645D9F6D91F979D622072506B3D9AA52BC0C39721EA33AB060285F0292CA23A94131661BF2402F13CD980A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
 }
