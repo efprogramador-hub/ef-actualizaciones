@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.25+26",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.25-26/CafeteriaEF_1.0.25-26_arm32.apk",
-  "sha256": "97032b478b961f87c87796c8e35576bd2d40793867a2a0d4fd1184edb544ab1b",
-  "firma": "D1AC63FCCBAA1DBFA7AE1A13FEF102B2D5254CB096836673D834E96CA2F012C6DF9BBC7B42C0A20BF4B475DBBD1C87F2BD3BF8481C124291AE3F845040046B01",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. MESERO: cada mesa se ve como tarjeta tipo ticket con lo que lleva y su total (Cafetería). En el bar, la cuenta ya no dice servicio: muestra el total que lo incluye, igual que el ticket del cliente. CAJA CAFETERÍA: manda al Mesero los renglones de cada mesa."
+  "version": "1.0.26+27",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.26-27/CafeteriaEF_1.0.26-27_arm32.apk",
+  "sha256": "774e133895a52827377feb282a8551c5f9dfbd3e89f7b04673fcbb7d6090b0f3",
+  "firma": "FED8E6E26DCED41A8455ADD4996ADF7B4DD94F09DC9AF23193C0FA37F560251A7DB459067ADC6944ADD4E7EE538A0E9E5EF8ECD29C6C63E556AB4ECE4C78B60C",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo botón SUSPENDIDOS en Configuración → Usuarios: un usuario suspendido deja de verse y de poder entrar, conserva su historial y se restaura con autorización."
 }
