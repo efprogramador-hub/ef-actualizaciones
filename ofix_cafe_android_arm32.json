@@ -1,8 +1,8 @@
 {
   "programa": "ofix_cafe_android_arm32",
-  "version": "1.0.9+10",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-android-v1.0.9-10/OFIX_CAFE_1.0.9-10_arm32.apk",
-  "sha256": "81822b12fe6f8956909a3e9794a8a262776dfacc20140c882b9094bb759b67af",
-  "firma": "D59227FDF9D37787F50D8C48274671D2100598620684B8D7D9E95EBFF5C9227CCB2CB0223794AFED4BEC4C3CA8D0B0C2FDF796830CDFFA9A9E1724599B690403",
-  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
+  "version": "1.0.10+11",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-android-v1.0.10-11/OFIX_CAFE_1.0.10-11_arm32.apk",
+  "sha256": "f4ad7b03b8b383374619394b535736e0529f113e8b2f3cad941c31f21dbb1de2",
+  "firma": "047D2E9FC306E4B8DE67D8DBB91875999BB787F583002FB9F361BA6BD5C7B59F9784A78929FB181F06E90601F308AA6B9BDE3B29D4990E6A423B7D4EBF194601",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
 }
