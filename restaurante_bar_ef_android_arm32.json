@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm32",
-  "version": "1.0.32+33",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.32-33/RestauranteBarEF_1.0.32-33_arm32.apk",
-  "sha256": "b5f02e4ee375330a6cc2a3c550277ac4cb6e9cb7b15ef0ea2f132cbf9773e0f9",
-  "firma": "7B6F3B28E6ABB12F9F96A335323C31F81C53E36CDAEDBF4290487900DD3C88911AD60EBDFAE37BDE16A89E9CA8BCDADBA20603DD4A6D647D14B7730A1F0C3C0F",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
+  "version": "1.0.33+34",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.33-34/RestauranteBarEF_1.0.33-34_arm32.apk",
+  "sha256": "b2dcffa266cd8cb73ccc67badeccbbc0ba81be891c604603bbfac6344741e87b",
+  "firma": "B268CAE0B977A0B9119A41BE8FF69362FACA093813B2E55538DFD3EC2E8E99926E4F57A9F171937C593A58A753D65A5C5BFABDAF16C6CE53090E72377C8C3105",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo botón SUSPENDIDOS en Configuración → Usuarios: un usuario suspendido deja de verse y de poder entrar, conserva su historial y se restaura con autorización."
 }
