@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.21+22",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.21-22/BoutiqueEF_1.0.21-22_arm32.apk",
-  "sha256": "cfc489113247ad8f37417b73af8d2019d77bc60515aa2896e30a15fef3a61e7e",
-  "firma": "56AA81D9E741B6A17F93338B555F67DF09057F1F42021415C6A691A949D9A619B45C202819596D729896162E73478F21A04F44724BD71BD37DCB4C61702DBF05",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
+  "version": "1.0.22+23",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.22-23/BoutiqueEF_1.0.22-23_arm32.apk",
+  "sha256": "1d08d41792ee514b1e40af71195fb7166e1fbb5172079f3948302958b8f67da4",
+  "firma": "1DB587E85E5E89C24C5FCB2D8EF1DC2BEA5140F49D973A181500419C860C3788CDE1CBC183FF035239EE375D42B6FA311666CF283660DC9EF64FEB06FFF36006",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo botón SUSPENDIDOS en Configuración → Usuarios: un usuario suspendido deja de verse y de poder entrar, conserva su historial y se restaura con autorización."
 }
