@@ -1,8 +1,8 @@
 {
   "programa": "ofix_masa_android_arm64",
-  "version": "1.0.7+8",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.7-8/OFIX_MASA_1.0.7-8_arm64.apk",
-  "sha256": "9769ef76938e0e56530f26f4f9a5f5af6f312e292aa7f9bc664b3e87979bfeb9",
-  "firma": "501599FD9CF5F89EBF576C78291682CEF7611A1C4F52EC2FEB8EDE15A0122DF598BDA8E8B1C9E42563EF6DDFAF88B58DFE76745F140C8F9E048978F59EBF970F",
-  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
+  "version": "1.0.8+9",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.8-9/OFIX_MASA_1.0.8-9_arm64.apk",
+  "sha256": "cb8cb6e217261f4c05398543fc3c88e58ce63f4f4277278676a1db2b18eb00c9",
+  "firma": "2AF36CD78FBB7B585D9E3229BE66391A8BFCF1080318A5A532E7C24BC503A437434229393DA9A57FE4202508FCD2A700A19E599FA5A55D3DE7B867D7FEE6E901",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
 }
