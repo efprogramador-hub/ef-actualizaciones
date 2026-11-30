@@ -1,8 +1,8 @@
 {
   "programa": "ofix_bar",
-  "version": "1.0.10+11",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.10-11/OFIX_BAR_1.0.10-11.zip",
-  "sha256": "19075669a8092eb585004c07b18b5e14bf55b83ba5c1bc372eac77fc195b6877",
-  "firma": "9B9AA698F648868057AEF9CF70BA93993501EA49C07EC6F9CD49B3A3EF8659852676AC577DADC5EBF2D01B9833582A747F945006E049959025A79B00FB0ED807",
-  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
+  "version": "1.0.11+12",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.11-12/OFIX_BAR_1.0.11-12.zip",
+  "sha256": "d3c8061955dc9cce68d210cac4435def5d8fe3f1e3f60baaecd9c5183ca31aad",
+  "firma": "0845CA604F8F19ADBB782B6D536E4114C734BD001E6076A3848DF86A3FB0EE714B665C222F7B5F319D9D11874250B522A37658815A887083D87849901C90BA08",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
 }
