@@ -1,8 +1,8 @@
 {
   "programa": "ofix_bar_android_arm32",
-  "version": "1.0.10+11",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-android-v1.0.10-11/OFIX_BAR_1.0.10-11_arm32.apk",
-  "sha256": "0aa5dd168d3bb195052769726b9c2c98f26a1adfd71b56db2b299e0b7901d8da",
-  "firma": "C41477EC92B8A737A6158F739881C6D13206B5E1387DE100F79DA6F9AC8EE8DD05E2D57944B56F97CEF881157FDFCA63A87B8E11B70374C66C372B80A95C7D0D",
-  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
+  "version": "1.0.11+12",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-android-v1.0.11-12/OFIX_BAR_1.0.11-12_arm32.apk",
+  "sha256": "7c0dae43dbf80066d30473234164454222a3eaa4cfde6966c5d17de532b97192",
+  "firma": "093B5DFEA4E3AB2CC97B063D8AF2D91224E270A90825F7043DBF1CECBBC279B5D12E2BBF2481969A5A6129C46D953093E1CA7E1AA9E49F752DA3924CC8852203",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
 }
