@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.21+22",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.21-22/BoutiqueEF_1.0.21-22.zip",
-  "sha256": "87232a32464b575dfded5d85baa39e3c8fb0c2fd17d0f868dcf79d20a42ca550",
-  "firma": "B22ED08F75EDB55E3A971A7C3D6D2BA7E8AFBA535D8AE81269E5248F36AEAB03C0D3C70C36595130328BD25392C42AA5BC9816481106B2374B5FDE242D5C7800",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo VIGÍA DE LA PC (Configuración, solo el administrador, apagado de fábrica): un programa de fondo que, con el permiso del cliente, cuida la computadora aunque la caja esté cerrada."
+  "version": "1.0.22+23",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.22-23/BoutiqueEF_1.0.22-23.zip",
+  "sha256": "a79b3f88e8e04665cd57f22fae007cfaa0475e1a374e7d0e28059993bf06f85c",
+  "firma": "50CBF92AC0025A4DBC9480EE3D4C98D248E3DDF1577C059DA6CFF47F2C65F077A7D14F034D8176C48243BD7BAA85D5DBE28D0DBC380539108A0D647A0D064502",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo botón SUSPENDIDOS en Configuración → Usuarios: un usuario suspendido deja de verse y de poder entrar, conserva su historial y se restaura con autorización."
 }
