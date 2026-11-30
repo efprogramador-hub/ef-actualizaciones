@@ -1,8 +1,8 @@
 {
   "programa": "ofix_ropa_android_arm32",
-  "version": "1.0.8+9",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.8-9/OFIX_ROPA_1.0.8-9_arm32.apk",
-  "sha256": "14e7aa28a83062c2e0c1f2acf2ec9534430e2cfeab2f7873a9901354a543e0b4",
-  "firma": "90B823145C27B30083BBD05CE3323E2A673CCBB5D440A2C071A530C2C84CBAB40C3179F99F4B6CDE35A298E6DFD3FEC0636B778381149CF6BE92F24E2A94010F",
-  "notas": "OFIX: arregla el error que aparecía cada vez que se cerraba la ventana del programa (Windows mostraba que dejó de funcionar). Ahora cierra normal."
+  "version": "1.0.9+10",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.9-10/OFIX_ROPA_1.0.9-10_arm32.apk",
+  "sha256": "25c306380c2d9da9dfe2f9215965b6d3440a52a7c6f9c68c3b898118eaba3f32",
+  "firma": "ECE3BAF350D4F218C0637D526D9E17436E381AD5B1F6E98D8441D6262D829B8858C54795F9C8F457EF1CA80B609FEBE515AA72B2AE957290947D502B8A86DB05",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
 }
