@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.33+34",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.33-34/RestauranteBarEF_1.0.33-34.zip",
-  "sha256": "4c54cb7e526d033cd5a8537a13c1309198ccefee7fd831a6507ec876c8005bc3",
-  "firma": "B5EDEE3BB07CCFF922ABF22157C43E8AEFCAF1293A6D0699C1DC22B04789E965CA6CFB4FA9E8B1B86317F3454E125BDAF547FC47A034700D8807E537AAB59401",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo botón SUSPENDIDOS en Configuración → Usuarios: un usuario suspendido deja de verse y de poder entrar, conserva su historial y se restaura con autorización."
+  "version": "1.0.34+35",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.34-35/RestauranteBarEF_1.0.34-35.zip",
+  "sha256": "4110fe496dc12065d9e665e680de5f614f6b0c85c58ffebc5163545b56596bf7",
+  "firma": "1EF03E31EB8EA971444DC1C95AF617426E769B67149B1937CD09B753ED7C2764E4CDE4FF4C7253045A2E3FF2A8F4432DF01EB67AC1F59616E3C0A90317F97D0D",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Lector de huellas (HID DigitalPersona U.are.U 4500, Windows): Configuración → Huellas y asistencia en 3 pasos (lector, dar de alta, verificar); sirve para entrar y checar asistencia, y el PIN sigue valiendo. La PC necesita instalado el kit del lector."
 }
