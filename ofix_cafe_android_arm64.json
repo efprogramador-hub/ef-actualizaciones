@@ -1,8 +1,8 @@
 {
   "programa": "ofix_cafe_android_arm64",
-  "version": "1.0.10+11",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-android-v1.0.10-11/OFIX_CAFE_1.0.10-11_arm64.apk",
-  "sha256": "1167d3adc4e7a60a3d63345ca7691584a11f35c3bc014228ff73ac582478d5bb",
-  "firma": "4EF710F9A7751143848CD1736B23D7F1410CBF68FF49F7811358FAA2DD55D3D2DDEABDA148AAC9CC9056626E17892D5ECAE5A4FA3CE0E5E63FF2CEA11E357E0A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
+  "version": "1.0.11+12",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-android-v1.0.11-12/OFIX_CAFE_1.0.11-12_arm64.apk",
+  "sha256": "30da9d4e481d090108971478a982e94df102a3b75d692feb59d4c7dd42e913df",
+  "firma": "37990A77C1B2504035FF4594EA4FDEC8B42B983AD368B02111F3203558EF8E61928FF22DB6F6D89C548BE09B2D031B13C5FA4EB928A860CF0BC63EE2334B9D02",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva pantalla ASISTENCIA: primera checada, última y horas por día y empleado (la manda la caja con lector de huellas)."
 }
