@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.23+24",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.23-24/BoutiqueEF_1.0.23-24_arm32.apk",
-  "sha256": "a86da5612837a36c78669448c2e7f729adfd65700aa38fd64be21f7f38b1b2ee",
-  "firma": "184412FFFCB1244A8A41376B342658E9A28518B7FA000C68BE693ED3A4FD201C62A1F30A4BD715B4A8E54E2B914AD385CEA79A7214E27E65B99A401A5CD5A901",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Lector de huellas (HID DigitalPersona U.are.U 4500, Windows): Configuración → Huellas y asistencia en 3 pasos (lector, dar de alta, verificar); sirve para entrar y checar asistencia, y el PIN sigue valiendo. La PC necesita instalado el kit del lector."
+  "version": "1.0.24+25",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.24-25/BoutiqueEF_1.0.24-25_arm32.apk",
+  "sha256": "be728c39fe6c2acf0fb68e69102a33ddb5b8212940a9ae36244e79380a06175d",
+  "firma": "3D00D544DE501E5C5A3CC92F49B453FB6BFFB3CBD340B58FA3F7C79E48EEDF678025215521B2A252A1037503D32BD5ADD87DA3AB6239081D9C64578CC94FD60D",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Con el lector de huellas encendido, la pantalla de entrada espera el dedo sola: ya no se pulsa Entrar con huella. Cada entrada queda anotada en la bitácora (ACCESO, con PIN o huella). La asistencia se checa con el botón ASISTENCIA dentro del programa. El PIN sigue valiendo."
 }
