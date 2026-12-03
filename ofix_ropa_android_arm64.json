@@ -1,8 +1,8 @@
 {
   "programa": "ofix_ropa_android_arm64",
-  "version": "1.0.9+10",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.9-10/OFIX_ROPA_1.0.9-10_arm64.apk",
-  "sha256": "11f6f5ed62f0dda36eddece7d48f71a8411263cdbdd3725a7ae47bbeeb6f0044",
-  "firma": "E99FF4EEE6F7C57B624E313A218382A165BFB00172E8296C4AA2FB086F706AA900E822671CB8137A9CA8763D107CEF81AAC784AE0BAEEB7226F2C52529F07A04",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
+  "version": "1.0.10+11",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.10-11/OFIX_ROPA_1.0.10-11_arm64.apk",
+  "sha256": "cf68f975280e17d58eafb803dea362788d7c1e3fec016876d189742755c8c0ba",
+  "firma": "7342AF2CB48CFF50FEC66BB694301970440FB74C3A9D23A197C837FE4B963885FB3B89DC517C9F3CEB3DF9B3B0F7E4F1C58F485DA92157569CB2BDA49263D600",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva pantalla ASISTENCIA: primera checada, última y horas por día y empleado (la manda la caja con lector de huellas)."
 }
