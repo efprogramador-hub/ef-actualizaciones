@@ -1,8 +1,8 @@
 {
   "programa": "ofix_masa",
-  "version": "1.0.8+9",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-v1.0.8-9/OFIX_MASA_1.0.8-9.zip",
-  "sha256": "d8b9d97e86de46fccb596d6b6e1cd31d87ee0311c84e9b6b8083939eebd7dd90",
-  "firma": "FA6754F689D4E0113BCA08E9B43CD9A1F14CAF6AB5645D9F6D91F979D622072506B3D9AA52BC0C39721EA33AB060285F0292CA23A94131661BF2402F13CD980A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
+  "version": "1.0.9+10",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-v1.0.9-10/OFIX_MASA_1.0.9-10.zip",
+  "sha256": "a665c16a015a047b024397a8695ac66ddd9f23bb99ec327dc301f7a426e1ba61",
+  "firma": "82DD094640F004C5A893AD8BD69D0591ACF13129406B3659B0314F7C235AB09D8B61995EDA047983CFB8F1C0A77C11720AC03857F8EEA922AA32B9657E65A609",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva pantalla ASISTENCIA: primera checada, última y horas por día y empleado (la manda la caja con lector de huellas)."
 }
