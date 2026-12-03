@@ -1,8 +1,8 @@
 {
   "programa": "ofix_cafe",
-  "version": "1.0.10+11",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-v1.0.10-11/OFIX_CAFE_1.0.10-11.zip",
-  "sha256": "1f4af1ec8fbdd6ed3c73c5e87534277edc8f87d4d8f6cd573e4a052c57d89f84",
-  "firma": "96E518013EA9B59E3501C13B89A8B2233AE0E48DDEF720C8078D6E2C47F7121E650D9D2CEB24432433EE805A9908102D41A3A0985556209ABF93BFC603CA0E01",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
+  "version": "1.0.11+12",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-v1.0.11-12/OFIX_CAFE_1.0.11-12.zip",
+  "sha256": "a39ee0d20faed1780cedccd36d4889fde89c2a13e742b09172a4f402b7c83766",
+  "firma": "3089511E200650982D412429F4C5C84A698CB19F58DD95F8CD74241D7A03712039CAD7C7B21E2D833A6EB2457A995A03AA7343A946D9C4CB0EB6726AEEB30406",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva pantalla ASISTENCIA: primera checada, última y horas por día y empleado (la manda la caja con lector de huellas)."
 }
