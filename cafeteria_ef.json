@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.27+28",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.27-28/CafeteriaEF_1.0.27-28.zip",
-  "sha256": "1d155ec41e072354e7767d3700a69068a6f663a47bd04cb4713a1e1f97c34cf3",
-  "firma": "D8C27E2BF8026EE2973F9ECB4F48C5456ECC3B13CB03AB33E53150F90B970BAD580DD90A72D3812D52EA7507C2DCC97436D8DD26D178AEC0E3EAE49633B14406",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Lector de huellas (HID DigitalPersona U.are.U 4500, Windows): Configuración → Huellas y asistencia en 3 pasos (lector, dar de alta, verificar); sirve para entrar y checar asistencia, y el PIN sigue valiendo. La PC necesita instalado el kit del lector."
+  "version": "1.0.28+29",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.28-29/CafeteriaEF_1.0.28-29.zip",
+  "sha256": "98acf957b77de505822e6ff892e587db3ce64bf05cb5ecb3055446d212c955b0",
+  "firma": "D82EC1AEAE6BCEB7CEBE99C241D50778324F269315138F61C9ABB369BEB06F90C322573E4EF14DD585BA6FAD03902EBE39D7806EAFC13DB18973623598CE7807",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Con el lector de huellas encendido, la pantalla de entrada espera el dedo sola: ya no se pulsa Entrar con huella. Cada entrada queda anotada en la bitácora (ACCESO, con PIN o huella). La asistencia se checa con el botón ASISTENCIA dentro del programa. El PIN sigue valiendo."
 }
