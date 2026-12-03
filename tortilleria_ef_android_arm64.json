@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm64",
-  "version": "1.0.20+21",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.20-21/TortilleriaEF_1.0.20-21_arm64.apk",
-  "sha256": "66fb8dd4ecb2c52969de6a92aa807d29c0d109f7b37b2567ac916e65b03dfdc4",
-  "firma": "D8ED813C4F76D5EA887BC0BD4AD31FE80DC34D9AA0D4B23E79B18F654C70F6AF47C1ECB446D4E51BB658F3D76647C533502F7DCA0433995A1E1FDDD10DB9430D",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Lector de huellas (HID DigitalPersona U.are.U 4500, Windows): Configuración → Huellas y asistencia en 3 pasos (lector, dar de alta, verificar); sirve para entrar y checar asistencia, y el PIN sigue valiendo. La PC necesita instalado el kit del lector."
+  "version": "1.0.21+22",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.21-22/TortilleriaEF_1.0.21-22_arm64.apk",
+  "sha256": "d860681b334e4f9c49f0ae0b9eabc0fb2165a886c961ddc331222b17ad7c8e3e",
+  "firma": "A1085AF8E24976A374BA660D4A772810409B2D5DD3CF82BAFC864D5282FF0773E91B4CCC72CBF502657947450EE3242608EB8AD2BDC13DFDCD9721F68D2B4201",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Caja reacomodada: venta neta, cuadre de caja, pesos y dólares, y botones a un lado. Corregido: el descuento se restaba dos veces en la venta neta (caja, Corte X, Corte Z, Reporte y lo que se envía a OFIX_MASA). Nuevo: botón Enviar a OFIX_MASA, pedidos resguardados, entrar con la huella sin pulsar nada, registro de ACCESO y botón ASISTENCIA dentro del programa."
 }
