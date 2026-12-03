@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.26+27",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.26-27/CafeteriaEF_1.0.26-27.zip",
-  "sha256": "31010ccbf93496649679dbd625aa390792ea11a3d6f2c746355db5ed52372533",
-  "firma": "B9E61AD87A43739CED6B36F115833653885ED371F8BB0268E2C049A4457608089E6B4D8ABB0780571C2B2E9A325E3C98A47E62A456BB68A54B34B35857679F09",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo botón SUSPENDIDOS en Configuración → Usuarios: un usuario suspendido deja de verse y de poder entrar, conserva su historial y se restaura con autorización."
+  "version": "1.0.27+28",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.27-28/CafeteriaEF_1.0.27-28.zip",
+  "sha256": "1d155ec41e072354e7767d3700a69068a6f663a47bd04cb4713a1e1f97c34cf3",
+  "firma": "D8C27E2BF8026EE2973F9ECB4F48C5456ECC3B13CB03AB33E53150F90B970BAD580DD90A72D3812D52EA7507C2DCC97436D8DD26D178AEC0E3EAE49633B14406",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Lector de huellas (HID DigitalPersona U.are.U 4500, Windows): Configuración → Huellas y asistencia en 3 pasos (lector, dar de alta, verificar); sirve para entrar y checar asistencia, y el PIN sigue valiendo. La PC necesita instalado el kit del lector."
 }
