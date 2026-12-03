@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.19+20",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.19-20/TortilleriaEF_1.0.19-20_arm32.apk",
-  "sha256": "aec664ef00324cccdc34da183997462e16d7ba750a83841e8c6bc5d5ca243487",
-  "firma": "0AF673AE535CDD4E78A2EF80D39555F5FA0075930D25176EB80A7FD7CB43A77E8E47A8979288CD989210407B89B8ECCC5C3C9A0124DB00FE5ABB752F8E017303",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo botón SUSPENDIDOS en Configuración → Usuarios: un usuario suspendido deja de verse y de poder entrar, conserva su historial y se restaura con autorización."
+  "version": "1.0.20+21",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.20-21/TortilleriaEF_1.0.20-21_arm32.apk",
+  "sha256": "715286f4dfbfda0992bf9c0b79fb47acc1f3b49badaa3a5aa66cb2c03826d1c5",
+  "firma": "0A8F4DD1526264B9C731583D37AACF8E7FA652B0645F3711F49B04870059C78DF63F9AFF3723324D77FB8CB76A2BD74467D345607DE99AA309B1DD551E8F5202",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Lector de huellas (HID DigitalPersona U.are.U 4500, Windows): Configuración → Huellas y asistencia en 3 pasos (lector, dar de alta, verificar); sirve para entrar y checar asistencia, y el PIN sigue valiendo. La PC necesita instalado el kit del lector."
 }
