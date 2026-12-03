@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm32",
-  "version": "1.0.33+34",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.33-34/RestauranteBarEF_1.0.33-34_arm32.apk",
-  "sha256": "b2dcffa266cd8cb73ccc67badeccbbc0ba81be891c604603bbfac6344741e87b",
-  "firma": "B268CAE0B977A0B9119A41BE8FF69362FACA093813B2E55538DFD3EC2E8E99926E4F57A9F171937C593A58A753D65A5C5BFABDAF16C6CE53090E72377C8C3105",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo botón SUSPENDIDOS en Configuración → Usuarios: un usuario suspendido deja de verse y de poder entrar, conserva su historial y se restaura con autorización."
+  "version": "1.0.34+35",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.34-35/RestauranteBarEF_1.0.34-35_arm32.apk",
+  "sha256": "dc7faa0c4110aaa0f1d3868303730859da02605c3f56aa1ee43e3b490e91f0e2",
+  "firma": "F44EAFD3F54921CBDA89A94DF0CFB829EAFB9120F935C4F407F60C5E517FE630022DFE92610B36ABE765B7A11F3ACE38C58B8B1ECB98680ACB5607A76DEE9008",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Lector de huellas (HID DigitalPersona U.are.U 4500, Windows): Configuración → Huellas y asistencia en 3 pasos (lector, dar de alta, verificar); sirve para entrar y checar asistencia, y el PIN sigue valiendo. La PC necesita instalado el kit del lector."
 }
