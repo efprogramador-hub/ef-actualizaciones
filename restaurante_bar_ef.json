@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.35+36",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.35-36/RestauranteBarEF_1.0.35-36.zip",
-  "sha256": "0e505709a753fc0829f929d15a018c9cb2e27be75167c5940144b71efe60887e",
-  "firma": "1CFC432148DB5EA7406DAEC9D825A8EB0C690D59E5271AACAC1902E5F6DC30A6E85934FCBC37A2F3D5E597FEE0697F85440B131FA9CE7E79C19EE2F80255E806",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Huella: un usuario suspendido ya no puede entrar con su huella."
+  "version": "1.0.36+37",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.36-37/RestauranteBarEF_1.0.36-37.zip",
+  "sha256": "dcd763b301eec85c5a5412ec88665869e2e86101580a7f3dea515eb2547864db",
+  "firma": "1C7DD88CA0D4FD03E9C6D06EB1CBA67E98E1D0364039B04AE57EB7B58A35F1493DD3B89BA03829ECDC507AF9060DE1A345F11D6F20728E925A0933AAA619F50B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Con el lector de huellas encendido, la pantalla de entrada espera el dedo sola: ya no se pulsa Entrar con huella. Cada entrada queda anotada en la bitácora (ACCESO, con PIN o huella). La asistencia se checa con el botón ASISTENCIA dentro del programa. El PIN sigue valiendo."
 }
