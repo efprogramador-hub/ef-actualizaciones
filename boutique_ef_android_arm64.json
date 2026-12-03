@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.22+23",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.22-23/BoutiqueEF_1.0.22-23_arm64.apk",
-  "sha256": "588578b690de9b6b89357cb50e43dd12db95d84b967e39ada101fe6ffa344dc7",
-  "firma": "B09E597A2F7A16C287E974C261C19ED0DD8DC86E224AFCB7818B270F676E87261FEF66F34E22FC447283D592F7D140286820BB7FA884CCBD793E5F0240A8200C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nuevo botón SUSPENDIDOS en Configuración → Usuarios: un usuario suspendido deja de verse y de poder entrar, conserva su historial y se restaura con autorización."
+  "version": "1.0.23+24",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.23-24/BoutiqueEF_1.0.23-24_arm64.apk",
+  "sha256": "5e0b05541de86240a8eb46fa3053fa356ba90659aba8ea7ec7532c6140b51f41",
+  "firma": "C2387615B8C06897435EC073D63F5C19AB6DD63B985EDD1EADCBFF88DFAB37CFCB46FC69D1A2C03B7E53D40E82E87069B394579B5B8D99A4CF1B70F7777CCA09",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Lector de huellas (HID DigitalPersona U.are.U 4500, Windows): Configuración → Huellas y asistencia en 3 pasos (lector, dar de alta, verificar); sirve para entrar y checar asistencia, y el PIN sigue valiendo. La PC necesita instalado el kit del lector."
 }
