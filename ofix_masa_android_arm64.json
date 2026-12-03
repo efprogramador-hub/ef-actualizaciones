@@ -1,8 +1,8 @@
 {
   "programa": "ofix_masa_android_arm64",
-  "version": "1.0.8+9",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.8-9/OFIX_MASA_1.0.8-9_arm64.apk",
-  "sha256": "cb8cb6e217261f4c05398543fc3c88e58ce63f4f4277278676a1db2b18eb00c9",
-  "firma": "2AF36CD78FBB7B585D9E3229BE66391A8BFCF1080318A5A532E7C24BC503A437434229393DA9A57FE4202508FCD2A700A19E599FA5A55D3DE7B867D7FEE6E901",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
+  "version": "1.0.9+10",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.9-10/OFIX_MASA_1.0.9-10_arm64.apk",
+  "sha256": "476a8f48244abb177d3aff02a036aacf02d12b293b78273960205072e3745344",
+  "firma": "795A3D881CADB2F4BB8A20FE95E41527B4FD23A5DACE8EBDB7B59E2164AE768C86BB487185BD5080F1AC2B84A4F35C85FD723A6E1D38622186AA1A61C4635008",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva pantalla ASISTENCIA: primera checada, última y horas por día y empleado (la manda la caja con lector de huellas)."
 }
