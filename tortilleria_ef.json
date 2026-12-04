@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.22+23",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.22-23/TortilleriaEF_1.0.22-23.zip",
-  "sha256": "8646475e82dedd1bf59f3dc0b601cd37c92d13474f94b911238af2af94773b7b",
-  "firma": "6A1D107F9BFEE40C15F5FDAFCD0775A39A175351DDA895CC5B618EF80C241ECDFABDECEE6E58D7816237BF1DA0CD579F452003437B2E475DDC54F937ADEB4F0C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Con el lector de huellas encendido, donde el programa pide un PIN de autorización también vale el dedo: mismas reglas y permisos que el PIN, y queda anotado en la bitácora (ACCESO). El PIN sigue valiendo."
+  "version": "1.0.23+24",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.23-24/TortilleriaEF_1.0.23-24.zip",
+  "sha256": "23bf307db1c299e02f1865f402e98f702d1f28b3f60c210b7f7c0d491397e530",
+  "firma": "EC15E76FF96D20DADD3384AC679BC4A3A4D0224517B748E2B252BF3E9B0AAD08EB7B1481C18DA726EBC5B98ABF3FD303234A9D9C7EEDD59D81F025A8014C620D",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al restaurar un respaldo autorizado con huella, quién lo autorizó queda anotado en la bitácora (ACCESO) de la base restaurada."
 }
