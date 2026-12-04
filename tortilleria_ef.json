@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.24+25",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.24-25/TortilleriaEF_1.0.24-25.zip",
-  "sha256": "e9499278375560bba7dffecd6c30767d27095e13f1cccf21c005187283498d6b",
-  "firma": "07A07CB2E185AFFB9CA729D7D62C29409675EBB1192097F754BD2D3CFB31DA464B462A83FD6F7324516797070B8D743BD2B43FD2C21402FEFEFA7667CB9EF406",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Transparencia: cada autorización con PIN queda anotada en la bitácora (ACCESO) con el nombre de quien autorizó y para qué, igual que con la huella. El PIN nunca se escribe."
+  "version": "1.0.25+26",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.25-26/TortilleriaEF_1.0.25-26.zip",
+  "sha256": "26333a807fd9ddd380654de5f84b259aabe5b5727444007b299614a34b9b7280",
+  "firma": "2CFDC270679F1FD85131F5D533F957D540B4DB7B969A54C3D5E5E14AC0A577CDBF513ECF5827444A8377206E27116C1BD23DA3122828EEEA0BF23BC85A980908",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: todas las pestañas del mismo tamaño y ninguna escondida. Con la ventana chica muestran el nombre corto y al expandir el nombre completo; ASISTENCIA sigue la misma regla."
 }
