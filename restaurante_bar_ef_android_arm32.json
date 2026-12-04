@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm32",
-  "version": "1.0.39+40",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.39-40/RestauranteBarEF_1.0.39-40_arm32.apk",
-  "sha256": "de2c390c4fe844d1efe4ee022460551d114ddc3a1375b95121ea9183890f7847",
-  "firma": "D157E776DCF4E69211C88D5149AEE5717FE74BEE8B5151CB1CF79872430D1F539C87FAC7D6C9EA3AC2C5C6EDC3642464633A7B8B76779769FF5A410C92B3D50F",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Transparencia: cada autorización con PIN queda anotada en la bitácora (ACCESO) con el nombre de quien autorizó y para qué, igual que con la huella. El PIN nunca se escribe."
+  "version": "1.0.40+41",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.40-41/RestauranteBarEF_1.0.40-41_arm32.apk",
+  "sha256": "8bbc04b6f38e4daf0a897f2ca80b1e05a051159851b3c3acc53264a36abe4573",
+  "firma": "91747963EE9E9655CFF4400F7A1ACCA9A055C09D6333DD22A0E2B5698C0A69596791E7D154B4C1A14FA4117A24F0E04787B6FDD98D2D65E832884791E8D8D30D",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: todas las pestañas del mismo tamaño y ninguna escondida. Con la ventana chica muestran el nombre corto y al expandir el nombre completo; ASISTENCIA sigue la misma regla."
 }
