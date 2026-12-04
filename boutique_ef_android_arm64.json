@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.27+28",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.27-28/BoutiqueEF_1.0.27-28_arm64.apk",
-  "sha256": "6a2a6ba6e584fecd090a7512d24bfba2f8a6c213979d26c283d2be94ae7bfb9e",
-  "firma": "8FB89690051E7567ABE0480CAF91F71C3E590A42122F7801EA202384C41A0EAC983F68B743AC4F765898A162AF4110306A5CC508EFBBF6DB8DE3106F2AB66F02",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Transparencia: cada autorización con PIN queda anotada en la bitácora (ACCESO) con el nombre de quien autorizó y para qué, igual que con la huella. El PIN nunca se escribe."
+  "version": "1.0.28+29",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.28-29/BoutiqueEF_1.0.28-29_arm64.apk",
+  "sha256": "963cb076b942ee7126a0772375a75dcff8a994bd827691a4b6b1a1c997deb441",
+  "firma": "D08958488E466C971D6A4105CFB4E91F316E5D2AD07AFDFF93AF2DE0A42A2324F64F64E177EF0845C97ED2002908DBF1F6E0BC0E59A87D72CB042E0422D7D907",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: todas las pestañas del mismo tamaño y ninguna escondida. Con la ventana chica muestran el nombre corto y al expandir el nombre completo; ASISTENCIA sigue la misma regla."
 }
