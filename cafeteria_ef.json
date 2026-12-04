@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.30+31",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.30-31/CafeteriaEF_1.0.30-31.zip",
-  "sha256": "a512eec502e6d667fa97c6269d4d9d1657d6afa550d88f15e2a1fb45d0a6df77",
-  "firma": "76C063F190DA47BCFB3A2A43309049901A7B548F8ED18BE2DB96F7A42067328813DC0438FE6E7EDAA9FBDFB8429E93FCAABF492DC4050A24514C03B29D756008",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al restaurar un respaldo autorizado con huella, quién lo autorizó queda anotado en la bitácora (ACCESO) de la base restaurada."
+  "version": "1.0.31+32",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.31-32/CafeteriaEF_1.0.31-32.zip",
+  "sha256": "c4affd2c2565804c891ea181805bb29916d68267c2946ea008113f0f9b589b76",
+  "firma": "C527B7452B11A1C661117B8FAC41A006AD28F3EDB29738EFE193B1BFA12DAFCA1C7D3AB2B751CB73F6568C01A150B4044FD47C8FD5E0C62B0B90C7A6811CE50F",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Transparencia: cada autorización con PIN queda anotada en la bitácora (ACCESO) con el nombre de quien autorizó y para qué, igual que con la huella. El PIN nunca se escribe."
 }
