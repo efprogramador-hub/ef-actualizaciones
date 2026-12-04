@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm64",
-  "version": "1.0.28+29",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.28-29/CafeteriaEF_1.0.28-29_arm64.apk",
-  "sha256": "f6d994798a8e1802690741e1992e4b0480b49e28516af153aacf1a94f601006f",
-  "firma": "96442907C2555689C8155908730087C1A7FFCBEA9630773A14A7F128D4A3162668C2DBA23C820EFC0838DD411A505EBF840AF8D901D483C944EE76C2E2F73702",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Con el lector de huellas encendido, la pantalla de entrada espera el dedo sola: ya no se pulsa Entrar con huella. Cada entrada queda anotada en la bitácora (ACCESO, con PIN o huella). La asistencia se checa con el botón ASISTENCIA dentro del programa. El PIN sigue valiendo."
+  "version": "1.0.29+30",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.29-30/CafeteriaEF_1.0.29-30_arm64.apk",
+  "sha256": "3510171c780cbe3ca3b1f71806728d45a8d8dc5a3ca773faaed60b5c69c86fe8",
+  "firma": "49FD0628E0DDB26A2F9818C0568BC5EBFA8FEA63182B6D30DBF3E7465C77B95E6CD724810E72AC272EA31B8B4BBFA42BB87EAC10FD440362F6CC4E86395CDC0A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Con el lector de huellas encendido, donde el programa pide un PIN de autorización también vale el dedo: mismas reglas y permisos que el PIN, y queda anotado en la bitácora (ACCESO). El PIN sigue valiendo."
 }
