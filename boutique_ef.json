@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.26+27",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.26-27/BoutiqueEF_1.0.26-27.zip",
-  "sha256": "455a06c3db2fc35d82318cd3645bf3de0502c3ef0e7c563281f1a27b4d197ea2",
-  "firma": "301126EA2357916D3F33247344DFE086FF70B28EC4FB58E505402289CCB38A7649AAAD629C0EC32FC792961D19F13B665DE08E291C688CB87BB27B35BE7CC602",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al restaurar un respaldo autorizado con huella, quién lo autorizó queda anotado en la bitácora (ACCESO) de la base restaurada."
+  "version": "1.0.27+28",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.27-28/BoutiqueEF_1.0.27-28.zip",
+  "sha256": "f267793c73bd4ad62fe4977899c48a6745afdbd35c224b238622b22caaa60185",
+  "firma": "7CAF34A86873E920A48EFF85E8B0E2F19C219079D1E05FE671FBF93CABECC2ABD2D359E455B9E2CBF23F4603966552C07B81FF855E023F20EFC518E030EBAD00",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Transparencia: cada autorización con PIN queda anotada en la bitácora (ACCESO) con el nombre de quien autorizó y para qué, igual que con la huella. El PIN nunca se escribe."
 }
