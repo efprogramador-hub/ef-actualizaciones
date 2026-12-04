@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.21+22",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.21-22/TortilleriaEF_1.0.21-22_arm32.apk",
-  "sha256": "7447ca2c1ab73b56bc0333c1018811a20c597e973b9159cbb24222d9ea2ff614",
-  "firma": "E62E1896D4B7AD0132FFB5E464CA31BCBD9A23D0E6251C3640FA3E4653B6FACE6F9A6891C74DACB66FA513810560C1342219495E2D46858CF50B6F66257EDF0D",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Caja reacomodada: venta neta, cuadre de caja, pesos y dólares, y botones a un lado. Corregido: el descuento se restaba dos veces en la venta neta (caja, Corte X, Corte Z, Reporte y lo que se envía a OFIX_MASA). Nuevo: botón Enviar a OFIX_MASA, pedidos resguardados, entrar con la huella sin pulsar nada, registro de ACCESO y botón ASISTENCIA dentro del programa."
+  "version": "1.0.22+23",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.22-23/TortilleriaEF_1.0.22-23_arm32.apk",
+  "sha256": "eec341b0b1e8a03c400241be36c2c1beb681e1ba462b431bcaa13817af8e8779",
+  "firma": "ECE84E95E2D655761BA65B3036C964AD4D1879A26426FD85F7BF9CAFA3EAD2486FF827B5ABD48C0CEB15FEFCEDD261FB91C0EE669307FA02D4B8028E63ED3C05",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Con el lector de huellas encendido, donde el programa pide un PIN de autorización también vale el dedo: mismas reglas y permisos que el PIN, y queda anotado en la bitácora (ACCESO). El PIN sigue valiendo."
 }
