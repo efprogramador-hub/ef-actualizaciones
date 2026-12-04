@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.23+24",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.23-24/TortilleriaEF_1.0.23-24_arm32.apk",
-  "sha256": "df8d9841d58ebf6d26ca376b23a8023121f6b83bd99be6469a03cacdd27c734f",
-  "firma": "E4BB5C0E47270F55CDFC769410D5131F53D33F1CA3635649E6F7A1DFA787F3F22407B92661ECF5727CE3CB9EC37C272B82EACE04DED2AF2DFD1BAFC11C61BB02",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al restaurar un respaldo autorizado con huella, quién lo autorizó queda anotado en la bitácora (ACCESO) de la base restaurada."
+  "version": "1.0.24+25",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.24-25/TortilleriaEF_1.0.24-25_arm32.apk",
+  "sha256": "3b8e3a0df188bcfa0b3dc1073b75c80c85b8d7079656aa5317711de35f47a182",
+  "firma": "A048F3612C34FBFFBBEF36987AB03268E45B39723384CB1DA8D626A6A5BAE36178315F5CA7FCEB528225E7E9F8C7362E15DC6D9C8936A768BFB4E3A3F3342303",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Transparencia: cada autorización con PIN queda anotada en la bitácora (ACCESO) con el nombre de quien autorizó y para qué, igual que con la huella. El PIN nunca se escribe."
 }
