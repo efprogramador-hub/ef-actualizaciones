@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.39+40",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.39-40/RestauranteBarEF_1.0.39-40.zip",
-  "sha256": "4f31465ade4a96386ca5cd5116d309675b685090b249a333c0aec33dbcb7365a",
-  "firma": "E50B5A24287F3375D2CF94E92EB8EC73347110B9ACE41A4C88F7F0F65C5B3645A8CA4A5E3F11C854E9F57609579EDFD7F816F963D181334EC5FFFE349C733804",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Transparencia: cada autorización con PIN queda anotada en la bitácora (ACCESO) con el nombre de quien autorizó y para qué, igual que con la huella. El PIN nunca se escribe."
+  "version": "1.0.40+41",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.40-41/RestauranteBarEF_1.0.40-41.zip",
+  "sha256": "0ca091485e1484a72797ccbb325fb092e2c828c12430fb914d36dcdbfe8d2576",
+  "firma": "EE1752DECFB852D5A5EA5A511293C0FE0875522F22A1C15BCBDBD93B3A18A9924BB3B8AD644067A35FCF746D4E49ED35AD3043D0F1EF7C2C043B77B82340110A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: todas las pestañas del mismo tamaño y ninguna escondida. Con la ventana chica muestran el nombre corto y al expandir el nombre completo; ASISTENCIA sigue la misma regla."
 }
