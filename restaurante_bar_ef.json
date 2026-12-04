@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.37+38",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.37-38/RestauranteBarEF_1.0.37-38.zip",
-  "sha256": "428ff9106ca25af0303c727c049c67d5f47f7c7ec33b1baf4f93c89e0e0fd6eb",
-  "firma": "242313A55AD0C87C81D8EE8236AEF01F3AB5DEC405B8F857A265392C8997813B5845A318760DCFA8B9D65898BF0D1DAA7D6D4DCEBB30BB26EF367CE12EED9F02",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Con el lector de huellas encendido, donde el programa pide un PIN de autorización también vale el dedo: mismas reglas y permisos que el PIN, y queda anotado en la bitácora (ACCESO). El PIN sigue valiendo."
+  "version": "1.0.38+39",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.38-39/RestauranteBarEF_1.0.38-39.zip",
+  "sha256": "b5367629a7c673906b13ec5c693802169b719123586b35d4ad8ff52ea17b42c9",
+  "firma": "96D0B2E0AF4A92CC56DCAB2786D833C632409A141F76ACF71800BBC9FABD53EACEBB3275D941A306CE4ADA8CD3B31675B1A287316BA4B3D43EDC240C3D8D5E01",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al restaurar un respaldo autorizado con huella, quién lo autorizó queda anotado en la bitácora (ACCESO) de la base restaurada."
 }
