@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.24+25",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.24-25/BoutiqueEF_1.0.24-25.zip",
-  "sha256": "408901c9f0a56eef83cff27741ca25c77a03d1383f68ae4fd5aa9402514768b2",
-  "firma": "9BFDAB70142C8BB0E2A84CF6A34DD9FF2B045788DA6A205B93D04CCA7DA5594D4A6C251AD8AE516E203D2CC7438D7C40EB673685A3DC533F450C3847EFB71200",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Con el lector de huellas encendido, la pantalla de entrada espera el dedo sola: ya no se pulsa Entrar con huella. Cada entrada queda anotada en la bitácora (ACCESO, con PIN o huella). La asistencia se checa con el botón ASISTENCIA dentro del programa. El PIN sigue valiendo."
+  "version": "1.0.25+26",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.25-26/BoutiqueEF_1.0.25-26.zip",
+  "sha256": "d190d769b4d731707b7ea7e6fd24ae2981f0cb8dbaeb162cad4652f2ac9cfa10",
+  "firma": "3E2311ED633DEA743B9C0F85AC1842051EA32ADC7348DD09A2AEF095E7F23A6AB43402A09D2203A59AAAA0CB92772C149C70A4942B54C4776592D5962E18A30D",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Con el lector de huellas encendido, donde el programa pide un PIN de autorización también vale el dedo: mismas reglas y permisos que el PIN, y queda anotado en la bitácora (ACCESO). El PIN sigue valiendo."
 }
