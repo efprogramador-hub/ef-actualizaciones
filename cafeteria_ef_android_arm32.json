@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.31+32",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.31-32/CafeteriaEF_1.0.31-32_arm32.apk",
-  "sha256": "b8387f50b1fe0303670fa9fe33a7cd6fe2799ff713918973e4945060b1916d1e",
-  "firma": "6B3B514F0276561DE9D66A43E32762B77F72AAAC133ADA8D2AFDE9BAA8D7816F8EC6BCED43B422350F7F830E26145380CE3884FB1DC44942383392FF6271150A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Transparencia: cada autorización con PIN queda anotada en la bitácora (ACCESO) con el nombre de quien autorizó y para qué, igual que con la huella. El PIN nunca se escribe."
+  "version": "1.0.32+33",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.32-33/CafeteriaEF_1.0.32-33_arm32.apk",
+  "sha256": "cecb9484788cc2bb186114d669c9d46dbaa24222b238559458e9d17c0aa45584",
+  "firma": "A56BB8CAFF69A70D6EFB38141016F9E2C43A2E5FC294A3C1CED9A62B1663C20EC115D866DB20D945E32EC6116F2A9D074BB4602565CC1CB45042E02037738907",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: todas las pestañas del mismo tamaño y ninguna escondida. Con la ventana chica muestran el nombre corto y al expandir el nombre completo; ASISTENCIA sigue la misma regla."
 }
