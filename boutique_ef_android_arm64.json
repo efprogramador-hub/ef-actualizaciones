@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.25+26",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.25-26/BoutiqueEF_1.0.25-26_arm64.apk",
-  "sha256": "d61414c34c42ef2c4bc600629e43618e6434e9e8008882693a5eadfedb08ab1f",
-  "firma": "3F9AEB34741561D672384506B23022ECB7AF1DC029F10DE13C59B5E5FCA1F81866EB21D4A1C74C00CD4ADD68C296D04963E3C9489426F2261752EDB6CDBA7009",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Con el lector de huellas encendido, donde el programa pide un PIN de autorización también vale el dedo: mismas reglas y permisos que el PIN, y queda anotado en la bitácora (ACCESO). El PIN sigue valiendo."
+  "version": "1.0.26+27",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.26-27/BoutiqueEF_1.0.26-27_arm64.apk",
+  "sha256": "9cf5be8ccd50fbf461aea16de35bc73504e26238877817b308e80adbe1119ddd",
+  "firma": "20C52087F6FF727599B85B9E2438A4FBB80466EDB14AB1C6E3D06709C3E99FC85FE920B7265CF17D9F4301640DD805829B66734B8464B9345E6D3252A0185705",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al restaurar un respaldo autorizado con huella, quién lo autorizó queda anotado en la bitácora (ACCESO) de la base restaurada."
 }
