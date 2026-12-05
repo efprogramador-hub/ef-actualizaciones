@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.42+43",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.42-43/RestauranteBarEF_1.0.42-43.zip",
-  "sha256": "ea9d412ff8c91f9757722fa00416d2473e285a214ec41d13fb84a51fc26ec8b5",
-  "firma": "CD08348B7C745B540301A6930125C4CC5C282C6A19325824576FCB5CAB327AD2193EED791367CC49939206D46287E05FC4A6CA89CB28250F1FF6C4505A6B7901",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
+  "version": "1.0.43+44",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.43-44/RestauranteBarEF_1.0.43-44.zip",
+  "sha256": "aada473c15ca5746f927750af2dca1701e09f4c6e16a88d9e8081b26eaec08ed",
+  "firma": "2AB6F823D6F4D8A61C17D0BEEDE5DC4C21545C06B10DB453B8394EAFD668DBB36D0D367CE9750388D3D382776B50F7D26C3D9BF73F2C138B31EE5228BA988C02",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: sección aparte debajo de HUELLAS, con interruptor de HORA DE COMIDA (4 checadas, la comida se paga). El día lo marca el INICIO DEL DÍA DE NEGOCIO. Reporte con ticket y Excel. Casilla nueva en Perfiles: Asistencia. Actualizar la caja y OFIX."
 }
