@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.29+30",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.29-30/BoutiqueEF_1.0.29-30.zip",
-  "sha256": "b8f8925aa4215efc42e29758c4a00940f812e3f184227b58442c202d45553d6d",
-  "firma": "151B005EA6E9F2760A096FC24E06F557553A19B50D1F5274961B19805691357C59317A02B755ECE059E8258412F4CE0E8027DEC971C559381CCBB24CFA846009",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: con la ventana expandida las pestañas terminan donde empieza el carrito, en todos los usuarios. Con la ventana chica queda como estaba."
+  "version": "1.0.30+31",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.30-31/BoutiqueEF_1.0.30-31.zip",
+  "sha256": "5d3d6ae7d7f9505cd0a3fdaf0352f1598537553424015b5b4acad1b26fbd5883",
+  "firma": "99D1E59CBC9414E4E26F0EDE88DE0F020938E3B1B748A68D01A5E5223BC0E624A1C76866FAECDB630826E91AEC399C1EF7520570F09956AE0CA045381CB36E00",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
 }
