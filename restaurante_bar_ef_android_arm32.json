@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm32",
-  "version": "1.0.41+42",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.41-42/RestauranteBarEF_1.0.41-42_arm32.apk",
-  "sha256": "41c6e0ff79085adf51ead447ae49f48d28d30bc8462d8f4b4274b71dc2acf54a",
-  "firma": "0EED8CF9ECF3332D6356DD4CC2F3DBE951C259B3F2B72B95CCE8D5678BDC3C273936BE50B0F47D912C8A2300AB7821EC501CCCB16863694F403209B31ADA5F04",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: con la ventana expandida las pestañas terminan donde empieza el carrito, en todos los usuarios. Con la ventana chica queda como estaba."
+  "version": "1.0.42+43",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.42-43/RestauranteBarEF_1.0.42-43_arm32.apk",
+  "sha256": "5e27f09362c5077bd63fd80f5e5e15589f4098fae283ace9988a46853b9b2637",
+  "firma": "665A9DFF8B5C2F618D7FB26C250A0254BA13C16354727E71BCEE082DDF6A4EDF9F3F9EEA1EA3D4E70BB5CCEEF6080CB55E739749FBD448E61301CF01D71DAA0F",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
 }
