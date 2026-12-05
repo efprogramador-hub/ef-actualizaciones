@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.40+41",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.40-41/RestauranteBarEF_1.0.40-41_arm64.apk",
-  "sha256": "db5b3a77b60e22345e598cce449d8af364b41f3642b308ac4022446f6abf292f",
-  "firma": "FB50BC65108A1D1792004A81D333673F597066A45D77DDFDB7E19B62B3ECF0E1E4CA766B51460D9DADB4FB6156F84EAD6AA7491F665AA95FE3762B5D660C1D0A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: todas las pestañas del mismo tamaño y ninguna escondida. Con la ventana chica muestran el nombre corto y al expandir el nombre completo; ASISTENCIA sigue la misma regla."
+  "version": "1.0.41+42",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.41-42/RestauranteBarEF_1.0.41-42_arm64.apk",
+  "sha256": "a9d60bdb29799bfff890d624562a2209aaf3e84b0ff8bd7800b219d27fab30a7",
+  "firma": "1F3D2E65344CF614CF6F7A95719C630AD9BF0C93A59D53BC078BAC6B0743DFDD5CAA90E948DC252F69DF72B7248C444157FE06693075FB770A0467C416E7F10B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: con la ventana expandida las pestañas terminan donde empieza el carrito, en todos los usuarios. Con la ventana chica queda como estaba."
 }
