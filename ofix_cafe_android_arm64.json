@@ -1,8 +1,8 @@
 {
   "programa": "ofix_cafe_android_arm64",
-  "version": "1.0.11+12",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-android-v1.0.11-12/OFIX_CAFE_1.0.11-12_arm64.apk",
-  "sha256": "30da9d4e481d090108971478a982e94df102a3b75d692feb59d4c7dd42e913df",
-  "firma": "37990A77C1B2504035FF4594EA4FDEC8B42B983AD368B02111F3203558EF8E61928FF22DB6F6D89C548BE09B2D031B13C5FA4EB928A860CF0BC63EE2334B9D02",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva pantalla ASISTENCIA: primera checada, última y horas por día y empleado (la manda la caja con lector de huellas)."
+  "version": "1.0.12+13",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-android-v1.0.12-13/OFIX_CAFE_1.0.12-13_arm64.apk",
+  "sha256": "35aaa2c7c300bfa92464906c47e419170e175d461a9444328b32c531357f0c36",
+  "firma": "5DC6BAC1C84C9A6E8AC4C4464B8367428B86D5F8F997333D369546319ABF97F96E95E31D8AF9542150F40F9F4292FDB846886AD182EA8E36D7B0C6DB9856100A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: entrada, salida a comer, regreso, salida, cuánto duró la comida y la jornada; llegan los últimos 45 días en cada envío."
 }
