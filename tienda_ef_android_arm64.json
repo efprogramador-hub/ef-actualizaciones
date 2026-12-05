@@ -1,0 +1,8 @@
+{
+  "programa": "tienda_ef_android_arm64",
+  "version": "1.0.1+2",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.1-2/TiendaEF_1.0.1-2_arm64.apk",
+  "sha256": "07ea319bc590857fa23faff17c94d9ff2432088b10ed00471c4f629e0a0ddc33",
+  "firma": "C056DD1943C83BC790AB7BE81D3B1C0C945D1E64D0D138E13C7C2F663E3BDD8D2C2D2F98F3D249BCE546245BB99BD8F1AD59BE7F1C0BF8BCE43770E66D0F810B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TIENDA EF: Reabrir cuenta regresa los productos al carrito para corregir y cobrar de nuevo. Huellas, asistencia, bitácora de accesos, hora de la computadora, Vigía de la PC, visita del técnico, aviso al actualizar y barra de pestañas nueva. Se quitaron los restos de cafetería."
+}
