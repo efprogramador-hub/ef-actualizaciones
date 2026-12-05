@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.29+30",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.29-30/BoutiqueEF_1.0.29-30_arm64.apk",
-  "sha256": "7fdff7bf7263ff1f02da31f49be3bdba04eb2a09460d897a0ec39698e24a7710",
-  "firma": "9B38107F3C9AE17FFFF2906CBB5C388C5E8C83AF4E378DD6AA14BF28130BA2B0C6AF9443CD1C25668DF08CB5F213CBF358C4E32F3EFD5B4BB4EB4495261AA501",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: con la ventana expandida las pestañas terminan donde empieza el carrito, en todos los usuarios. Con la ventana chica queda como estaba."
+  "version": "1.0.30+31",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.30-31/BoutiqueEF_1.0.30-31_arm64.apk",
+  "sha256": "daebcce73dd7f20531300c2139e97d36d5d1cf825cc0ebfe74f9d8856a12112a",
+  "firma": "503A3623BEF5512015713EC6161B8C751DB007D638B1D443811E7F6FC8910FBEEF2A0937FB6F00225BF867CABA105987363AB8A5E3041F159F16B641AEFE370C",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
 }
