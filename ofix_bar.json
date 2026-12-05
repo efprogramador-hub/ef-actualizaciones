@@ -1,8 +1,8 @@
 {
   "programa": "ofix_bar",
-  "version": "1.0.11+12",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.11-12/OFIX_BAR_1.0.11-12.zip",
-  "sha256": "d3c8061955dc9cce68d210cac4435def5d8fe3f1e3f60baaecd9c5183ca31aad",
-  "firma": "0845CA604F8F19ADBB782B6D536E4114C734BD001E6076A3848DF86A3FB0EE714B665C222F7B5F319D9D11874250B522A37658815A887083D87849901C90BA08",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO botón BUSCAR ACTUALIZACIÓN en Configuración → Acerca del programa: busca en el momento, sin esperar a la revisión del día, y dice qué pasó."
+  "version": "1.0.12+13",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.12-13/OFIX_BAR_1.0.12-13.zip",
+  "sha256": "5bfa31e44de0c60ed8d762274ebac2586fb3b20bb35654f2ffe04cbf2005716c",
+  "firma": "90348BF00859AD74E53A922256B10460798ADD10883385F9C6DC402281016CB6360005B245AD51906EC5F256BEDE7E90112C87175CB353EEF37A487DD7008903",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: entrada, salida a comer, regreso, salida, cuánto duró la comida y la jornada; llegan los últimos 45 días en cada envío."
 }
