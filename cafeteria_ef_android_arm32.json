@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.34+35",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.34-35/CafeteriaEF_1.0.34-35_arm32.apk",
-  "sha256": "1d45be727dacea7ccc26747733949d6448af464eb1fdc4cf48c48193aa50bb8e",
-  "firma": "7F457A23C147C56B8800EE5E9673D65E800E328898A63B17827EA6525D8049DEA366FCAFA3E8400EA11C7B73A1133C35E30C7E5E44522F0C24496DB264B79F03",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
+  "version": "1.0.35+36",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.35-36/CafeteriaEF_1.0.35-36_arm32.apk",
+  "sha256": "e76f6efb0356777bd061aadee7c99c0c1e610db7fcf22352dc6ac5fc4f77d888",
+  "firma": "4354F69CB3369F4812B20445BF159817FC2B623E504F8CC8524FC16BB34FE9ABA5B3D78E3DF245038EDD86B4062288C5908422B6A941F5607971C1ECC76C9702",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: sección aparte debajo de HUELLAS, con interruptor de HORA DE COMIDA (4 checadas, la comida se paga). El día lo marca el INICIO DEL DÍA DE NEGOCIO. Reporte con ticket y Excel. Casilla nueva en Perfiles: Asistencia. Actualizar la caja y OFIX."
 }
