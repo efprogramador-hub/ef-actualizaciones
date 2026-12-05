@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.30+31",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.30-31/BoutiqueEF_1.0.30-31.zip",
-  "sha256": "5d3d6ae7d7f9505cd0a3fdaf0352f1598537553424015b5b4acad1b26fbd5883",
-  "firma": "99D1E59CBC9414E4E26F0EDE88DE0F020938E3B1B748A68D01A5E5223BC0E624A1C76866FAECDB630826E91AEC399C1EF7520570F09956AE0CA045381CB36E00",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
+  "version": "1.0.31+32",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.31-32/BoutiqueEF_1.0.31-32.zip",
+  "sha256": "f6cd78405bf10f82a6e44a39fdddeb99f88711c9da2b64976cd330d2d85063b6",
+  "firma": "F92B14B43EECB13B3FF4844BBD6288BBFA2D2073BADBF938E267423085C169CA3A050CD10CD3C4D216109FB39BB981CD31CCD2FC9A60E7C17210E43FE594E30A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: sección aparte debajo de HUELLAS, con interruptor de HORA DE COMIDA (4 checadas, la comida se paga). El día lo marca el INICIO DEL DÍA DE NEGOCIO. Reporte con ticket y Excel. Casilla nueva en Perfiles: Asistencia. Actualizar la caja y OFIX."
 }
