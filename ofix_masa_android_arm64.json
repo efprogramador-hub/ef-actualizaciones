@@ -1,8 +1,8 @@
 {
   "programa": "ofix_masa_android_arm64",
-  "version": "1.0.10+11",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.10-11/OFIX_MASA_1.0.10-11_arm64.apk",
-  "sha256": "cdf5eef7fd9d8baaf2583203095efadb1e11b26d0e692660a07d5c8f9ec3bd82",
-  "firma": "1A7A3678415AB6F2D946FF7250D3207A45E1F014E404CD4CEABFF120C38CC6864FF83FA849DCB01C61A2E53993FA3CC2A088E9434A20B4DCC8F3F369894CB00E",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: entrada, salida a comer, regreso, salida, cuánto duró la comida y la jornada; llegan los últimos 45 días en cada envío."
+  "version": "1.0.11+12",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.11-12/OFIX_MASA_1.0.11-12_arm64.apk",
+  "sha256": "be5e004f26f205b3630ca8244b1f658ca1015c6381ef033287505418d1dba183",
+  "firma": "5956387CE4A2C891C5CBC9B7C1C803B2CF0571EE32BC844B87821DA8100D2A9486FD95C66F589052E2E524DD6527674850409BF0B5D4B987AD362D2CE510BD04",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REPORTE POR PARTE: la cifra que decía Venta bruta ahora dice Venta (ya con descuentos). Las cifras no cambian."
 }
