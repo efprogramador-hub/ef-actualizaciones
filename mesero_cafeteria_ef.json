@@ -1,8 +1,8 @@
 {
   "programa": "mesero_cafeteria_ef",
-  "version": "1.0.7+8",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_cafeteria_ef-v1.0.7-8/MeseroEF_1.0.7-8.zip",
-  "sha256": "e638446ca249ed14ff90922647f05d7d9777d6a21bc22d0cc880b230450c2a73",
-  "firma": "F57122CA901A9EF54FC2A453484062682DB0E61BD221D2D9F6EDDB1DDF952364B339E344100224DCAAE3DA15B4D8349F55AC7EA72FE8C2DC1760C16D2DB99102",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. MESERO: botón VER CUENTA en la mesa (todo el recuadro), barra de desplazamiento y casillas del menú como el bar. El mesero ya no cancela ni cambia cantidad o nota: todo eso se hace en la caja."
+  "version": "1.0.8+9",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_cafeteria_ef-v1.0.8-9/MeseroEF_1.0.8-9.zip",
+  "sha256": "923866a48f12a22a600c0e6f732830bb07961a8408c9605e0cfaa39baf2a7528",
+  "firma": "882A5DAB7705657EC9913E90C870EB9E048ADAE0501D4772040C17A5300AE9070DBAC88112C56FED643EB467B50D2A39A95B8995A054E0176537D64F1AF15F02",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
 }
