@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.32+33",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.32-33/CafeteriaEF_1.0.32-33_arm32.apk",
-  "sha256": "cecb9484788cc2bb186114d669c9d46dbaa24222b238559458e9d17c0aa45584",
-  "firma": "A56BB8CAFF69A70D6EFB38141016F9E2C43A2E5FC294A3C1CED9A62B1663C20EC115D866DB20D945E32EC6116F2A9D074BB4602565CC1CB45042E02037738907",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: todas las pestañas del mismo tamaño y ninguna escondida. Con la ventana chica muestran el nombre corto y al expandir el nombre completo; ASISTENCIA sigue la misma regla."
+  "version": "1.0.33+34",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.33-34/CafeteriaEF_1.0.33-34_arm32.apk",
+  "sha256": "4de2b1b9ebcef18a4e3081b8c31ac9f99479e1ab4209d5784f8bdc329df44b4a",
+  "firma": "3ECE4A8FEC5A676FD4FFCA2466402A0094FF42968B02E798559683F56C2CB2CEF86FE7D353E7D8FFFEB38458B6396B9136DDD895759BA885A0467524BA34400E",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: con la ventana expandida las pestañas terminan donde empieza el carrito, en todos los usuarios. Con la ventana chica queda como estaba."
 }
