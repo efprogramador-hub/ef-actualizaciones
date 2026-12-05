@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.33+34",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.33-34/CafeteriaEF_1.0.33-34.zip",
-  "sha256": "c1256852bb8f91f33ca72ce11b1cef5f0f6451f916e632c264a143a24ad119f9",
-  "firma": "CCE27D06F01830DC5416AEAEDE3D662528A84F6B62C655CAEE4EE2CE6EAE2EA21F34F5AEA36319B3FC7562C87F4FD5E9C474B3B75739D4D31B996A4B4678FF08",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: con la ventana expandida las pestañas terminan donde empieza el carrito, en todos los usuarios. Con la ventana chica queda como estaba."
+  "version": "1.0.34+35",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.34-35/CafeteriaEF_1.0.34-35.zip",
+  "sha256": "56422dc59d81a1ccee89b20214e8059f98a5b9df39efae592cc93704bf613759",
+  "firma": "1110F0906B038C473E9FDBEA96CFF18E72E52C8670538EEE835BAAA490E0F16CE3460D33A755D85116BA7F87015EE2845FCD0618ECFA8B3299959E3483CFE206",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
 }
