@@ -1,8 +1,8 @@
 {
   "programa": "mesero_bar_ef_android_arm32",
-  "version": "1.0.9+10",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_bar_ef-android-v1.0.9-10/MeseroBarEF_1.0.9-10_arm32.apk",
-  "sha256": "0cf88c8b4df8db3df770f24de30c2a68cf8db604f2845d991c5ea5dcdf589e16",
-  "firma": "10FB5B806F80184B788AA5D8B1771AEFEC17146195F095ADE48AD6ECF87CA40D77B51EE2318A004940E4124A1210990583AC25774636FAB4716BD314AAADD60B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. MESERO: cada mesa se ve como tarjeta tipo ticket con lo que lleva y su total (Cafetería). En el bar, la cuenta ya no dice servicio: muestra el total que lo incluye, igual que el ticket del cliente. CAJA CAFETERÍA: manda al Mesero los renglones de cada mesa."
+  "version": "1.0.10+11",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_bar_ef-android-v1.0.10-11/MeseroBarEF_1.0.10-11_arm32.apk",
+  "sha256": "318cd78b23632dc306fed330ad2eb06c3001c177c572ebab2e5c1f28e3a26951",
+  "firma": "8E5074AC5271F1DC141DC98AD755D37730856711C33FF14C45D17765B38657214D84A851C605B91C70A1E786A146F00DED5AC8969B4168ACBD6BF228DDCFF409",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
 }
