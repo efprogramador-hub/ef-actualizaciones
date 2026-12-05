@@ -1,8 +1,8 @@
 {
   "programa": "ofix_cafe",
-  "version": "1.0.12+13",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-v1.0.12-13/OFIX_CAFE_1.0.12-13.zip",
-  "sha256": "2661b24c9e7032297c184ba4eb8cf65333d41c405af76f3d410050c1aa9f736a",
-  "firma": "C861229884131BF7A3482DB14C12891542816E856125477B7E71DFB5AE3533D476F58CFAE4934EE89CAAE1EB1B2C17E55280020CB5C0AC66FE81D96B354CB707",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: entrada, salida a comer, regreso, salida, cuánto duró la comida y la jornada; llegan los últimos 45 días en cada envío."
+  "version": "1.0.13+14",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_cafe-v1.0.13-14/OFIX_CAFE_1.0.13-14.zip",
+  "sha256": "7cef33ea8d4371eafe36cf920a19ea114a154a0a33e4eefd581cf52a96ede84a",
+  "firma": "8749BFA88252E52E0A803D7F1E43AB84DE5AF81A8F7989716FD7C35F996EFCE8DA6ECE1D4EA57E59D8F14942D44C2DBBE6D29D24F12C06D3488CFBCFEC24400B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REPORTE POR PARTE: la cifra que decía Venta bruta ahora dice Venta (ya con descuentos). Las cifras no cambian."
 }
