@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm64",
-  "version": "1.0.26+27",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.26-27/TortilleriaEF_1.0.26-27_arm64.apk",
-  "sha256": "582ed1a0003dbfbd56da73ef4341bfd2315271826567c2222c1817b231e36d1a",
-  "firma": "74AB84340D86AE46D4ECA3CAD886B262B2A1F9000A3BB5575FFCD3AC57DBBB9C586F5283EEB5723CA4027A6CAE587ED443CF3231178A4D674E5D9D419326E409",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: con la ventana expandida las pestañas terminan donde empieza el carrito, en todos los usuarios. Con la ventana chica queda como estaba."
+  "version": "1.0.27+28",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.27-28/TortilleriaEF_1.0.27-28_arm64.apk",
+  "sha256": "a95eb66d4d0e924da6bf0e6912933842225a22c5f45f49f5702c829a096e264a",
+  "firma": "C5D6545CB149BD70519BFEF2238F343F32706C2C55FC0A580DCDEFF0894C7C68B5CFFB89E8EFC43007AAFF76476AA88FF5BC61B499CD169FE3BABB30790AE906",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: sección aparte debajo de HUELLAS, con interruptor de HORA DE COMIDA (4 checadas, la comida se paga). El día lo marca el INICIO DEL DÍA DE NEGOCIO. Reporte con ticket y Excel. Casilla nueva en Perfiles: Asistencia. Actualizar la caja y OFIX."
 }
