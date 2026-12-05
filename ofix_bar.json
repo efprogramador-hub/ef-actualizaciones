@@ -1,8 +1,8 @@
 {
   "programa": "ofix_bar",
-  "version": "1.0.12+13",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.12-13/OFIX_BAR_1.0.12-13.zip",
-  "sha256": "5bfa31e44de0c60ed8d762274ebac2586fb3b20bb35654f2ffe04cbf2005716c",
-  "firma": "90348BF00859AD74E53A922256B10460798ADD10883385F9C6DC402281016CB6360005B245AD51906EC5F256BEDE7E90112C87175CB353EEF37A487DD7008903",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: entrada, salida a comer, regreso, salida, cuánto duró la comida y la jornada; llegan los últimos 45 días en cada envío."
+  "version": "1.0.13+14",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.13-14/OFIX_BAR_1.0.13-14.zip",
+  "sha256": "ce9da4dd7b87154002b2f06d8b21ddeabbe8887493d2b27ca244dfd3a7e55564",
+  "firma": "8FC3910A55F1F8F103E76DD0D7AE99D3D742A08EBBCDFB387701DF55135FB6056B47F921D0BC7B6BE1B34DF603D4324D0311277849134B62ACAD7EBBB4998102",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REPORTE POR PARTE: la cifra que decía Venta bruta ahora dice Venta (ya con descuentos). Las cifras no cambian."
 }
