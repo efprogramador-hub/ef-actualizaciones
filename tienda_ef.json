@@ -1,0 +1,8 @@
+{
+  "programa": "tienda_ef",
+  "version": "1.0.1+2",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.1-2/TiendaEF_1.0.1-2.zip",
+  "sha256": "ad6da32337efcd8d052cc9889c174daf0ef36765f9cf24d398e8a48566676668",
+  "firma": "3D6D140A203A64142F0AEBA67B212EB6AB34760EB6F5FB504A57BC5B3862B2DB078388249223BA9B827CEE3E98E91FB27397888724531C458528F689ED1B6609",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TIENDA EF: Reabrir cuenta regresa los productos al carrito para corregir y cobrar de nuevo. Huellas, asistencia, bitácora de accesos, hora de la computadora, Vigía de la PC, visita del técnico, aviso al actualizar y barra de pestañas nueva. Se quitaron los restos de cafetería."
+}
