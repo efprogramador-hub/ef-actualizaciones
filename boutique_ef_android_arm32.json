@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.28+29",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.28-29/BoutiqueEF_1.0.28-29_arm32.apk",
-  "sha256": "8a9b5aa233f28693908d8f9623d7bb1ff980d9d444097d78d2d5d06a0b2cd8da",
-  "firma": "E8926BBE933BAE0D4F8D7141DE551AAC5729A2D50637AAA965C2BB1CD9A69B6715DB7957052DFD2629473775D10D5BEA17425E9FA18B80D6B4B4458CA7878300",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: todas las pestañas del mismo tamaño y ninguna escondida. Con la ventana chica muestran el nombre corto y al expandir el nombre completo; ASISTENCIA sigue la misma regla."
+  "version": "1.0.29+30",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.29-30/BoutiqueEF_1.0.29-30_arm32.apk",
+  "sha256": "098f33605b72f444ab3dda513ef48acd5a79326cfd37356129e61773e8ba9243",
+  "firma": "DC6879A2238152130FC8642FBF5A5895A3731D0B68EF7C2C2B4436414A08F85B3839959F85D09B8499D9E990A2FB1CD1CE29517AFBC899C7209E55B3B2BC1A08",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: con la ventana expandida las pestañas terminan donde empieza el carrito, en todos los usuarios. Con la ventana chica queda como estaba."
 }
