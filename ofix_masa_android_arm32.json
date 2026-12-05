@@ -1,8 +1,8 @@
 {
   "programa": "ofix_masa_android_arm32",
-  "version": "1.0.9+10",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.9-10/OFIX_MASA_1.0.9-10_arm32.apk",
-  "sha256": "43aa9150904fc491298cdaa1aadc88ac471dfcfdcc860c0d661d39cc72507660",
-  "firma": "0B964F7BB9AD33B3E099B110F8CC179D86C3C8E6615BB2D97C77CE9ABDB6104A2BE56DE40CA65753A193A59238138F44B4F7A78F9435BDFE543BC875F2161409",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva pantalla ASISTENCIA: primera checada, última y horas por día y empleado (la manda la caja con lector de huellas)."
+  "version": "1.0.10+11",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.10-11/OFIX_MASA_1.0.10-11_arm32.apk",
+  "sha256": "76365681660b15710f421945f22650d0ff484e26c0530b600e011a9148db4ff8",
+  "firma": "3643BA19A08E9A213722CB72315ACC37AE7C4BD7D6F41BF6F8D868FABE4CDEDB0075EC568BF25840AC8F2276D120EE80250AE5F5FB3FDFC2E88C465D1BA7C307",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: entrada, salida a comer, regreso, salida, cuánto duró la comida y la jornada; llegan los últimos 45 días en cada envío."
 }
