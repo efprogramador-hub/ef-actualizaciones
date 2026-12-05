@@ -1,8 +1,8 @@
 {
   "programa": "vendedoras_boutique_ef_android_arm32",
-  "version": "1.0.4+5",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/vendedoras_boutique_ef-android-v1.0.4-5/VendedorasEF_1.0.4-5_arm32.apk",
-  "sha256": "7f64743bd98e0893679c74d4c9b4c48660256b0e14ecc908f17bc5121b7e7137",
-  "firma": "6EBF8DD1C3599C741F5476BD6C478F13E93B4964EFAEE7B9E0B34B21A0B435BBAE83770BD5E122B7252EABD5F491995F528011434523A6C5FDF40B6DD9E4F105",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Icono nuevo con la letra del programa (por ejemplo CEF para la caja, MEF para el mesero y OEF para Ofix) para distinguirlos en la barra y en la tablet. Ahora se llama Piso EF."
+  "version": "1.0.5+6",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/vendedoras_boutique_ef-android-v1.0.5-6/VendedorasEF_1.0.5-6_arm32.apk",
+  "sha256": "ed8d08c03182adfdc5fd4d546a8275a01fb6b8f4e98d85d06584224e18ed9e99",
+  "firma": "BAE282C60BFBADA3D24C88D58075B459194F95AB89FCC99803B4635824CA30EE8863F16E09E468BDD81DB91BE473DBC184BD891B37AAD929EBEF0F41130F0E0B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
 }
