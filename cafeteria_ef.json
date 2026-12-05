@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.32+33",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.32-33/CafeteriaEF_1.0.32-33.zip",
-  "sha256": "953040f572c84e23ba4693995f1b419578b633f28660736f5e5e2f98ae60c4be",
-  "firma": "577ADEC7F1B01952E32322C0CABBA1DA69E072C4268281EB9B46EC86964DB51244377C8B4D2E0832424A600A5BFD74E3D1D2E7387F8B04AF772C47F38C4BDB09",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: todas las pestañas del mismo tamaño y ninguna escondida. Con la ventana chica muestran el nombre corto y al expandir el nombre completo; ASISTENCIA sigue la misma regla."
+  "version": "1.0.33+34",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.33-34/CafeteriaEF_1.0.33-34.zip",
+  "sha256": "c1256852bb8f91f33ca72ce11b1cef5f0f6451f916e632c264a143a24ad119f9",
+  "firma": "CCE27D06F01830DC5416AEAEDE3D662528A84F6B62C655CAEE4EE2CE6EAE2EA21F34F5AEA36319B3FC7562C87F4FD5E9C474B3B75739D4D31B996A4B4678FF08",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: con la ventana expandida las pestañas terminan donde empieza el carrito, en todos los usuarios. Con la ventana chica queda como estaba."
 }
