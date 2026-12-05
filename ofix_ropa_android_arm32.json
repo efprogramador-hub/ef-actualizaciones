@@ -1,8 +1,8 @@
 {
   "programa": "ofix_ropa_android_arm32",
-  "version": "1.0.11+12",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.11-12/OFIX_ROPA_1.0.11-12_arm32.apk",
-  "sha256": "a58cce53c687dd7ca9396a6a37cdd3d74f4a4db01d36467c5d5b2f51c413c4fb",
-  "firma": "7D47E6C1A63311D1C07BAE74E846CF274A070FDF80BA9B83C85770FD8A5D369CF3D7FAAAA8C4E0AB17E53E8AD848BFBF371C3FD36F4172CBCB2ADE7F15D06F03",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: entrada, salida a comer, regreso, salida, cuánto duró la comida y la jornada; llegan los últimos 45 días en cada envío."
+  "version": "1.0.12+13",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.12-13/OFIX_ROPA_1.0.12-13_arm32.apk",
+  "sha256": "22ed2785de658e818d95987630d3977d367951b02acc9cfe9089e6167f14f2f4",
+  "firma": "03672338F3C6F119CE89240DB75899E45B15072F2E76F16082F6DBD4FF993B318FE12789D7AE70B449FDEE43939336C5FEB1FB50B84B9B0409C0ED56964AD80F",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REPORTE POR PARTE: la cifra que decía Venta bruta ahora dice Venta (ya con descuentos). Las cifras no cambian."
 }
