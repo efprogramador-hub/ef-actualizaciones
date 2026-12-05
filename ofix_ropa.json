@@ -1,8 +1,8 @@
 {
   "programa": "ofix_ropa",
-  "version": "1.0.11+12",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-v1.0.11-12/OFIX_ROPA_1.0.11-12.zip",
-  "sha256": "bd8fafac7002408ed49362c53eca6369d3a53708e3098423997e87df1449bd7d",
-  "firma": "6A7FD6B7154B8475907D0155C04FFB71951A586076B1FE01D1ECBAB20FEF91314011846AC84ED9A22DFBFA067E726598617BD6892A538368D05DBC74B48F3308",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: entrada, salida a comer, regreso, salida, cuánto duró la comida y la jornada; llegan los últimos 45 días en cada envío."
+  "version": "1.0.12+13",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-v1.0.12-13/OFIX_ROPA_1.0.12-13.zip",
+  "sha256": "da693c97637980b79edbc95951e7c034be0d88159d8c1076155b15c9e7996b76",
+  "firma": "804F4A759716F0ED4426765E6E9AAF3B130E60F3600B32AFCF41F8077A0DEB7ED8935295BF77460234A4CD39493E26CC10512400AD9A6FBDF43F323310DAF604",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REPORTE POR PARTE: la cifra que decía Venta bruta ahora dice Venta (ya con descuentos). Las cifras no cambian."
 }
