@@ -1,8 +1,8 @@
 {
   "programa": "ofix_ropa_android_arm64",
-  "version": "1.0.10+11",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.10-11/OFIX_ROPA_1.0.10-11_arm64.apk",
-  "sha256": "cf68f975280e17d58eafb803dea362788d7c1e3fec016876d189742755c8c0ba",
-  "firma": "7342AF2CB48CFF50FEC66BB694301970440FB74C3A9D23A197C837FE4B963885FB3B89DC517C9F3CEB3DF9B3B0F7E4F1C58F485DA92157569CB2BDA49263D600",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva pantalla ASISTENCIA: primera checada, última y horas por día y empleado (la manda la caja con lector de huellas)."
+  "version": "1.0.11+12",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_ropa-android-v1.0.11-12/OFIX_ROPA_1.0.11-12_arm64.apk",
+  "sha256": "00e5ebb2a738d8de033d69cf442e7929c11666df53ec3edf3a03a07ad0d5589c",
+  "firma": "B282877ED3115DB3431E6E4E7EECCCC695C9FF548F548B928FCC5C1861A43FFEF8EAE00C3303D2DD28C48FFB6BC2716C93FF244BEFCA880CF08F06CDC8F21506",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: entrada, salida a comer, regreso, salida, cuánto duró la comida y la jornada; llegan los últimos 45 días en cada envío."
 }
