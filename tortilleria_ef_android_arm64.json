@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm64",
-  "version": "1.0.25+26",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.25-26/TortilleriaEF_1.0.25-26_arm64.apk",
-  "sha256": "75d84d25a64eb27b41c64a4413622ddc8ca93285370551a5bbae81cef3f7cc5e",
-  "firma": "479FE7616642289B7EC439E44F09147BED04E182F3F17986AFA8C667FB7083A5AF3D9729490C5C30D00786F536AABB1A51B09C9EA793A08988F4687003D1430A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: todas las pestañas del mismo tamaño y ninguna escondida. Con la ventana chica muestran el nombre corto y al expandir el nombre completo; ASISTENCIA sigue la misma regla."
+  "version": "1.0.26+27",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.26-27/TortilleriaEF_1.0.26-27_arm64.apk",
+  "sha256": "582ed1a0003dbfbd56da73ef4341bfd2315271826567c2222c1817b231e36d1a",
+  "firma": "74AB84340D86AE46D4ECA3CAD886B262B2A1F9000A3BB5575FFCD3AC57DBBB9C586F5283EEB5723CA4027A6CAE587ED443CF3231178A4D674E5D9D419326E409",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Barra de arriba: con la ventana expandida las pestañas terminan donde empieza el carrito, en todos los usuarios. Con la ventana chica queda como estaba."
 }
