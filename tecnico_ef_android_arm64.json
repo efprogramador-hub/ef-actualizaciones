@@ -1,0 +1,8 @@
+{
+  "programa": "tecnico_ef_android_arm64",
+  "version": "1.0.3+4",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tecnico_ef-android-v1.0.3-4/EFTecnico_1.0.3-4_arm64.apk",
+  "sha256": "122a822e9d41d289eb269f4207817fd9e1820802241a366719092d233882d3a8",
+  "firma": "12A59377BC123C6361976F7DC5B7053060C8247EBA18AA87A74E935DA014C647A219DB32F702F58B1A326C04CB220F830EE214AFE1A51B241A546F7EF01FD704",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización en la pantalla de entrada."
+}
