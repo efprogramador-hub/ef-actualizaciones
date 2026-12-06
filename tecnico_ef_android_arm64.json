@@ -1,8 +1,8 @@
 {
   "programa": "tecnico_ef_android_arm64",
-  "version": "1.0.3+4",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tecnico_ef-android-v1.0.3-4/EFTecnico_1.0.3-4_arm64.apk",
-  "sha256": "122a822e9d41d289eb269f4207817fd9e1820802241a366719092d233882d3a8",
-  "firma": "12A59377BC123C6361976F7DC5B7053060C8247EBA18AA87A74E935DA014C647A219DB32F702F58B1A326C04CB220F830EE214AFE1A51B241A546F7EF01FD704",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización en la pantalla de entrada."
+  "version": "1.0.4+5",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tecnico_ef-android-v1.0.4-5/EFTecnico_1.0.4-5_arm64.apk",
+  "sha256": "bfbd676c6f37221f7e8274becc67a2e5e4fb7804e5dc5fbedf9de2ffaa91ca1f",
+  "firma": "A44150AB2F499461CEF64185DCD1F5F85A1154D4AD7EE94E9323A3764628E7E2F9FF1F1B5CC91B979D949AEB90D237AAFFEAF66DD39D7A65C591D2690BCC6D0A",
+  "notas": "Ya puede pedir licencias para la Taqueria EF"
 }
