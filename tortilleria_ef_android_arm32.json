@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.28+29",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.28-29/TortilleriaEF_1.0.28-29_arm32.apk",
-  "sha256": "9d67cb136bbd1f9fe28e581ed5826178c5dbf6c4b3882c27d937566e5d30f2e1",
-  "firma": "66FFF9B3CC4FC095139D576FDFC3BAC88EEA89EC2BCAAC191E2137A8DE5F89C237666963B3EC0A3D1A6369877E8CFFF8E2F5F64500CEEDD8037512F7CADD9F0F",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Respaldo automático antes de actualizar la base: si una versión nueva va a cambiar la estructura, la caja guarda una copia antes; si no puede guardarla, no abre y lo explica, sin tocar tu información."
+  "version": "1.0.29+30",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.29-30/TortilleriaEF_1.0.29-30_arm32.apk",
+  "sha256": "e11cfbf8018a0c062b3cabcddcb22aa55d36cb147a254dc13e4ac71608a05652",
+  "firma": "5646153D250A4C32B7813E12DE00EF22167639122E45AFC50A0E827F1472220A68C7DD820BCAC95EF35B22CA5FC1A453849125B4E6EBCF179D9BDBD52DBD5301",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. La computadora ya no se duerme mientras la caja está abierta (en la tableta, la pantalla se queda encendida). Incluye el respaldo automático antes de actualizar la base."
 }
