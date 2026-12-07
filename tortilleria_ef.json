@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.27+28",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.27-28/TortilleriaEF_1.0.27-28.zip",
-  "sha256": "2f187b5c80c4565a666962601c8a9143905bcbda52ee307a366d8ac6f6ce573f",
-  "firma": "A3D599AD478128BC5DEE04843C50CB6814244FEE1CFBCA51B11A141514CBD539A2C42ED4561D8F467C224685FEA7F44960E28BEAFEF165326139F98D6125000D",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: sección aparte debajo de HUELLAS, con interruptor de HORA DE COMIDA (4 checadas, la comida se paga). El día lo marca el INICIO DEL DÍA DE NEGOCIO. Reporte con ticket y Excel. Casilla nueva en Perfiles: Asistencia. Actualizar la caja y OFIX."
+  "version": "1.0.28+29",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.28-29/TortilleriaEF_1.0.28-29.zip",
+  "sha256": "48f2087a4eea6f6ad03d1b87d001c1e46ea094688468e68be2791e1dcdd70f1a",
+  "firma": "59BFBB7542E44DD68F5CC46F6F2D82DEFC0C306053776D583062D1D31E6E9874503F377DAB13FB16C12DC6AD84F128D8D2BF157B82BD9420001F6DFF56C63408",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Respaldo automático antes de actualizar la base: si una versión nueva va a cambiar la estructura, la caja guarda una copia antes; si no puede guardarla, no abre y lo explica, sin tocar tu información."
 }
