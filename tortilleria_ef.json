@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.29+30",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.29-30/TortilleriaEF_1.0.29-30.zip",
-  "sha256": "fa17ff9b0c4439ad8427cecb1f7ff206584b57afabbedaecc6436548135177a8",
-  "firma": "AE5EBC4281B071A4D37B52779B0E1A8BBB6639282F583666A3E169EE48F9DFFECA2127CE655F16238244950111901B1AEE19E2B42C05E730D1A402FCCA045502",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. La computadora ya no se duerme mientras la caja está abierta (en la tableta, la pantalla se queda encendida). Incluye el respaldo automático antes de actualizar la base."
+  "version": "1.0.30+31",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.30-31/TortilleriaEF_1.0.30-31.zip",
+  "sha256": "0cfd2852c66a61c681193fe724a660474e55bcf265b3592cda877c003b91bccb",
+  "firma": "A1AC02EB42933A9F713EFCBD7130144FC07BF50D4DC1B4D3BF50066C98A0B96E9203D178BAF5B48ACA8D02DA322737288A4A190AADDD2ECD1DDD7A738A5E6807",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Descuentos con motivo obligatorio: queda anotado por qu00e9 se dio y qui00e9n lo autoriz00f3 (en el ajuste y en la bit00e1cora). El ticket no cambia."
 }
