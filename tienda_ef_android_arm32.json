@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef_android_arm32",
-  "version": "1.0.1+2",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.1-2/TiendaEF_1.0.1-2_arm32.apk",
-  "sha256": "39c5ca71c256c768ac3a0311d1da30f8e52334526467f0467a7911865c3fb015",
-  "firma": "4D29A3B11B1EC483B1711F26C299C567C1A01DFB5BCE398C4B4A24EE8AC11572004AFE8336BB9A01E2DB614C405F409534279556C3CB2ED1103B6279B4A41B02",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TIENDA EF: Reabrir cuenta regresa los productos al carrito para corregir y cobrar de nuevo. Huellas, asistencia, bitácora de accesos, hora de la computadora, Vigía de la PC, visita del técnico, aviso al actualizar y barra de pestañas nueva. Se quitaron los restos de cafetería."
+  "version": "1.0.2+3",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.2-3/TiendaEF_1.0.2-3_arm32.apk",
+  "sha256": "e81fb56f6f3c3581745ff3fe9a8d627f9b15fe839bb7f50d167cbcb28a23b7e4",
+  "firma": "FE1A0E15891753635307E11BEFE4B1B03F2B967C1F30B25FEB08C9485BAC98B8FA9E1DAA5CB9966E47071B4E57D7C9581D5D85C575FD6564A3F7725A8464140B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION IGUAL EN TODAS LAS CAJAS: impresora de caja con el mismo titulo, catalogo en internet tambien en la tienda, y sin secciones que el negocio no usa."
 }
