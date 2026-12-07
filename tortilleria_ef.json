@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.31+32",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.31-32/TortilleriaEF_1.0.31-32.zip",
-  "sha256": "7385f05f44caac5dd62f918ca0c0d0e6b3973866df076d59ffad346a295eeed7",
-  "firma": "C4F64A621CD3C1606D77DB9A6AF1423D74AA7926036AE4AB70E15D2C88D3089F35D8A995ADD9B32362AA56771AA044662F0A4B71E89978433DBF6688ED994108",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REABRIR CUENTA en Registros: se cancela el cobro, sus productos vuelven al carrito y se vuelve a cobrar; pide motivo y quien autoriza, la existencia no se toca (solo se descuenta la diferencia)."
+  "version": "1.0.32+33",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.32-33/TortilleriaEF_1.0.32-33.zip",
+  "sha256": "44f0b7608770aae8228ab652e265ae32dca04b7d4a7b1c7d23f0a2b5d5858be2",
+  "firma": "B959075562AE0D263F5E34502D6495AE37E996E953C24460090B689E206ECF3E74462C15476DF8FFF1FE9AD348B2B0D17803972C2C8F356F57E6880CFD005C0A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. INICIO DEL DIA DE NEGOCIO en Configuracion: a que hora empieza el dia para Registros, reportes y Corte Z (una tortilleria que abre de madrugada). Lo cambia el administrador o quien tenga su casilla en Perfiles."
 }
