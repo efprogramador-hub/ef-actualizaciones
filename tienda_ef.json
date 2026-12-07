@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef",
-  "version": "1.0.2+3",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.2-3/TiendaEF_1.0.2-3.zip",
-  "sha256": "6294169fe6845719bf054af18ed19711bc03b50b29a199815e52a0a0570ee56d",
-  "firma": "BF131BC8A6E4DA2D1F358F5167C7346B27915ED6D756CD9ABDC4C881D1B151F6A71905E7F436FBF1B097DB3C6329A5F8FD28BEEC6F7A28C2A723B751FF49C70A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION IGUAL EN TODAS LAS CAJAS: impresora de caja con el mismo titulo, catalogo en internet tambien en la tienda, y sin secciones que el negocio no usa."
+  "version": "1.0.3+4",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.3-4/TiendaEF_1.0.3-4.zip",
+  "sha256": "653b11bc652978a38f35da47b84afe53a10011808dca424f62e9c3fab5995baf",
+  "firma": "7185AAC26AF1063588E720F50D4D44B146A65B4CE8707D56DB22CF982BCEFB024414AF8EF1EC5C0834103888E67EFD02656B9B26F8A98029D5D99041D2DDC00A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. AGOTADO: el producto sin existencia se marca igual que en las otras cajas."
 }
