@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef_android_arm32",
-  "version": "1.0.2+3",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.2-3/TiendaEF_1.0.2-3_arm32.apk",
-  "sha256": "e81fb56f6f3c3581745ff3fe9a8d627f9b15fe839bb7f50d167cbcb28a23b7e4",
-  "firma": "FE1A0E15891753635307E11BEFE4B1B03F2B967C1F30B25FEB08C9485BAC98B8FA9E1DAA5CB9966E47071B4E57D7C9581D5D85C575FD6564A3F7725A8464140B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION IGUAL EN TODAS LAS CAJAS: impresora de caja con el mismo titulo, catalogo en internet tambien en la tienda, y sin secciones que el negocio no usa."
+  "version": "1.0.3+4",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.3-4/TiendaEF_1.0.3-4_arm32.apk",
+  "sha256": "9e630fd4022c7d9fe4be6609de931f2e62c7a9d06d13a548bbb39a903347c534",
+  "firma": "F51BEC4644401BDC1A15218C07FBF3CC186AA9265415DF895F49466ECBDB1A8E2F00AD066DB87433452A0FE1D2655B03454C52104C1F0F1888BB5E0954B2A805",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. AGOTADO: el producto sin existencia se marca igual que en las otras cajas."
 }
