@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.33+34",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.33-34/TortilleriaEF_1.0.33-34.zip",
-  "sha256": "c078e90ddb64c813766951aab6d3a02e231d9e8af55acf4ef34e0578dd3c66db",
-  "firma": "02B28F2D2B2F369E0F93429975C1E4172774F1C84DEE16D48D27F863488839D70E9C6840E214B148B1CEA9E052F324CBE64FC6E2EDC51C26B8ADB8908E88F902",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REEMBOLSO CON TOPE: una linea ya reembolsada no se puede devolver otra vez (el ticket no devuelve mas de lo que cobro). Nuevo interruptor Reembolsar cuenta completa."
+  "version": "1.0.34+35",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.34-35/TortilleriaEF_1.0.34-35.zip",
+  "sha256": "dc5ab5b5668dc8c564f34520e7e53219e9fc1c4ea2a689aabdb3d4cabb7e1578",
+  "firma": "3CDAFD2AADC1F63B5216DAE6049B1FDA0732ADA2B0CBF71F30BEAF9CF206E54ADAC2EF1AD0420C832F4AB9A04B9F0A36F091E57A9EFA65BE940414A969F22200",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Rotulos iguales en todas las cajas: la ventana de reembolso dice Folio del ticket."
 }
