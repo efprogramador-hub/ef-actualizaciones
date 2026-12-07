@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.30+31",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.30-31/TortilleriaEF_1.0.30-31_arm32.apk",
-  "sha256": "e54cc9da73167d943d01f8c3dd42f95824ab5562e9944dfdfb22d1274472c245",
-  "firma": "90AB0D55D49E32C124EAE4D25B7A0F80BACA13A75E4B2DE54ADA956288DE758688637CDCCBD25591849C148A40157194ABEE77CCE22A886612A3BCCE4687A603",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Descuentos con motivo obligatorio: queda anotado por qu00e9 se dio y qui00e9n lo autoriz00f3 (en el ajuste y en la bit00e1cora). El ticket no cambia."
+  "version": "1.0.31+32",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.31-32/TortilleriaEF_1.0.31-32_arm32.apk",
+  "sha256": "a903dd454db7ffde71ded7fed04e0d3638769fc49a78c640a4aa24510a51bfde",
+  "firma": "2D2AC75C0E82DCABE35091E4CBEDCCCC64B95D0CE24A2E2C93F4E70C49AED7042E5D8E7644B4344EEAB630146FEF000E4ACBF4A9E4AB8F199E259CB2B0C51106",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REABRIR CUENTA en Registros: se cancela el cobro, sus productos vuelven al carrito y se vuelve a cobrar; pide motivo y quien autoriza, la existencia no se toca (solo se descuenta la diferencia)."
 }
