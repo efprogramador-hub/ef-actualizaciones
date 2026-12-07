@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm64",
-  "version": "1.0.32+33",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.32-33/TortilleriaEF_1.0.32-33_arm64.apk",
-  "sha256": "14ce500c07c66eec35eddb454f3b8502245d09a4eafdfd4a8fad03109df46ec5",
-  "firma": "9CE838F1960A088480B73B5662F7B67DF95705F810CD842A9565E203B27459CF8DC1EEFBBB877CCD8CBEB6A2E67E80FECA8AA76D6EA688DEE7E4F619CC9AAB0C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. INICIO DEL DIA DE NEGOCIO en Configuracion: a que hora empieza el dia para Registros, reportes y Corte Z (una tortilleria que abre de madrugada). Lo cambia el administrador o quien tenga su casilla en Perfiles."
+  "version": "1.0.33+34",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.33-34/TortilleriaEF_1.0.33-34_arm64.apk",
+  "sha256": "07636ae951436da36e96e0f9d55097e70aceb58326a72214da1c1517eb8d3925",
+  "firma": "17CFB3DC74B002C84FEBC5F5689061599A4A5D9A46B3832C25E2D6F8BDD735C54577ED71FD53C5A5DF744C15657048AAD7105520466AEC6C747018DB0106C603",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REEMBOLSO CON TOPE: una linea ya reembolsada no se puede devolver otra vez (el ticket no devuelve mas de lo que cobro). Nuevo interruptor Reembolsar cuenta completa."
 }
