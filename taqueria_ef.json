@@ -1,0 +1,8 @@
+{
+  "programa": "taqueria_ef",
+  "version": "1.0.0+1",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.0-1/TaqueriaEF_1.0.0-1.zip",
+  "sha256": "fc2b626d44063fcb7ebbf498f11e99026f849c3632fb470a2cdb0f5cc36c7782",
+  "firma": "4BCE4C88D604B405222AC6D285E72996C1E8E0A77A98B43BF231A5F6A707D5C8DCBEC2E1A712293DA3081CF83A81449B637B5DA454A79B9855BBA63936A90103",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Primera versión de TAQUERIA EF: orden y pieza, extras, para llevar, comandas, propinas, huellas, asistencia, Vigía de la PC y visita del técnico."
+}
