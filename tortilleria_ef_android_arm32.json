@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.29+30",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.29-30/TortilleriaEF_1.0.29-30_arm32.apk",
-  "sha256": "e11cfbf8018a0c062b3cabcddcb22aa55d36cb147a254dc13e4ac71608a05652",
-  "firma": "5646153D250A4C32B7813E12DE00EF22167639122E45AFC50A0E827F1472220A68C7DD820BCAC95EF35B22CA5FC1A453849125B4E6EBCF179D9BDBD52DBD5301",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. La computadora ya no se duerme mientras la caja está abierta (en la tableta, la pantalla se queda encendida). Incluye el respaldo automático antes de actualizar la base."
+  "version": "1.0.30+31",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.30-31/TortilleriaEF_1.0.30-31_arm32.apk",
+  "sha256": "e54cc9da73167d943d01f8c3dd42f95824ab5562e9944dfdfb22d1274472c245",
+  "firma": "90AB0D55D49E32C124EAE4D25B7A0F80BACA13A75E4B2DE54ADA956288DE758688637CDCCBD25591849C148A40157194ABEE77CCE22A886612A3BCCE4687A603",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Descuentos con motivo obligatorio: queda anotado por qu00e9 se dio y qui00e9n lo autoriz00f3 (en el ajuste y en la bit00e1cora). El ticket no cambia."
 }
