@@ -1,0 +1,8 @@
+{
+  "programa": "mesero_taqueria_ef_android_arm32",
+  "version": "1.0.0+1",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_taqueria_ef-android-v1.0.0-1/MeseroTacoEF_1.0.0-1_arm32.apk",
+  "sha256": "72accb55a581109f076b5f9612502e8d0ef3b1fd61510ce2f8843f2b13e839f8",
+  "firma": "230884EB0B98425DBC4006E4D13A712D32DDD3E75F2AAB42BEDEBFEA4EC6D6C758D741EBED7DD098C0FF5CE96235F52578A323617F45C2E79A4829F360D36602",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Primera versión de TAQUERIA EF: orden y pieza, extras, para llevar, comandas, propinas, huellas, asistencia, Vigía de la PC y visita del técnico."
+}
