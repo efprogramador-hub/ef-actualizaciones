@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.34+35",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.34-35/TortilleriaEF_1.0.34-35.zip",
-  "sha256": "dc5ab5b5668dc8c564f34520e7e53219e9fc1c4ea2a689aabdb3d4cabb7e1578",
-  "firma": "3CDAFD2AADC1F63B5216DAE6049B1FDA0732ADA2B0CBF71F30BEAF9CF206E54ADAC2EF1AD0420C832F4AB9A04B9F0A36F091E57A9EFA65BE940414A969F22200",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Rotulos iguales en todas las cajas: la ventana de reembolso dice Folio del ticket."
+  "version": "1.0.35+36",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.35-36/TortilleriaEF_1.0.35-36.zip",
+  "sha256": "380421f4f37b9dc39be3b5fca7da306f37cdfe19263accb3c17002d4bb8ffd75",
+  "firma": "883285BF05C7DE87B55DC28015D7A8519AC4628FC89C0207D3506D0D087DFDB6BD6CE128CA6845F360DE736DCA37A112F9EF8B985A7BC9DD3BEC9F3FC628030E",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION IGUAL EN TODAS LAS CAJAS: impresora de caja con el mismo titulo, catalogo en internet tambien en la tienda, y sin secciones que el negocio no usa."
 }
