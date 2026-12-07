@@ -1,0 +1,8 @@
+{
+  "programa": "ofix_taco_android_arm32",
+  "version": "1.0.0+1",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_taco-android-v1.0.0-1/OFIX_TACO_1.0.0-1_arm32.apk",
+  "sha256": "76c2c64e1eff8b440354459c3a181f05e42317978f5f84d7b9001b7458dcb0e5",
+  "firma": "A932C22D1FAD7E4FCDC16BC7BA63B37F586E3EE31C9EAF861BCDBCFFB25A1BE0ED59BD9485086F54B9F3F4F555AC688049A4B23A64483FE3370917B1B008FE00",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Primera versión de TAQUERIA EF: orden y pieza, extras, para llevar, comandas, propinas, huellas, asistencia, Vigía de la PC y visita del técnico."
+}
