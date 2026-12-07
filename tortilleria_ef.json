@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.30+31",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.30-31/TortilleriaEF_1.0.30-31.zip",
-  "sha256": "0cfd2852c66a61c681193fe724a660474e55bcf265b3592cda877c003b91bccb",
-  "firma": "A1AC02EB42933A9F713EFCBD7130144FC07BF50D4DC1B4D3BF50066C98A0B96E9203D178BAF5B48ACA8D02DA322737288A4A190AADDD2ECD1DDD7A738A5E6807",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Descuentos con motivo obligatorio: queda anotado por qu00e9 se dio y qui00e9n lo autoriz00f3 (en el ajuste y en la bit00e1cora). El ticket no cambia."
+  "version": "1.0.31+32",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.31-32/TortilleriaEF_1.0.31-32.zip",
+  "sha256": "7385f05f44caac5dd62f918ca0c0d0e6b3973866df076d59ffad346a295eeed7",
+  "firma": "C4F64A621CD3C1606D77DB9A6AF1423D74AA7926036AE4AB70E15D2C88D3089F35D8A995ADD9B32362AA56771AA044662F0A4B71E89978433DBF6688ED994108",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REABRIR CUENTA en Registros: se cancela el cobro, sus productos vuelven al carrito y se vuelve a cobrar; pide motivo y quien autoriza, la existencia no se toca (solo se descuenta la diferencia)."
 }
