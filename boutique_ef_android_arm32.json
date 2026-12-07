@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.31+32",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.31-32/BoutiqueEF_1.0.31-32_arm32.apk",
-  "sha256": "b79f51eb8764064c25b1d7bd0c413cec6285930547244971fe1766ff404f74cf",
-  "firma": "8815CB7006A048D16A05F744C8620C064293FC220402BB6A3A6B9F11D9CD5B1A512B926A102B3E5C74047CDA03BA2BD5F2E96CB65E3A43586175CE212117720F",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: sección aparte debajo de HUELLAS, con interruptor de HORA DE COMIDA (4 checadas, la comida se paga). El día lo marca el INICIO DEL DÍA DE NEGOCIO. Reporte con ticket y Excel. Casilla nueva en Perfiles: Asistencia. Actualizar la caja y OFIX."
+  "version": "1.0.32+33",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.32-33/BoutiqueEF_1.0.32-33_arm32.apk",
+  "sha256": "10a76d0a121919c2a38a18e9b719057b6ee5f528e8916d9c279866e5fe9df631",
+  "firma": "6985392557986739D5154C703FED320427685C9508F93A92B86CFEA108D26F7D6D7DF325C506FE6BD8BA0BB0AB585483FBDFFF49431960282D3D13367FC36409",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION IGUAL EN TODAS LAS CAJAS: impresora de caja con el mismo titulo, catalogo en internet tambien en la tienda, y sin secciones que el negocio no usa."
 }
