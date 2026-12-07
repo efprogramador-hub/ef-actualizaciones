@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.32+33",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.32-33/TortilleriaEF_1.0.32-33.zip",
-  "sha256": "44f0b7608770aae8228ab652e265ae32dca04b7d4a7b1c7d23f0a2b5d5858be2",
-  "firma": "B959075562AE0D263F5E34502D6495AE37E996E953C24460090B689E206ECF3E74462C15476DF8FFF1FE9AD348B2B0D17803972C2C8F356F57E6880CFD005C0A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. INICIO DEL DIA DE NEGOCIO en Configuracion: a que hora empieza el dia para Registros, reportes y Corte Z (una tortilleria que abre de madrugada). Lo cambia el administrador o quien tenga su casilla en Perfiles."
+  "version": "1.0.33+34",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.33-34/TortilleriaEF_1.0.33-34.zip",
+  "sha256": "c078e90ddb64c813766951aab6d3a02e231d9e8af55acf4ef34e0578dd3c66db",
+  "firma": "02B28F2D2B2F369E0F93429975C1E4172774F1C84DEE16D48D27F863488839D70E9C6840E214B148B1CEA9E052F324CBE64FC6E2EDC51C26B8ADB8908E88F902",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REEMBOLSO CON TOPE: una linea ya reembolsada no se puede devolver otra vez (el ticket no devuelve mas de lo que cobro). Nuevo interruptor Reembolsar cuenta completa."
 }
