@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.37+38",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.37-38/TortilleriaEF_1.0.37-38.zip",
-  "sha256": "595f9077ddd444520153499e6a22633ad59d3b2d398ddaef6ecdf5c19ba868fe",
-  "firma": "DA344E95DBA0519E2483A7F69117F01194B73250214EFD99D263890DBF190BBA0040DBF9A610D47D3EEB4A6B6727CA8B3F6063CC6D65FC8312A968DE8999FC08",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TORTILLERIA: se limpio el corte que se manda por correo (sin datos del OFIX viejo). Sin cambios para el usuario."
+  "version": "1.0.38+39",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.38-39/TortilleriaEF_1.0.38-39.zip",
+  "sha256": "2f0548030cbd64cc687c4593ab410b471e8fc8ed5063d6c4e833e1f493c6fb63",
+  "firma": "AA1819665109D83EC1036AB42106DB6B4471AA0A6895AAF391997581BE6F9EEB64A0D65C5B7369E420F50E98F18802F8B42CB76E79107F79C7D090B8CA6AC203",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. AGOTADO: el producto sin existencia se marca igual que en las otras cajas."
 }
