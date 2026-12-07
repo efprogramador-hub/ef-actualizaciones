@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.36+37",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.36-37/TortilleriaEF_1.0.36-37_arm32.apk",
-  "sha256": "c1d0612d727f66bd817acb51ffa4f1035634c992fec56dbcd7002387a8887c45",
-  "firma": "A060E55C1387FF2545B577ACB56F3BB038CAC9F69B0529288E74EB2ABECA960C8AD1EFA39FB00923FB42EE0B4CA18D14E2FEE18CCDFFB21CF51AEB2AE42EDD06",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TORTILLERIA: ya no se cuenta sobrante y merma al cerrar el turno (era del OFIX viejo). El boton Merma de Ventas sigue y baja la existencia."
+  "version": "1.0.37+38",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.37-38/TortilleriaEF_1.0.37-38_arm32.apk",
+  "sha256": "9b2cf2b710186db7f7916061cb1853ee813235608edb28d1d4ac9e971ef4a6aa",
+  "firma": "0AE8767636F9443E4CBD864496E9FA25D6152C0CFCDDDED21CBF09EA585E4E9C636633E23E439EC9B16367385BB7E5943CB549D4755C857311B9A0C2FDD96B04",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TORTILLERIA: se limpio el corte que se manda por correo (sin datos del OFIX viejo). Sin cambios para el usuario."
 }
