@@ -1,0 +1,8 @@
+{
+  "programa": "taqueria_ef_android_arm32",
+  "version": "1.0.0+1",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.0-1/TaqueriaEF_1.0.0-1_arm32.apk",
+  "sha256": "501adfef1ea3888f2afeb721d77723dcd904393b3734f9d52c73d9107c50d78c",
+  "firma": "C5C13E04216AF4972C105423AF202E7FCDB09265BCEB4F08C7BB74E0341BC3146319079CDBC816C840676FFDAAFAA342AFEE9F03F21FBD3B3668C514874E410B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Primera versión de TAQUERIA EF: orden y pieza, extras, para llevar, comandas, propinas, huellas, asistencia, Vigía de la PC y visita del técnico."
+}
