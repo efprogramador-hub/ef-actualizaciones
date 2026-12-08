@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef",
-  "version": "1.0.5+6",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.5-6/TiendaEF_1.0.5-6.zip",
-  "sha256": "de3fb8cec52723538d53a40aed3aae073a6604e1ad57f86494957b5b281cc1c0",
-  "firma": "3539F99A4B2CD8EA93F163ADD241C31535BC5E730CA4839765D75ED95A1A7B52DD78FDC4DEBA56B6B69960C6B947B9E94FEAE37D7363A195A46914AB08AFB907",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TIENDA: sin propinas ni boton Imprimir cuenta (es cobro directo)."
+  "version": "1.0.6+7",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.6-7/TiendaEF_1.0.6-7.zip",
+  "sha256": "8ace3a609c7f582c02c4986c05ab487350307ef75e1887b04257d78034ec59ed",
+  "firma": "7F2E73BACF2BEC5E1CBB55A3ABDE64E9075CDC5953C8D0824D3066AB54B826758ABD1544DA1B70849D371399C6902AE32FEFE88CD1E13ADAC558E2F8CA9A3F0B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. PERMISOS: se quitan de los perfiles los permisos que el negocio no usa (propinas, cancelar cuenta, etc.)."
 }
