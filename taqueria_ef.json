@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef",
-  "version": "1.0.0+1",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.0-1/TaqueriaEF_1.0.0-1.zip",
-  "sha256": "fc2b626d44063fcb7ebbf498f11e99026f849c3632fb470a2cdb0f5cc36c7782",
-  "firma": "4BCE4C88D604B405222AC6D285E72996C1E8E0A77A98B43BF231A5F6A707D5C8DCBEC2E1A712293DA3081CF83A81449B637B5DA454A79B9855BBA63936A90103",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Primera versión de TAQUERIA EF: orden y pieza, extras, para llevar, comandas, propinas, huellas, asistencia, Vigía de la PC y visita del técnico."
+  "version": "1.0.1+2",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.1-2/TaqueriaEF_1.0.1-2.zip",
+  "sha256": "6334806f4d1ea3825a2f3e6803483c386b0b97d948409e979ec187540a59f856",
+  "firma": "EF070E1F9CB51FF7D274F8C432054E930863FF6EDBD509E384CE97BB80C1C3571EE6D8AFFDA97052CA34C44222393B2AFB85529E78F2C56ABB61770C0F7CE608",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TAQUERIA: se quito lo de apartados (no se apartan tacos). Los cortes y reportes siguen igual."
 }
