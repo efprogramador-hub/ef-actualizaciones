@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef",
-  "version": "1.0.4+5",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.4-5/TiendaEF_1.0.4-5.zip",
-  "sha256": "8d31dc858344c7d05915a9c585dd9f7a032699de71a04b6b0b4c26a93b25fcf5",
-  "firma": "18C629C7361F47216431BE0671B1F54871EC01E0BF148CC09C855FA0B3C129895C3B18DF78D6C0CC70BC272445FAE39D44DFFBB3900130ACCB0AA5442A2C8D0F",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Limpieza interna: se quito codigo de restaurante que la tienda no usa. Sin cambios para el usuario."
+  "version": "1.0.5+6",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.5-6/TiendaEF_1.0.5-6.zip",
+  "sha256": "de3fb8cec52723538d53a40aed3aae073a6604e1ad57f86494957b5b281cc1c0",
+  "firma": "3539F99A4B2CD8EA93F163ADD241C31535BC5E730CA4839765D75ED95A1A7B52DD78FDC4DEBA56B6B69960C6B947B9E94FEAE37D7363A195A46914AB08AFB907",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TIENDA: sin propinas ni boton Imprimir cuenta (es cobro directo)."
 }
