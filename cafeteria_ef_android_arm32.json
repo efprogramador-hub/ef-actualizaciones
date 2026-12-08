@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.35+36",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.35-36/CafeteriaEF_1.0.35-36_arm32.apk",
-  "sha256": "e76f6efb0356777bd061aadee7c99c0c1e610db7fcf22352dc6ac5fc4f77d888",
-  "firma": "4354F69CB3369F4812B20445BF159817FC2B623E504F8CC8524FC16BB34FE9ABA5B3D78E3DF245038EDD86B4062288C5908422B6A941F5607971C1ECC76C9702",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: sección aparte debajo de HUELLAS, con interruptor de HORA DE COMIDA (4 checadas, la comida se paga). El día lo marca el INICIO DEL DÍA DE NEGOCIO. Reporte con ticket y Excel. Casilla nueva en Perfiles: Asistencia. Actualizar la caja y OFIX."
+  "version": "1.0.36+37",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.36-37/CafeteriaEF_1.0.36-37_arm32.apk",
+  "sha256": "f491f50a6b025b03c4acc2b44d755a6d25d9d0cd4bcc82be68bfb6659b997ceb",
+  "firma": "3732A631F6965C8E1EB98E2900B0969C60F065E628F776591E4D3373516C3B67C397C794DC2E8CC2699316942F507E01D8C9687DE321E538DA85BC8809687503",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
 }
