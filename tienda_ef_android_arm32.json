@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef_android_arm32",
-  "version": "1.0.5+6",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.5-6/TiendaEF_1.0.5-6_arm32.apk",
-  "sha256": "1e264e2b0df4052f72820f9d55d68157ced4673b9cc646772e8de8595a5468e2",
-  "firma": "5AE3FE8394F8BE196E1781192DCFEEC8AF98D329852C26811CD5F7C8BB360870C25ECCD755FAD66E873F5B9FBF8A9BE4FB4A29D2FAD25BC9C09015A03A657C01",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TIENDA: sin propinas ni boton Imprimir cuenta (es cobro directo)."
+  "version": "1.0.6+7",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.6-7/TiendaEF_1.0.6-7_arm32.apk",
+  "sha256": "067ffe764b4fb229e7e7aabf62df2a5ce3646821a683e40669c9c07004cdb43b",
+  "firma": "9EA3233891FB7E1F6AA5D01323E61E4C09404B2A1D8F3D24DFEFA733AF341A64CDF33E0008E04A933DA6E0EFCEAFA60582C30D217A7C3AF1A790E6B8A8253A0B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. PERMISOS: se quitan de los perfiles los permisos que el negocio no usa (propinas, cancelar cuenta, etc.)."
 }
