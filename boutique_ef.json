@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.33+34",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.33-34/BoutiqueEF_1.0.33-34.zip",
-  "sha256": "3fb82491f7b7b2a99016f9720dd37297067384ddbc7c083155d8b7a997761f5c",
-  "firma": "A462474A16251A618C566851136310A04957654AD2C47F22D5507F198FBE3C8A9B02C88BF8C5F2B31127F0E393E8FA99C993444CEFCAFFDC4B9F423780903A06",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. PERMISOS: se quitan de los perfiles los permisos que el negocio no usa (propinas, cancelar cuenta, etc.)."
+  "version": "1.0.34+35",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.34-35/BoutiqueEF_1.0.34-35.zip",
+  "sha256": "5ba2c2ad68a03db38ecd7c429931a4c93cc5e42862c4ea6f3ca91bef7fe2292c",
+  "firma": "116CC70B97DEDDB77AA265AB1C84554B95CFB98B3FC9D7C7E02EABA5272304DF4316688AE6343E24B670EC2F9C81C510A04E89FC030B69B95ABF4D340E3FE609",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. PERMISOS: se quitan de los perfiles dividir y juntar cuentas, cambiar de vendedor y renombrar el ticket."
 }
