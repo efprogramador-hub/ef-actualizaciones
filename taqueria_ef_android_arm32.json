@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef_android_arm32",
-  "version": "1.0.0+1",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.0-1/TaqueriaEF_1.0.0-1_arm32.apk",
-  "sha256": "501adfef1ea3888f2afeb721d77723dcd904393b3734f9d52c73d9107c50d78c",
-  "firma": "C5C13E04216AF4972C105423AF202E7FCDB09265BCEB4F08C7BB74E0341BC3146319079CDBC816C840676FFDAAFAA342AFEE9F03F21FBD3B3668C514874E410B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Primera versión de TAQUERIA EF: orden y pieza, extras, para llevar, comandas, propinas, huellas, asistencia, Vigía de la PC y visita del técnico."
+  "version": "1.0.1+2",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.1-2/TaqueriaEF_1.0.1-2_arm32.apk",
+  "sha256": "f8576a81a1f26f6ae03bdb3335424ac488393601097dbbdf18b934a5da4bd298",
+  "firma": "90C2B8CF9F29EF648CA9C9B29E858A07DA671CB163F9CEBBD38FB899A046D53C714A44C232E934B3A09EF32F6C2AE00D08B3BD2898DC8BEAB51C96E7CF96890E",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TAQUERIA: se quito lo de apartados (no se apartan tacos). Los cortes y reportes siguen igual."
 }
