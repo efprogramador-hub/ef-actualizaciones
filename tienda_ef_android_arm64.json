@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef_android_arm64",
-  "version": "1.0.4+5",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.4-5/TiendaEF_1.0.4-5_arm64.apk",
-  "sha256": "d10a2242147a807810baeefa3d602ca40e2b90e7ab6f0debbd133b9e2bcd4ca0",
-  "firma": "CBD005FA0D80DC2F372984ADA0E2C52EDCC787C94A1FF1A98E4FDCD2888134B92E1E2A26E2D35D790119580466D62DD8A5D64E08CB0D20EFFB8F811DC5D8AE0E",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Limpieza interna: se quito codigo de restaurante que la tienda no usa. Sin cambios para el usuario."
+  "version": "1.0.5+6",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.5-6/TiendaEF_1.0.5-6_arm64.apk",
+  "sha256": "240b6de41c91487ce026e9d918a35bc4ff318c9691181d322d7d2e25c25cc7f9",
+  "firma": "FAA62F2AC563A310E66EB7ACA98A9018AA431CB781F29F60DAE2ADA65A53029D835D7C0EF2CE1C0C47D83C1D2CF045F0D1ACE64BB1BF08AF60227A1873910D0F",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TIENDA: sin propinas ni boton Imprimir cuenta (es cobro directo)."
 }
