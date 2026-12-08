@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.32+33",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.32-33/BoutiqueEF_1.0.32-33_arm32.apk",
-  "sha256": "10a76d0a121919c2a38a18e9b719057b6ee5f528e8916d9c279866e5fe9df631",
-  "firma": "6985392557986739D5154C703FED320427685C9508F93A92B86CFEA108D26F7D6D7DF325C506FE6BD8BA0BB0AB585483FBDFFF49431960282D3D13367FC36409",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION IGUAL EN TODAS LAS CAJAS: impresora de caja con el mismo titulo, catalogo en internet tambien en la tienda, y sin secciones que el negocio no usa."
+  "version": "1.0.33+34",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.33-34/BoutiqueEF_1.0.33-34_arm32.apk",
+  "sha256": "f8d0978e2869d81e67e6693ebb23219622cff8f8571478f9c95566a1e684f20a",
+  "firma": "3D5BFB920F1EACB5A2FDF69B03FA3550EC58125D8EB399A83748651DD817F6EC65DD01076898EF08ED182A07F515EA0157A5A58030115F594682E11855940A0A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. PERMISOS: se quitan de los perfiles los permisos que el negocio no usa (propinas, cancelar cuenta, etc.)."
 }
