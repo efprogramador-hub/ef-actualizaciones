@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.35+36",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.35-36/CafeteriaEF_1.0.35-36.zip",
-  "sha256": "42b2e964a043a6eff655b84010051cc8a7a06d4e974b1cf2c2f612cc636780ec",
-  "firma": "9D4C2A2A7F6FDE383BBD31B4EB7A6EEBD445EDF56944C3F8C195D178850B9D653EA7B7D57B29F2E0477455B9850B20683600E5DB85E197470E7CCD153928ED09",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: sección aparte debajo de HUELLAS, con interruptor de HORA DE COMIDA (4 checadas, la comida se paga). El día lo marca el INICIO DEL DÍA DE NEGOCIO. Reporte con ticket y Excel. Casilla nueva en Perfiles: Asistencia. Actualizar la caja y OFIX."
+  "version": "1.0.36+37",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.36-37/CafeteriaEF_1.0.36-37.zip",
+  "sha256": "80eb13560c5900247aa5f2e134b6e2f3182f3397e483900e6b52b99e35c1423c",
+  "firma": "B2F5D7B17367146D19A27F374E60307D02118139242A5EC8BFF7778F41176045DB3B9AF9D172EEF3F772001A02D6D6DBD525F1E61F1C7B3CB4EDAE62A4AFBC0B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
 }
