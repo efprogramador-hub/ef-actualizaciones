@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.34+35",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.34-35/BoutiqueEF_1.0.34-35.zip",
-  "sha256": "5ba2c2ad68a03db38ecd7c429931a4c93cc5e42862c4ea6f3ca91bef7fe2292c",
-  "firma": "116CC70B97DEDDB77AA265AB1C84554B95CFB98B3FC9D7C7E02EABA5272304DF4316688AE6343E24B670EC2F9C81C510A04E89FC030B69B95ABF4D340E3FE609",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. PERMISOS: se quitan de los perfiles dividir y juntar cuentas, cambiar de vendedor y renombrar el ticket."
+  "version": "1.0.35+36",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.35-36/BoutiqueEF_1.0.35-36.zip",
+  "sha256": "110f3f72f9541ab5b3e5efc2803d6bff8523ae3060a74e210703aa9f12ec0558",
+  "firma": "40812E3E98BC7188A2884F5A3FB344974E11F20FE75528F4DF6495CE9D090AAAA37A9CAF6A2700D7BEB3C5303EB9A2E5E4A39FADF39EA448774C726CCF2AA503",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
 }
