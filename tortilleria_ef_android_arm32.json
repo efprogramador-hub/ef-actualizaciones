@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.39+40",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.39-40/TortilleriaEF_1.0.39-40_arm32.apk",
-  "sha256": "7c0140a98e2084ca0442bb965b495f095b31c4482812c83fea13be5158d51a8d",
-  "firma": "F8E1E7EFB398DB64EBDAF5FF2EFD6BA3B26CE6C80F879B219E2F1A1CF3D89013A04FD5695F5FED2E56790BDD419676DD182C210ECED65330DE28AE8B6F6F310D",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
+  "version": "1.0.40+41",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.40-41/TortilleriaEF_1.0.40-41_arm32.apk",
+  "sha256": "c6679676599597eed3c3319ad594ee9e549f2198a020f35d2f751ac03f779dfa",
+  "firma": "F8131F46E73B29356D6E40A0842726D317047BF5B72260F8B230527BF600E8ADEC4D0C25BE99A6C324913AC9239BC03F69DF3169A3E4326DF001160DF045A10F",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
 }
