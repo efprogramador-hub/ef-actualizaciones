@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef_android_arm32",
-  "version": "1.0.2+3",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.2-3/TaqueriaEF_1.0.2-3_arm32.apk",
-  "sha256": "9e4722d21d96a1d9092a76ac074557e291aa03cce00d550b229a6f65aebf4e1f",
-  "firma": "2B30185B5E0315044B2F7724982C3C753CF0DCB051DA5D63A09493B0BB6D0A302E60EA96AB8A9C52723D3DC3DA38066D7631E0F3A2CBA6B35467FC9018422903",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
+  "version": "1.0.3+4",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.3-4/TaqueriaEF_1.0.3-4_arm32.apk",
+  "sha256": "7689f4b60da593701a1477a009d6569283608ff2d69a04708bdd0a7a72748268",
+  "firma": "A154A43DEAE9AC49A486775897AAFE3DA7C2FC2D6F67F98829721EE7C797BB52FC5B86D2205714F795B52EB1B564E29471C45B278C588D7540096918F180A30C",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
 }
