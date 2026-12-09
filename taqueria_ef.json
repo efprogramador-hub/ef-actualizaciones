@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef",
-  "version": "1.0.3+4",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.3-4/TaqueriaEF_1.0.3-4.zip",
-  "sha256": "62874d65f3bb53aaf3a833ed3f7db84963baf2ab1bd5d5422c888668b6b7dba9",
-  "firma": "3CB0F854AE67C9FF6DBDAD1732DAAF21981716A6F2093B4853FA7C4D460D27B1D079E7F52FDC4189D027EA55223F215DACB0A929D0D6E9BAEF6602098D9F020E",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
+  "version": "1.0.4+5",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.4-5/TaqueriaEF_1.0.4-5.zip",
+  "sha256": "6f706b29284f87be556c18f93356d4eb6aa1b450ed7e92ee8fff799e17f2ea60",
+  "firma": "9A0801CB7C56229BD6964BF92C546A7FD0CB237AFA7DE7AA4CC34753223336238259129E93B86A373E8B241B3FA5427734228AD1ED409750E61E20D28AE5E000",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ABRIR TAB: boton nuevo (apagado de fabrica, se prende en Configuracion) para que el cajero abra cuentas a nombre del cliente (CLIENTE 1, CLIENTE 2 o el nombre que escriba) en negocios sin meseros. La cuenta queda abierta y se cobra desde Ordenes."
 }
