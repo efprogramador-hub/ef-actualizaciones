@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef_android_arm64",
-  "version": "1.0.1+2",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.1-2/TaqueriaEF_1.0.1-2_arm64.apk",
-  "sha256": "8ffc9668e7003e1f450c8b276f7dfd442231d56943ae1b677c23347922c21f20",
-  "firma": "B8A0C331763BFA65A4C76CB68E10D84E0F28D4DA8EA7C0E2DA19064802DA8D670557D6B480BAD18E576F030469505D199883C49A0E6F75274F28FC649FAAB102",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. TAQUERIA: se quito lo de apartados (no se apartan tacos). Los cortes y reportes siguen igual."
+  "version": "1.0.2+3",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.2-3/TaqueriaEF_1.0.2-3_arm64.apk",
+  "sha256": "b895b77ab30151e66454f3753c94dec55118f62224a497e884afbb3fccf4d823",
+  "firma": "82DA7F4E35724A9220449D9875D231E3E6F97E7C7C377D7FC742E31D0CFCBB29C7CCBAFDA0EF75EAC1A73259195B5524D6CC5FE7DAA27B83995499B6198F4708",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
 }
