@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.38+39",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.38-39/TortilleriaEF_1.0.38-39_arm32.apk",
-  "sha256": "c4c566deed4a630ed14be97f106078196f9898ffc3f7fcfe837766498805c754",
-  "firma": "30385C5F389207E2A9677CA302AD4E1BF7ED7FEA0FB2CC7D497F1F88F9003DFDBAECC15CF6A96CFC112974137781E9D51978595A3C2E3C860B6FF48A7181580D",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. AGOTADO: el producto sin existencia se marca igual que en las otras cajas."
+  "version": "1.0.39+40",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.39-40/TortilleriaEF_1.0.39-40_arm32.apk",
+  "sha256": "7c0140a98e2084ca0442bb965b495f095b31c4482812c83fea13be5158d51a8d",
+  "firma": "F8E1E7EFB398DB64EBDAF5FF2EFD6BA3B26CE6C80F879B219E2F1A1CF3D89013A04FD5695F5FED2E56790BDD419676DD182C210ECED65330DE28AE8B6F6F310D",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
 }
