@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.35+36",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.35-36/BoutiqueEF_1.0.35-36_arm64.apk",
-  "sha256": "8e568af04956e4b68a06f5f6945ce456abbc7f642a4efa4ff986647e8cd61c22",
-  "firma": "D474E3E1FD1C9564049BD77F8B6E6A98EA45AC800143A5597C4BDAF29A974B53894274EE434D39B9D79457C03D509770748D260AE2CE891B9738059340A41D06",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
+  "version": "1.0.36+37",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.36-37/BoutiqueEF_1.0.36-37_arm64.apk",
+  "sha256": "7b4e2f0545b74b6a7f7e8491f18c0a90b3637ae3f065c15522d1c742f8008e7c",
+  "firma": "A32B0850FBBA260BEF9FE6C1AF9EB6D6947BC15643063B4AC775E4D9016CC36C629CB906422218C12061E5CCA62CC0447ABFF7F64E47873DD1AB526817176704",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
 }
