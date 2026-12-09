@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef",
-  "version": "1.0.11+12",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.11-12/TiendaEF_1.0.11-12.zip",
-  "sha256": "509ab9fe63fdbc9d9175ff819e4b0a298be592ab74d282efc14a24f0370b71d5",
-  "firma": "A6DC4606B805BFFDB6BDFF15DEE4905A5388A25E8B9485FA81A0BBC4C5B267DFC25F4F51E4F1E2E9517A0285974C0D65607E67A753E32233943F6384F5E0B008",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIMPIEZA INTERNA: se quito de la tienda todo lo de propinas (entregas, pospuestas, reparto por areas, reportes y tickets) porque la tienda no maneja propinas. No cambia ninguna funcion de venta, cobro ni corte."
+  "version": "1.0.12+13",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.12-13/TiendaEF_1.0.12-13.zip",
+  "sha256": "1020caf5594df409fdcff63b8e372548bd082f7dc9352ac4df7c658a036a2dd1",
+  "firma": "9BD44F1E87FAC742AEBEB7C861B623B3FEA18D08E3751BE5A46BB6B5C70FF77E9B181841024D1366E44F5C7809BBE5308896CDE875C0B61F2B5F5017D698B908",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIMPIEZA INTERNA: se quito de la tienda el modo de tomar ordenes, las comandas a cocina y barra, y las impresoras de comanda que la tienda no usa. Reabrir una venta y las cuentas en espera siguen igual. No cambia ninguna funcion de venta, cobro ni corte."
 }
