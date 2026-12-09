@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.36+37",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.36-37/BoutiqueEF_1.0.36-37_arm64.apk",
-  "sha256": "7b4e2f0545b74b6a7f7e8491f18c0a90b3637ae3f065c15522d1c742f8008e7c",
-  "firma": "A32B0850FBBA260BEF9FE6C1AF9EB6D6947BC15643063B4AC775E4D9016CC36C629CB906422218C12061E5CCA62CC0447ABFF7F64E47873DD1AB526817176704",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
+  "version": "1.0.37+38",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.37-38/BoutiqueEF_1.0.37-38_arm64.apk",
+  "sha256": "2e11404c5350c235565674bd8cc924ce19042a44f791acc0f49c0502d348d9ee",
+  "firma": "DBEE67F3ED4F6D06F829333E344DD148D3D22C6DD1CDB52257ACE701C36857A9C9A89683C3E9098CFDA4C0E5E07F89EE5D5FD170F57F033580D1D5886050000D",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ABRIR TAB: boton nuevo (apagado de fabrica, se prende en Configuracion) para que el cajero abra cuentas a nombre del cliente (CLIENTE 1, CLIENTE 2 o el nombre que escriba) en negocios sin meseros. La cuenta queda abierta y se cobra desde Ordenes."
 }
