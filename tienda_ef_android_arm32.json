@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef_android_arm32",
-  "version": "1.0.6+7",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.6-7/TiendaEF_1.0.6-7_arm32.apk",
-  "sha256": "067ffe764b4fb229e7e7aabf62df2a5ce3646821a683e40669c9c07004cdb43b",
-  "firma": "9EA3233891FB7E1F6AA5D01323E61E4C09404B2A1D8F3D24DFEFA733AF341A64CDF33E0008E04A933DA6E0EFCEAFA60582C30D217A7C3AF1A790E6B8A8253A0B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. PERMISOS: se quitan de los perfiles los permisos que el negocio no usa (propinas, cancelar cuenta, etc.)."
+  "version": "1.0.7+8",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.7-8/TiendaEF_1.0.7-8_arm32.apk",
+  "sha256": "9c6429913e669199fab79ca1c8f2bef277e2af12b6fb83ff76137fd1c64bf576",
+  "firma": "31505F0E75D9978741B4D7C6F8318B8E015E07F5B2E8D204FE9DE2D923E28FED8957172B0C5B819FFE7C0F6F4FEE34270F6E25EBD1927C4C0F6ECF30F9865B02",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
 }
