@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.38+39",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.38-39/TortilleriaEF_1.0.38-39.zip",
-  "sha256": "2f0548030cbd64cc687c4593ab410b471e8fc8ed5063d6c4e833e1f493c6fb63",
-  "firma": "AA1819665109D83EC1036AB42106DB6B4471AA0A6895AAF391997581BE6F9EEB64A0D65C5B7369E420F50E98F18802F8B42CB76E79107F79C7D090B8CA6AC203",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. AGOTADO: el producto sin existencia se marca igual que en las otras cajas."
+  "version": "1.0.39+40",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.39-40/TortilleriaEF_1.0.39-40.zip",
+  "sha256": "15c3c10b4c3c97f9dcaf87cfb1ea3e3b18e899380c34251206c5ce114940b472",
+  "firma": "E6BC4BAC97396841F2A0CACC3BFCD216F9EBD790F9AB23033B1D130CBB100BBF637F547FC4D31FA5EE7B00E7E1AEC7DFA65666905F24CD6F300FE73FE171AF0F",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
 }
