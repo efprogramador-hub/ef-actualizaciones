@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.37+38",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.37-38/CafeteriaEF_1.0.37-38.zip",
-  "sha256": "1e32374f3b4089482a12d4827d42d588258fa4dd0dc56a75d53c58745474d85f",
-  "firma": "D8E58D3F8EC42E853174D5C64D6B18AF970F6B97BD4639F083409B5EF6DC211ECC11902B83EE16598D676223031C8F3D7C74F7A4EDCC8426AF78B4E08433330A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
+  "version": "1.0.38+39",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.38-39/CafeteriaEF_1.0.38-39.zip",
+  "sha256": "3fab79e5515b255d4bbeb574c7f6e6a26a366fd42fe9c34ba0ecf1828deabcae",
+  "firma": "B439C200B2D709199AC6541D482833B77A7209DC07AD463004439CFBAF063DF62928E273C779F6901CECB2C3C8C76C1871B8A0488DE4F6E33753AA8622DDDE0C",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ABRIR TAB: boton nuevo (apagado de fabrica, se prende en Configuracion) para que el cajero abra cuentas a nombre del cliente (CLIENTE 1, CLIENTE 2 o el nombre que escriba) en negocios sin meseros. La cuenta queda abierta y se cobra desde Ordenes."
 }
