@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef_android_arm32",
-  "version": "1.0.18+19",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.18-19/TiendaEF_1.0.18-19_arm32.apk",
-  "sha256": "bc0c4528d0d24065a2391218110f703eb98be66add5e8e15b3625b73f6b0293c",
-  "firma": "4DA9A412EC4216FC7F2793A3EF522C4B46AB4B393130A1449BD1EE119012B8FBB64D412A471DBAACCAE5F22B3FAFC4B286B152F58F6CF7679ED7E41222914306",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIMPIEZA INTERNA: se quitaron de la tienda piezas sueltas de cafeteria que ya nadie usaba (selectores de productos, medida de la casa y categorias de comida y bebida en los reportes). No cambia ninguna funcion de venta, cobro ni corte."
+  "version": "1.0.19+20",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.19-20/TiendaEF_1.0.19-20_arm32.apk",
+  "sha256": "e6feef2668a9884f2241153f606691e206d9722ee0d86e467b431056697de534",
+  "firma": "F868E599560744E7AEECC12D4C730257F761D43B6D94F7889E0B70DAEBEE1107651D617AE90926FECC5BC98F00894F65FD254710896D0DC095F0AF54B8BD3B0A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIMPIEZA INTERNA: en la tienda todo es una sola area: se quito el selector Todo-Cafeteria-Tienda de los reportes y el corte ya no se parte en dos bloques. No cambia ninguna cifra de venta, cobro ni corte."
 }
