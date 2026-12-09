@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef",
-  "version": "1.0.17+18",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.17-18/TiendaEF_1.0.17-18.zip",
-  "sha256": "2ec542e6a7ba0e1b2d6d2ff891495cf27cd0a022da8ab1c3e6e7247ca418f839",
-  "firma": "6767267FC5481A8E3F98B4012FA1580FE7AC299BF31FE1ED501BB9DA09E353C8E027C4EA538027E97FDB80B843E0E353B808FA609A2F9ABE1CF36E817696F208",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIMPIEZA INTERNA: se quitaron de la tienda los tamanos, sabores y extras de cafeteria (en la venta, el ticket, el corte, los reportes y el Excel). No cambia ninguna funcion de venta, cobro ni corte."
+  "version": "1.0.18+19",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.18-19/TiendaEF_1.0.18-19.zip",
+  "sha256": "97e24b82229128fe19a3debed38c5880ef21420c0d696e1e3f13264c07908107",
+  "firma": "BFEB8A8212A057776A6DB18966DF4C705B041429D544EF2ED09D0E4E985281120925E0570D3CD07EBC84820B112F1E140F8A4F2EA328C99D96B024EB70CB4004",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIMPIEZA INTERNA: se quitaron de la tienda piezas sueltas de cafeteria que ya nadie usaba (selectores de productos, medida de la casa y categorias de comida y bebida en los reportes). No cambia ninguna funcion de venta, cobro ni corte."
 }
