@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm64",
-  "version": "1.0.36+37",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.36-37/CafeteriaEF_1.0.36-37_arm64.apk",
-  "sha256": "4381220e929b35ae17f6bd8bcb658eff8b2420b4f047335fbb4a455bb66769cd",
-  "firma": "BF2FEF5334F3BD2D72E636F94B4D088CAEDA18BB4EC368097A334FEFAD2E2ECF40935FCEDECD59D5356AFCA70889BD05B1200A75F868F0448989D97F46F80F03",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
+  "version": "1.0.37+38",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.37-38/CafeteriaEF_1.0.37-38_arm64.apk",
+  "sha256": "59674ecb7da1b5d425aa855fab638b8cbbde7f59d72bf5a3fb09e391aa34aaf9",
+  "firma": "116B13C6483448A1388F9BF071A19565969356E27476B3AC3772DC71D603806C9CF145E2B32F0BC2E738E70CBCFB6FBF7F02AB8CBF7C8608BB25E09B00A43204",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
 }
