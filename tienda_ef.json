@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef",
-  "version": "1.0.15+16",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.15-16/TiendaEF_1.0.15-16.zip",
-  "sha256": "dde660bd05e2c8dc501c550280918cb995108e6c88545c77e36ea03e6a824167",
-  "firma": "A793AA8DDEB7DF86967EC8E6B74CD7CD6D87704DF2E51DC3D04BBA11468227D4B2E7B80328444E092A1B8A17046D0B0EBE0728049AC03EBBD277D86D814CE40A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIMPIEZA INTERNA: se quitaron de la tienda las pantallas de Productos e Inventario de cafeteria (recetas, tamanos, extras, insumos) que la tienda no usa. No cambia ninguna funcion de venta, cobro ni corte."
+  "version": "1.0.16+17",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.16-17/TiendaEF_1.0.16-17.zip",
+  "sha256": "23643f2a79f961f3c3dae907e4e79887a7f51a35fcd1fde519a1ec831dc4b37e",
+  "firma": "D4FD4231999CF895EDB2C3099D394F024C52988C513642F5BDA639C1E84A5F449544E2C8D62ECC9B99B1570994FC089A7C09305851B58CAE428D396ED0CB4100",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIMPIEZA INTERNA: se quitaron de la tienda los insumos y las recetas de cafeteria (el descuento de ingredientes al vender y la merma). La existencia de los articulos de tienda sigue igual. No cambia ninguna funcion de venta, cobro ni corte."
 }
