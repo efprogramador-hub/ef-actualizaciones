@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.43+44",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.43-44/RestauranteBarEF_1.0.43-44_arm64.apk",
-  "sha256": "60987b0145386cbce42a2e5d0ab6529cc5a4f034c06e56a38ea3015a862553d2",
-  "firma": "732EA9D935C691E765AB26C793AA3E299135E976E1D3431FDB3692FB71E3D32460045D47F3B61F18C905969F705C04F2B5678C2C570923C3CAF7900B341B3C05",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ASISTENCIA: sección aparte debajo de HUELLAS, con interruptor de HORA DE COMIDA (4 checadas, la comida se paga). El día lo marca el INICIO DEL DÍA DE NEGOCIO. Reporte con ticket y Excel. Casilla nueva en Perfiles: Asistencia. Actualizar la caja y OFIX."
+  "version": "1.0.44+45",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.44-45/RestauranteBarEF_1.0.44-45_arm64.apk",
+  "sha256": "5583699ce9484cf826a9b126aed1feb60da1becb412580aa29eafd5a628c57c5",
+  "firma": "11B80663DD5E49112068992A465CD745D13E342C518B786AC0BCFB5DC48924254AEDE0348E3BAF18A74FA07C03C07891B4D60C79731639310AF1FCDD5FEE8109",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
 }
