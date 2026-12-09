@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.45+46",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.45-46/RestauranteBarEF_1.0.45-46_arm64.apk",
-  "sha256": "dbd25cfd1c2d8bf224f58998400fdc7f8ad1e7c83dd6187ea9e1b0c856bb0347",
-  "firma": "31F8F1644373122E77A7ECB581088F9917D48318D36B81B5FA29702F7F8702022087836E607C454BA7579D16C6A722E62343DB7FBB119427EF335636DD8FE20C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
+  "version": "1.0.46+47",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.46-47/RestauranteBarEF_1.0.46-47_arm64.apk",
+  "sha256": "b725eb18da6deb1b6609477c64f1fd083c7b5a1609a9a5d5b83eaf6dbe2b9d0d",
+  "firma": "5EF3BB385A270491322FAA1DDA0E8BA889212956A82772374E86C24A3FF5465CA665D2002F58659245B05F40CE89107EFE7E9A63B3D769CABD7396F05D72EB0B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ABRIR TAB: boton nuevo (apagado de fabrica, se prende en Configuracion) para que el cajero abra cuentas a nombre del cliente (CLIENTE 1, CLIENTE 2 o el nombre que escriba) en negocios sin meseros. La comanda sale a barra y cocina y la cuenta se cobra desde Ordenes."
 }
