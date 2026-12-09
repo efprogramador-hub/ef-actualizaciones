@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef_android_arm64",
-  "version": "1.0.7+8",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.7-8/TiendaEF_1.0.7-8_arm64.apk",
-  "sha256": "7f9ceac3b8541c2056563ba11053af5004471b75bee959ba928ebdc0776b23a0",
-  "firma": "76F018C4A950A70E7DD920FD0E991B8B4670435C2F4FB2E7FAAF69DCAEE2453AE2FB53C3F69A614E488FBD8DE6C96A92EB4B358ED8CBCFB03A19865E70BAF70E",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
+  "version": "1.0.8+9",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.8-9/TiendaEF_1.0.8-9_arm64.apk",
+  "sha256": "13a3cc307f5591ca10174170b269e6f9a3d34f10504b09f68c96c94a4bb7e837",
+  "firma": "ADC3FA2956DAD2D827EB26F059F6E174294637BE34F6690E615BE10F5C1113104F258F0ED6240E46F2D088601DAB8FBEED6BD9E13A36670A27E96C4CE6AACA03",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
 }
