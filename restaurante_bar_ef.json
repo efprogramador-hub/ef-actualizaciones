@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.44+45",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.44-45/RestauranteBarEF_1.0.44-45.zip",
-  "sha256": "1d7e0ff5877ecc7ddc005903ba2602223de19f7138b67ef403d8ffc67ffedfb6",
-  "firma": "46939AA8D0267518CB13CAD662F78E82D4448C34C09B2AD017D99393BBEFBB88DE2977B2A7D357CF664D1582BFC5280E6531B7E790ED3A0488EB31AA74632F01",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. DATOS FISCALES: nueva seccion en Configuracion para capturar RFC, razon social, codigo postal y regimen. Quedan bloqueados y se mandan solos a Empresa EF; para cambiarlos se pide permiso."
+  "version": "1.0.45+46",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.45-46/RestauranteBarEF_1.0.45-46.zip",
+  "sha256": "47b335d16910fd7695eec282933ffaf9f3f4f959882422f423026784b3efb448",
+  "firma": "38ECBB63DAF083B7930EC9D1B977760E30F49E8C760CD1BEDB2A29A4964FE9C83911067D5935DF080AB447921FFB786C7606A72A8C3C3B01F340F173C656B204",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
 }
