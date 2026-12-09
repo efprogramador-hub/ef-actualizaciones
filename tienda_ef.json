@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef",
-  "version": "1.0.8+9",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.8-9/TiendaEF_1.0.8-9.zip",
-  "sha256": "9ee079defca1030ba268b08457b3947b398c71e161c7b3fb4554da8cffbc0758",
-  "firma": "CB0A37D35E25DA2D47FCE62F567FEACBB189F1864AE1F8CDED18C4AF10B0A3E988C1EB21E2341262AC3865853AEEA6638C0ABC0281CFC40164B034B604F06606",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
+  "version": "1.0.9+10",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-v1.0.9-10/TiendaEF_1.0.9-10.zip",
+  "sha256": "ee825c38267be0e2e9478735ae3de30da964e8b0d6e193ee236f85f9fdf34b87",
+  "firma": "A81520533E7641388B656AD0A40651DAB07A1BEE7B10FCA27FA98B06F017FC82858D3951A3876C078816F987060D3BBF828FB0C63C6DAFE674D3F34CEED72F0E",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIMPIEZA INTERNA: se quito de la tienda todo el codigo de ordenes y meseros que no usa. No cambia ninguna funcion."
 }
