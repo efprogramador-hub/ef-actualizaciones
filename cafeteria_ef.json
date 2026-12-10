@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.39+40",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.39-40/CafeteriaEF_1.0.39-40.zip",
-  "sha256": "cf4c2936af15ff16a3e8720d956f0144d8811ab9081ee5749aa214c2a28e24dd",
-  "firma": "7D99C687694D75FFC6E557C9DC05759007834DA063E835C9FD919B31F365577B99931D91D4C5F383B22E4CA9A7830D10BE7B0E033149AC951CDC686680AE4E08",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LISTA en Productos y Tienda: boton nuevo para guardar el catalogo en Excel o imprimirlo en hoja carta, completo o solo la categoria o subcategoria que se esta viendo."
+  "version": "1.0.40+41",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.40-41/CafeteriaEF_1.0.40-41.zip",
+  "sha256": "5b5cdf784841da4f1e7be1c0a3683818abb07f11d08a21f5f2abe77671ac7c9d",
+  "firma": "53C3309A802D858C0271057EC9E37D3F42B251EE7EE8A1599E89BB8A0783F338BBE4C8C8C11AEC2F3EFBAB563B6F8A96F84C875E86EFF551E50E20D0B7EAA800",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION CON PESTANAS AL COSTADO, como Reportes: a la izquierda los grupos y a la derecha solo el que toques; el buscador sigue arriba. Boton LISTA en la pantalla de productos: guarda el catalogo en Excel o lo imprime en hoja carta, completo o solo la categoria que se esta viendo."
 }
