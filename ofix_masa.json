@@ -1,8 +1,8 @@
 {
   "programa": "ofix_masa",
-  "version": "1.0.11+12",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-v1.0.11-12/OFIX_MASA_1.0.11-12.zip",
-  "sha256": "6b44287af39827f80ce6efb79fb83f803361d36b54095cb97f7e8b859506f4de",
-  "firma": "0608ECC3AABD980A5F0EC018D78040AE771B004CA992FA6AB852F1199BD5EE23E23F5CB4FA573787B383E2377D134BECE0118FBDCB54CDFC2244D0F409C9E50A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REPORTE POR PARTE: la cifra que decía Venta bruta ahora dice Venta (ya con descuentos). Las cifras no cambian."
+  "version": "1.0.12+13",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-v1.0.12-13/OFIX_MASA_1.0.12-13.zip",
+  "sha256": "4735d859b09040b81d8ed00167baf95719563d025c603d11cc1a05b22bb7dbc5",
+  "firma": "F22FF9AB02A5D64B8B03E1993DFF113A38D3346DB57EBAC0B2D3F8F92D8F8034A2AE3DDFA561F46D5B30D12C17E09ECDC76B70C78C330C369E3D77067CECBB02",
+  "notas": "OFIX MASA hecho para la tortillería: el módulo Meseros ahora es CAJERAS; fuera propinas, comensales y productos cancelados en cocina en pantallas, PDF y Excel; ícono nuevo en Productos."
 }
