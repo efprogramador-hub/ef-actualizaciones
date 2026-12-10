@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.40+41",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.40-41/TortilleriaEF_1.0.40-41.zip",
-  "sha256": "8513d13ad104739ae4d17a686a959f23b45bd196a6f1c28ec9f2b42d5b5c6168",
-  "firma": "956F09DECF993C5BF3857D685CEE5382F6A4D8DC49A6376FFEED409AB177CC8960875EFF63ADAE1239745DFEEE421D209D66DA721C9150D62AFC092AB3DD7809",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION ORDENADA: las secciones ahora van en grupos que se abren y se cierran (NEGOCIO, EQUIPO, VENTAS Y TICKET, PERSONAL, SEGURIDAD Y DATOS, LICENCIA Y SOPORTE) y hay un buscador arriba. No cambia ninguna funcion."
+  "version": "1.0.41+42",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.41-42/TortilleriaEF_1.0.41-42.zip",
+  "sha256": "3f88071760afabbea1dc93a6c9c38a9f2914c9464d95a48cde303b41c20ae9aa",
+  "firma": "D984F61FCB9CCFA4C2E15A1ECFDEBAA350C046EF7C1EEBABE9EF794E0C761FBA293D493F657DAD92E8AAC151BD340D2A5017ACC2CB2F043A25A3C3FFC01B4E06",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION CON PESTANAS AL COSTADO, como Reportes: a la izquierda los grupos y a la derecha solo el que toques; el buscador sigue arriba. Boton LISTA en la pantalla de productos: guarda el catalogo en Excel o lo imprime en hoja carta, completo o solo la categoria que se esta viendo."
 }
