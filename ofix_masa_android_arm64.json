@@ -1,8 +1,8 @@
 {
   "programa": "ofix_masa_android_arm64",
-  "version": "1.0.11+12",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.11-12/OFIX_MASA_1.0.11-12_arm64.apk",
-  "sha256": "be5e004f26f205b3630ca8244b1f658ca1015c6381ef033287505418d1dba183",
-  "firma": "5956387CE4A2C891C5CBC9B7C1C803B2CF0571EE32BC844B87821DA8100D2A9486FD95C66F589052E2E524DD6527674850409BF0B5D4B987AD362D2CE510BD04",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REPORTE POR PARTE: la cifra que decía Venta bruta ahora dice Venta (ya con descuentos). Las cifras no cambian."
+  "version": "1.0.12+13",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_masa-android-v1.0.12-13/OFIX_MASA_1.0.12-13_arm64.apk",
+  "sha256": "2d4725dd7365427e9c29115a0f02fc194f89e465de10ba6a40eda5290b553bc1",
+  "firma": "A453AFB656503838B85AA7D4F0F32BC97A4B67DCFD2A782DA7A5779879FCFF007FEDCF16074100BC3A4315220845E53D37B58604DB9D06960CBA1BD0FFCF7908",
+  "notas": "OFIX MASA hecho para la tortillería: el módulo Meseros ahora es CAJERAS; fuera propinas, comensales y productos cancelados en cocina en pantallas, PDF y Excel; ícono nuevo en Productos."
 }
