@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef_android_arm32",
-  "version": "1.0.22+23",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.22-23/TiendaEF_1.0.22-23_arm32.apk",
-  "sha256": "074f549eeaf96347b24cca4d9d968df3c2a57abdca3400864809e0c1f136bad0",
-  "firma": "B78B79DBF47350B3470120B4421C588C11F62C2631A1B0DB43662B55C484A7858B051FEE248783CD2ACE5AC9CC9A0DCF3CC4FA8AB90AAB888F967C5DD8D4A804",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION CON PESTANAS AL COSTADO, como Reportes: a la izquierda los grupos y a la derecha solo el que toques; el buscador sigue arriba. Boton LISTA en la pantalla de productos: guarda el catalogo en Excel o lo imprime en hoja carta, completo o solo la categoria que se esta viendo."
+  "version": "1.0.23+24",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.23-24/TiendaEF_1.0.23-24_arm32.apk",
+  "sha256": "1306f162c8b4389a40e947681d57a5452eb1b99268b49c572fe9383e9921ef81",
+  "firma": "5701DCAF4A9B969A385806244AB811990502DDD6E3B2F8BAFF73D95F212C638C53809CF839464F1781B0A5ECA6F8B9B321433484AC0097A6C7458207498E6F09",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al AGREGAR existencia o insumos se guarda QUIEN AUTORIZO, y se ve en la bitacora y en el historial."
 }
