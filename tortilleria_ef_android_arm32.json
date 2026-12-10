@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.42+43",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.42-43/TortilleriaEF_1.0.42-43_arm32.apk",
-  "sha256": "49decc32f0d1e57ba9967b0898de97fb0b33cb6099b74aa45cda8cda973369d7",
-  "firma": "58D55D994AAFF422777091DAF5993AE450D38DD3D9544C52AE0920A1C2A5996D3490B2926E819A3DB1FF921C6619883D05014DB31C18DB97AF2647A1A750640A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. El letrero AGOTADO de Ventas ahora se lee bien."
+  "version": "1.0.43+44",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.43-44/TortilleriaEF_1.0.43-44_arm32.apk",
+  "sha256": "38bed9e0b5a515e0b9b6970d6d3f041e5a0c0c2373058c320e594cb613527186",
+  "firma": "4F28F94B14030BF38F6120EB7C5E05F40FC0D10A6ACE8D65B9143B7D1FED0399FD0E827F4DED6010AAC1F5DD328FE42B3D50C68436D1CE87AFB25633BAB8CA0C",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CAJON DE DINERO: se abre solo al cobrar en efectivo, dolar o mixto, y hay un boton junto a Vale para abrirlo a mano (queda en la bitacora)."
 }
