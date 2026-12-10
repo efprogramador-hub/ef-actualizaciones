@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.38+39",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.38-39/CafeteriaEF_1.0.38-39.zip",
-  "sha256": "3fab79e5515b255d4bbeb574c7f6e6a26a366fd42fe9c34ba0ecf1828deabcae",
-  "firma": "B439C200B2D709199AC6541D482833B77A7209DC07AD463004439CFBAF063DF62928E273C779F6901CECB2C3C8C76C1871B8A0488DE4F6E33753AA8622DDDE0C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ABRIR TAB: boton nuevo (apagado de fabrica, se prende en Configuracion) para que el cajero abra cuentas a nombre del cliente (CLIENTE 1, CLIENTE 2 o el nombre que escriba) en negocios sin meseros. La cuenta queda abierta y se cobra desde Ordenes."
+  "version": "1.0.39+40",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.39-40/CafeteriaEF_1.0.39-40.zip",
+  "sha256": "cf4c2936af15ff16a3e8720d956f0144d8811ab9081ee5749aa214c2a28e24dd",
+  "firma": "7D99C687694D75FFC6E557C9DC05759007834DA063E835C9FD919B31F365577B99931D91D4C5F383B22E4CA9A7830D10BE7B0E033149AC951CDC686680AE4E08",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LISTA en Productos y Tienda: boton nuevo para guardar el catalogo en Excel o imprimirlo en hoja carta, completo o solo la categoria o subcategoria que se esta viendo."
 }
