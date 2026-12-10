@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.38+39",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.38-39/CafeteriaEF_1.0.38-39_arm32.apk",
-  "sha256": "00b8f07b278d6b20b1077b50cc6767b981d27cf976e78397f30b3dc60e83b5ea",
-  "firma": "F0AD2F44CEEB79C52A158EDFF8A221778F1EB8DD3E8ADAD7365E8ADB2BFFD1E18F0EC219FBFBD53973FAB88CEB5EB298E9699A806CDA46420EF4048667288805",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ABRIR TAB: boton nuevo (apagado de fabrica, se prende en Configuracion) para que el cajero abra cuentas a nombre del cliente (CLIENTE 1, CLIENTE 2 o el nombre que escriba) en negocios sin meseros. La cuenta queda abierta y se cobra desde Ordenes."
+  "version": "1.0.39+40",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.39-40/CafeteriaEF_1.0.39-40_arm32.apk",
+  "sha256": "ce8f851845e9994cf9efb0fb935529767dbd762e4886b71ffa4d6e4d549f04b5",
+  "firma": "7F4C695A731445E9B639C49B854739305C417ECF147C560A02B645951DF4263A6A80A46F81753F847D590E93645587188FB4162029717DF85479CF40329AC606",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LISTA en Productos y Tienda: boton nuevo para guardar el catalogo en Excel o imprimirlo en hoja carta, completo o solo la categoria o subcategoria que se esta viendo."
 }
