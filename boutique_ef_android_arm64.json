@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.38+39",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.38-39/BoutiqueEF_1.0.38-39_arm64.apk",
-  "sha256": "461ba519e9a4f2fa489de1e1dbb2fabdf3f5486d7a211f9facd8597b44a84b28",
-  "firma": "3B98A04D986F9BE4AB320A258C2954E143B5212CCAC3697D1B1DB00553320234D54414BCD2D353CE83AFDBD51A569774032FDFB41C5798598A8CF14069C71407",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION CON PESTANAS AL COSTADO, como Reportes: a la izquierda los grupos y a la derecha solo el que toques; el buscador sigue arriba. Boton LISTA en la pantalla de productos: guarda el catalogo en Excel o lo imprime en hoja carta, completo o solo la categoria que se esta viendo."
+  "version": "1.0.39+40",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.39-40/BoutiqueEF_1.0.39-40_arm64.apk",
+  "sha256": "5835eaa7f0884c2831a6b05f9a62f68bb142489809b288b00081daddee3e2fb9",
+  "firma": "DBCEC128480881EDE4C1B84573398F33759FBDDCC09CD3751307D114795FC4D5E862546AD2092B198B532EB256AAABC8211CE08236791942DDD54FE6872C5404",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al AGREGAR existencia o insumos se guarda QUIEN AUTORIZO, y se ve en la bitacora y en el historial."
 }
