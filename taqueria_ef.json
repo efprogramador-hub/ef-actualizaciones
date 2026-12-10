@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef",
-  "version": "1.0.5+6",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.5-6/TaqueriaEF_1.0.5-6.zip",
-  "sha256": "b8e5e8ca77efc21110d182c756b7f7264b9a7e517d9a168863b6a7e4151401b0",
-  "firma": "9084059CFFB57346EB29D846214C1C03E2C46699CBEFEC7C42FA3796E608633B1DE899257860B8E699BC44ED07E9425C137AE3DB184AC30070FC135B15A8A20B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION CON PESTANAS AL COSTADO, como Reportes: a la izquierda los grupos y a la derecha solo el que toques; el buscador sigue arriba. Boton LISTA en la pantalla de productos: guarda el catalogo en Excel o lo imprime en hoja carta, completo o solo la categoria que se esta viendo."
+  "version": "1.0.6+7",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.6-7/TaqueriaEF_1.0.6-7.zip",
+  "sha256": "4eed6c6d1c5106aa3efdde2126efadb2403ed9360c9f33a011352fe0b24c7c7f",
+  "firma": "1CFCE46B55760567604A1E658B28F8C9F79586C48240499C18D3AC6F196D235703A41B568CCA4AFA895FD8A4724DA13213065B5898655C9BC3F3EDA5721ED106",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al AGREGAR existencia o insumos se guarda QUIEN AUTORIZO, y se ve en la bitacora y en el historial."
 }
