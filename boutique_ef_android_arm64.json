@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.37+38",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.37-38/BoutiqueEF_1.0.37-38_arm64.apk",
-  "sha256": "2e11404c5350c235565674bd8cc924ce19042a44f791acc0f49c0502d348d9ee",
-  "firma": "DBEE67F3ED4F6D06F829333E344DD148D3D22C6DD1CDB52257ACE701C36857A9C9A89683C3E9098CFDA4C0E5E07F89EE5D5FD170F57F033580D1D5886050000D",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ABRIR TAB: boton nuevo (apagado de fabrica, se prende en Configuracion) para que el cajero abra cuentas a nombre del cliente (CLIENTE 1, CLIENTE 2 o el nombre que escriba) en negocios sin meseros. La cuenta queda abierta y se cobra desde Ordenes."
+  "version": "1.0.38+39",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.38-39/BoutiqueEF_1.0.38-39_arm64.apk",
+  "sha256": "461ba519e9a4f2fa489de1e1dbb2fabdf3f5486d7a211f9facd8597b44a84b28",
+  "firma": "3B98A04D986F9BE4AB320A258C2954E143B5212CCAC3697D1B1DB00553320234D54414BCD2D353CE83AFDBD51A569774032FDFB41C5798598A8CF14069C71407",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION CON PESTANAS AL COSTADO, como Reportes: a la izquierda los grupos y a la derecha solo el que toques; el buscador sigue arriba. Boton LISTA en la pantalla de productos: guarda el catalogo en Excel o lo imprime en hoja carta, completo o solo la categoria que se esta viendo."
 }
