@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.47+48",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.47-48/RestauranteBarEF_1.0.47-48.zip",
-  "sha256": "9179495d9740b8cdf333e70ba7d3cae5f6da5d8b4509f4f40181e0ef36a11292",
-  "firma": "5FEC6126A9E76EEB41D3142E69E573867C50DC267AFCDC58C7218D097DD75D4739C5533C37BB733629BC9C6A543BEAC8EEFAC1D21DEE33C8C9C8592A0774F806",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION CON PESTANAS AL COSTADO, como Reportes: a la izquierda los grupos y a la derecha solo el que toques; el buscador sigue arriba. Boton LISTA en la pantalla de productos: guarda el catalogo en Excel o lo imprime en hoja carta, completo o solo la categoria que se esta viendo."
+  "version": "1.0.48+49",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.48-49/RestauranteBarEF_1.0.48-49.zip",
+  "sha256": "0e9333577760fe46fe80bafe6a132cb02852c3e1bc8e89a36eeab86a8c3062b9",
+  "firma": "F02E5D2994901116B94470E1E8AD3263E6775C27CE59006491F77B3570F2B4D5ACF03F4ACB2210F3C0BEC9E81A8482E663BF0710D96A8726FC761CDB074A5A04",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al AGREGAR existencia o insumos se guarda QUIEN AUTORIZO, y se ve en la bitacora y en el historial."
 }
