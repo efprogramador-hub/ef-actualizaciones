@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef",
-  "version": "1.0.4+5",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.4-5/TaqueriaEF_1.0.4-5.zip",
-  "sha256": "6f706b29284f87be556c18f93356d4eb6aa1b450ed7e92ee8fff799e17f2ea60",
-  "firma": "9A0801CB7C56229BD6964BF92C546A7FD0CB237AFA7DE7AA4CC34753223336238259129E93B86A373E8B241B3FA5427734228AD1ED409750E61E20D28AE5E000",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. ABRIR TAB: boton nuevo (apagado de fabrica, se prende en Configuracion) para que el cajero abra cuentas a nombre del cliente (CLIENTE 1, CLIENTE 2 o el nombre que escriba) en negocios sin meseros. La cuenta queda abierta y se cobra desde Ordenes."
+  "version": "1.0.5+6",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.5-6/TaqueriaEF_1.0.5-6.zip",
+  "sha256": "b8e5e8ca77efc21110d182c756b7f7264b9a7e517d9a168863b6a7e4151401b0",
+  "firma": "9084059CFFB57346EB29D846214C1C03E2C46699CBEFEC7C42FA3796E608633B1DE899257860B8E699BC44ED07E9425C137AE3DB184AC30070FC135B15A8A20B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CONFIGURACION CON PESTANAS AL COSTADO, como Reportes: a la izquierda los grupos y a la derecha solo el que toques; el buscador sigue arriba. Boton LISTA en la pantalla de productos: guarda el catalogo en Excel o lo imprime en hoja carta, completo o solo la categoria que se esta viendo."
 }
