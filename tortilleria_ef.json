@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.44+45",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.44-45/TortilleriaEF_1.0.44-45.zip",
-  "sha256": "604687520d2cf3855b7789934a8bfb49e98f9690f4a055107ad5d5815c9d851b",
-  "firma": "019D0813D7EFD13003BF5070BBFDDF4AC81EC34350694FC0351C0C8663972E937D3F8735603E47839E2E54EDACEAECC5FEA415B7A9D040887BE1445EFA901F01",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al AGREGAR existencia o insumos se guarda QUIEN AUTORIZO, y se ve en la bitacora y en el historial."
+  "version": "1.0.45+46",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.45-46/TortilleriaEF_1.0.45-46.zip",
+  "sha256": "dfbafbde659b527be0b826b7056945a18cf86d3308038f6b048ee43b0042a908",
+  "firma": "9F18EA0225F98BB2AE2F5B187D71757EAE5047147B47AEC9159E75EFA9CAB5EA60CB4560BE2620946ABF4619DE063B0A2A4A5ACA17CD9A3BF4BFA64E34AB3B09",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. No se puede reembolsar mas de lo que hay en el cajon; el vale y el reembolso guardan quien autorizo; el reembolso de cuenta completa es todo o nada."
 }
