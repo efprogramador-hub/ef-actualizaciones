@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.44+45",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.44-45/TortilleriaEF_1.0.44-45_arm32.apk",
-  "sha256": "e777c2e276a5c6ddaba78899422cb80708f0eed3efb2374b7d7aa6da4473f0aa",
-  "firma": "FB3BC9D4F3C6B8ADA48B76F85525874C99448F1639B06575EB7F8BE93083912FE263F9D3F5F30C2958B10C5642CEA34FCABFE987F0F82FBF9ED1DBCB1FFC990B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al AGREGAR existencia o insumos se guarda QUIEN AUTORIZO, y se ve en la bitacora y en el historial."
+  "version": "1.0.45+46",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.45-46/TortilleriaEF_1.0.45-46_arm32.apk",
+  "sha256": "5ca49d3848ff1d994943f828fec68f1d197f489eefc81aa857d013ea32a5e4e7",
+  "firma": "1A34C3A2610F60A35FEA64582AD79645B7843CB542464891EF9D927E0BAEAA790CC0AF565F05FB7A12CE4C1F14BA766860F657FD74E13F07E47D9EF569DC1E06",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. No se puede reembolsar mas de lo que hay en el cajon; el vale y el reembolso guardan quien autorizo; el reembolso de cuenta completa es todo o nada."
 }
