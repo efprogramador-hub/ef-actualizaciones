@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm64",
-  "version": "1.0.44+45",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.44-45/CafeteriaEF_1.0.44-45_arm64.apk",
-  "sha256": "72bbe9ebad391f905e45ca472e11ea9fc458008747bd90b5e4ae799202187a43",
-  "firma": "A9EFC6390A6079CA3FAE856518E056054D9CEB622D4E58C618928F25C59D55B3E14A6BF067851FD7D24D2009A2AF3974F0B2BB8BE080155760600196701ECB06",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Los ingredientes se restan al enviar la orden; Cancelar producto: NO SALIO regresa los ingredientes y queda en Regresos; extras y sabores que no alcanzan salen tachados."
+  "version": "1.0.45+46",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.45-46/CafeteriaEF_1.0.45-46_arm64.apk",
+  "sha256": "fe39d3d3fb18b97de4e7d7f414b04a997fbe73c5c1f6d82bc135f36c64ccc4aa",
+  "firma": "E7A0ACB08B7F2AB88AE5A594AD131AFFC68FC77CEDF1E86F4AA71A6651AAB91FCB865CEB32C3645CF284E50229BEDE080E79119D3A2FBD86FDE01E5B92F7170C",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Los articulos de TIENDA ahora bajan su existencia al enviar o agregar a la cuenta (no hasta cobrar); NO SALIO los regresa y queda en Regresos. Inventario y Tienda muestran Apartado y Libre."
 }
