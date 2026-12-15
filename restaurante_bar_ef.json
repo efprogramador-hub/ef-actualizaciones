@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.49+50",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.49-50/RestauranteBarEF_1.0.49-50.zip",
-  "sha256": "d322e7f7cff16a380f3353df72a38c8fd31156cec9f8071509d23127aaab78e8",
-  "firma": "AB1FCE9F8CB73DE2AD2528C68F2D478609FD8F9B4B320A36A98EA7D08D6E122251E74156E559513316CDADC24CFA567F6503D2925B29DD34752D023468629D09",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Los ingredientes se restan al enviar la orden; NO SALIÓ los regresa al inventario (botón Regresos); lo que no alcanza sale suspendido con FALTA y sabores o extras tachados. Las botellas solo avisan."
+  "version": "1.0.50+51",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.50-51/RestauranteBarEF_1.0.50-51.zip",
+  "sha256": "3e78f08bf7c2f51b430aa66b1e73fcac208dbca91cd88f542877196222b732fc",
+  "firma": "7057B0AA964CFE8CB7A471C369BD03A3C381FEA1892F5412E82A25EE0BDD73E43125186B65941B493A9AA99AD8738D1E369C4209CD7B27BF42EB629D9F72870B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Licencia más segura: la caja reconoce su propia computadora (disco y tarjeta madre). Productos top (reporte, impreso y Excel) solo muestra producto y cantidad vendida, sin dinero ni IVA. La cadena de Inventario sale en verde con el número de productos donde se descuenta cada insumo."
 }
