@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.41+42",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.41-42/CafeteriaEF_1.0.41-42_arm32.apk",
-  "sha256": "106c5ab0dfc235b3d4a65ca6177dc5691c4206efa5c943430c3c055e734d520a",
-  "firma": "91E55304C0D550BF055A9F8E927A4176A1CF5D0C1B448C7D6AAE28D1F8EBD0D719CA1D165CD41AE65DCBB6D43767C1103CA3F23F6D301085247A804DDE64EC02",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al AGREGAR existencia o insumos se guarda QUIEN AUTORIZO, y se ve en la bitacora y en el historial."
+  "version": "1.0.42+43",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.42-43/CafeteriaEF_1.0.42-43_arm32.apk",
+  "sha256": "96fd6898c996acf4921bce53d401b82f94eb082e98f18504092a0ffb93e1de03",
+  "firma": "8F40DEA6EE3D9059D899ADDB48F97ADFC00AC864BED568446EDF92130CD346FBA53D9FBFB25C4B8A0C5261D7C7BC807DC56A1C6D3C9DF58E4DDD9B10DCB7480E",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. La receta es el filtro (se suspende lo que no alcanza), Reposicion en los tres puntos y Merma en Inventario."
 }
