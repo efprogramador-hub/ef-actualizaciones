@@ -1,8 +1,8 @@
 {
   "programa": "mesero_bar_ef",
-  "version": "1.0.10+11",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_bar_ef-v1.0.10-11/MeseroBarEF_1.0.10-11.zip",
-  "sha256": "df138290631e90a4f2fdc83f68d8f758359bb71efaa17bd8e9f28555ce4ab4ac",
-  "firma": "A3E72F732BFBDC2DD700EA3A048C67EAE6E435A7D95A69327348C0B0596B8773B6F490D6A137D3A080D897C496365863A0280936DD5311DE437400648F439406",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
+  "version": "1.0.11+12",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_bar_ef-v1.0.11-12/MeseroBarEF_1.0.11-12.zip",
+  "sha256": "b6a16260afcedded55ec6ce1417637dee92f75e23820c86636df7bd9f16f6aaa",
+  "firma": "F3E32ED9DEE815C10ED334BE18ED14C617CDF80B452A0D0EB5B5801FCDF72ECE861B5D67C7ECBBD6F19D5E3CC85F1794CEE0FACC78EA105B18F2FFEA4061330F",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Los ingredientes se restan al enviar la orden; NO SALIÓ los regresa al inventario (botón Regresos); lo que no alcanza sale suspendido con FALTA y sabores o extras tachados. Las botellas solo avisan."
 }
