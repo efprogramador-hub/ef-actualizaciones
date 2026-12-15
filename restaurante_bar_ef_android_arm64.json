@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.48+49",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.48-49/RestauranteBarEF_1.0.48-49_arm64.apk",
-  "sha256": "212f62e7dda757ca7df5a06f94c254a069365e4e029c2ee24650a199f3fbad70",
-  "firma": "61A9013448E40F85D8D4FACD3A87E55E0D6A0CC057556B422E3BAD0BA190A799AB54AB23AE51EC02D3DC4023167DF83CD0D3A65868ED7936C3E14E9B1CA35A09",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al AGREGAR existencia o insumos se guarda QUIEN AUTORIZO, y se ve en la bitacora y en el historial."
+  "version": "1.0.49+50",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.49-50/RestauranteBarEF_1.0.49-50_arm64.apk",
+  "sha256": "c45d0a1d19fa5b0a863fbf9c78238d0e801efdd934e8b2be5137898637505f20",
+  "firma": "3B8D04C926F841FC0D156909D9A6534EF41E49E12E7A09C510F0EA801120FAEB4F6E6882C40590FF99206B922130A24E39BE2D538ACA8EAFEC5BD6D0C89FDC0A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Los ingredientes se restan al enviar la orden; NO SALIÓ los regresa al inventario (botón Regresos); lo que no alcanza sale suspendido con FALTA y sabores o extras tachados. Las botellas solo avisan."
 }
