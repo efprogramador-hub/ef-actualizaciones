@@ -1,8 +1,8 @@
 {
   "programa": "mesero_cafeteria_ef_android_arm64",
-  "version": "1.0.8+9",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_cafeteria_ef-android-v1.0.8-9/MeseroEF_1.0.8-9_arm64.apk",
-  "sha256": "0dc85e8440db06870b120bc13ae019e199a6a6ef4e3fd4393c402cf84e7ed457",
-  "firma": "750F8E5428A619DC6A44A1379CBE8BACE1BCBD5B2FEE58C5E837072EF520C10F04C63D1D966C75E894DB1861E9E7B6AE649E98ACEEAF37BADB7B17A7432A430E",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. CANDADO DE LAS TABLETAS: con el PIN de mesero solo se toman órdenes. Desenlazar, volver a vincular y cambiar la IP piden el PIN de un usuario autorizado (casilla nueva en Perfiles: Conexión de la tableta). Actualizar la caja y las tabletas."
+  "version": "1.0.9+10",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_cafeteria_ef-android-v1.0.9-10/MeseroEF_1.0.9-10_arm64.apk",
+  "sha256": "ff87a94523a6d17f6739cd922d72f51087a65bb762f441f6f6407b8076c7a775",
+  "firma": "2F815CCBA1E73BDF841AFB63B6E2269A768C781B78345FC2CFFAB5418A9EF911DABC59F85CFABA4EB249A84C11CB36BC52F5FB75C255C0F64324A709DBD5F40A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. La receta es el filtro (se suspende lo que no alcanza), Reposicion en los tres puntos y Merma en Inventario."
 }
