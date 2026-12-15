@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.42+43",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.42-43/CafeteriaEF_1.0.42-43_arm32.apk",
-  "sha256": "96fd6898c996acf4921bce53d401b82f94eb082e98f18504092a0ffb93e1de03",
-  "firma": "8F40DEA6EE3D9059D899ADDB48F97ADFC00AC864BED568446EDF92130CD346FBA53D9FBFB25C4B8A0C5261D7C7BC807DC56A1C6D3C9DF58E4DDD9B10DCB7480E",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. La receta es el filtro (se suspende lo que no alcanza), Reposicion en los tres puntos y Merma en Inventario."
+  "version": "1.0.43+44",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.43-44/CafeteriaEF_1.0.43-44_arm32.apk",
+  "sha256": "6a6f99c712cc96e5f026d63c4800dedaf5fd697fe572b9762967e941f237c2d9",
+  "firma": "8D3E0CC3F87FFEE75E22F79795B4E218E554602B80E64170109159BE39CEF34D98C81BB97A4888514EA34A08B23516693F0B3ADAA0C3ECE38A5E06F8722E2B0B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Inventario: la cadena de cada ingrediente muestra en cuantos productos se descuenta."
 }
