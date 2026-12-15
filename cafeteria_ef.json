@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.45+46",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.45-46/CafeteriaEF_1.0.45-46.zip",
-  "sha256": "d59381d4784331a281df172c4acc958683062cb806e2c279f0d0066328518e20",
-  "firma": "6724BEE028470F0056277FAA43B75EC8A33C9F04A96B1C3EFEC4744402A7BAE4D5DC850A9DDF2A22D7AF330F5B562270E17C389BED1AD76ABFD70939290F3807",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Los articulos de TIENDA ahora bajan su existencia al enviar o agregar a la cuenta (no hasta cobrar); NO SALIO los regresa y queda en Regresos. Inventario y Tienda muestran Apartado y Libre."
+  "version": "1.0.46+47",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.46-47/CafeteriaEF_1.0.46-47.zip",
+  "sha256": "a455a16278a959de40b801f540a651356f0d7fd275d3722c18a948fc079e1796",
+  "firma": "D50D15BCC13E8E9035ADD8D24DCF5EEB519BF5CAC5903215BA7E6CB46F14D56E119E82F91C6D23B295823ECCA7DBF529B7F074D5AE79A536D787FBEDF6C8A802",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top (reporte, impreso y Excel) ahora solo muestra producto y cantidad vendida, sin dinero ni IVA: es para inventarios."
 }
