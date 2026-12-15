@@ -1,8 +1,8 @@
 {
   "programa": "mesero_cafeteria_ef",
-  "version": "1.0.9+10",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_cafeteria_ef-v1.0.9-10/MeseroEF_1.0.9-10.zip",
-  "sha256": "8ae7946a30e21b7460198cadce4c05396064d24deef5324337fdc68bf73c50b7",
-  "firma": "C64CE4AAE1D602922536F82646308D41B2AFD7E23B612393F3989D7BB04A9E76F3D63AFFAEC84184AE022FE47DE72441B0E1175390F4F0AEE45D5E38A7829B0E",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. La receta es el filtro (se suspende lo que no alcanza), Reposicion en los tres puntos y Merma en Inventario."
+  "version": "1.0.10+11",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_cafeteria_ef-v1.0.10-11/MeseroEF_1.0.10-11.zip",
+  "sha256": "0e1147cbe8cef19ff443d969e5331163d895a04d2bc0277c415e517575d4b304",
+  "firma": "5010ED1BEA0AEE8EA1F57CDA53B7B61CA2D46266E273AC635432508B915A2F763E0DCA5E2539D3A587194224E18800DA296BBBE622BB96B6E0523C50263DDF08",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Los ingredientes se restan al enviar la orden; Cancelar producto: NO SALIO regresa los ingredientes y queda en Regresos; extras y sabores que no alcanzan salen tachados."
 }
