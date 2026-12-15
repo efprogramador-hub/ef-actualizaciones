@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.46+47",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.46-47/CafeteriaEF_1.0.46-47.zip",
-  "sha256": "a455a16278a959de40b801f540a651356f0d7fd275d3722c18a948fc079e1796",
-  "firma": "D50D15BCC13E8E9035ADD8D24DCF5EEB519BF5CAC5903215BA7E6CB46F14D56E119E82F91C6D23B295823ECCA7DBF529B7F074D5AE79A536D787FBEDF6C8A802",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top (reporte, impreso y Excel) ahora solo muestra producto y cantidad vendida, sin dinero ni IVA: es para inventarios."
+  "version": "1.0.48+49",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.48-49/CafeteriaEF_1.0.48-49.zip",
+  "sha256": "f0b74d132588469424e7726ba704c03b0d3330592deafe236a25291b92a4a940",
+  "firma": "73E7B743F8FFD9BF78D2886646B5820AB521C482186D5280FD501165ADD83065A82EF3692F680C79D1A949F6F4360BF7618142AED6785486063001206625D609",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Licencia más segura: la caja reconoce su propia computadora (disco y tarjeta madre). Productos top (reporte, impreso y Excel) solo muestra producto y cantidad vendida, sin dinero ni IVA."
 }
