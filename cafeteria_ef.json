@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.43+44",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.43-44/CafeteriaEF_1.0.43-44.zip",
-  "sha256": "0d9996fa5045495cf90ba2a09611eceb434687371a9c3964a10026623c4300fe",
-  "firma": "392FF3DEC9433033F7D002BBFEA6082A241B5303931D0CFD210923D6CA8671E12309DABA10047807452B894AAF2E78731D9FCE1A4264AE3E1298CDE2B0A2A10A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Inventario: la cadena de cada ingrediente muestra en cuantos productos se descuenta."
+  "version": "1.0.44+45",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.44-45/CafeteriaEF_1.0.44-45.zip",
+  "sha256": "bdfa083a200e6bf10426eb3422283a8bc8589e90173549d9d16d0fda056a0c81",
+  "firma": "59AFBDCAF70A94C2E3B9151C142E0795B8831CA7FDF5CA4BC1243D0BE883A163A23E748354A45CAF44AC89AA8DD3C5BB79C1AA28812E27BCB05DE1E1D8E64A0F",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Los ingredientes se restan al enviar la orden; Cancelar producto: NO SALIO regresa los ingredientes y queda en Regresos; extras y sabores que no alcanzan salen tachados."
 }
