@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.39+40",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.39-40/BoutiqueEF_1.0.39-40.zip",
-  "sha256": "315f50db4ae96ebee0f43acb102e8e92fb9f37e4457ff91c1c4d288b5ed4892a",
-  "firma": "9A6848C2259B24BB7BC5ACEAFA48A4236D0589C6939DDDE832D3799C035FB8EFA563FD2B5F568468EC12259B9B8B7AB6F1E920D9D35854DF8820847C5B8C4B0E",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al AGREGAR existencia o insumos se guarda QUIEN AUTORIZO, y se ve en la bitacora y en el historial."
+  "version": "1.0.40+41",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.40-41/BoutiqueEF_1.0.40-41.zip",
+  "sha256": "6fd1c21a4490bd22633b2ba71f8c4228305583d3e12c9162f106b6884d4dfdaf",
+  "firma": "87C343EE2C0CBA7A296731AE8F8D65547D732947202F436B77DACE5EE28B62CC03C980A2D3ADDFDF3017164E8EDD1BF61B414E19CBA812BD532592689494BC0A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Artículos: la existencia baja al ENVIAR la cuenta (ya no al cobrar). Si no alcanza, dice NO ALCANZA. Al cancelar un producto o la cuenta se pregunta NO SALIÓ (la pieza regresa a la existencia y queda en Regresos, con quién autorizó) o SÍ, ES MERMA (no regresa). Regresos: botón en Productos."
 }
