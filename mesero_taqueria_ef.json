@@ -1,8 +1,8 @@
 {
   "programa": "mesero_taqueria_ef",
-  "version": "1.0.0+1",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_taqueria_ef-v1.0.0-1/MeseroTacoEF_1.0.0-1.zip",
-  "sha256": "86f673fada6d8ac048416a9fcbe80ed2c04e65acc4bd1fb68d29d6ece5925ebf",
-  "firma": "A0385F5F1109DA73FE5221AB5461BC30964DA793482CE0BAD8C338EE720F16E513FF126485152FC2478B00833B3422D9462FD69A32DB73DEAB3561962C54D60C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Primera versión de TAQUERIA EF: orden y pieza, extras, para llevar, comandas, propinas, huellas, asistencia, Vigía de la PC y visita del técnico."
+  "version": "1.0.1+2",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/mesero_taqueria_ef-v1.0.1-2/MeseroTacoEF_1.0.1-2.zip",
+  "sha256": "7c1531b405cae7a0942e4372aa0b592f8a9b9baa0d582b565c26497fe7922bdd",
+  "firma": "ACB63397ECBBC4E2EE0CF8056977853DA8083A8C20683B4C229372D4B7FAA2587E7F48FA4D4D763F314F6BFCA7AABF3041FF12990978C32744E79F389A3C5202",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Inventario: los ingredientes se restan al enviar la orden; al cancelar, NO SALIÓ los regresa al inventario (queda en Regresos) y SÍ, ES MERMA no. Lo que ya no alcanza sale suspendido, y sus sabores y extras tachados. La cadena de Inventario sale en verde con el número de productos donde se descuenta cada insumo."
 }
