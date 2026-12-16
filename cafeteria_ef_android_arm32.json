@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.48+49",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.48-49/CafeteriaEF_1.0.48-49_arm32.apk",
-  "sha256": "b43721c4b06abb1cf0fb053c1bdcbe47a1a74a6f27ee7713b8ad033ab33fc68a",
-  "firma": "6E98AC75311ACF5FE92FF44EF7BAE951CBE67F01B61D4CC856A4555878BD2FF1BF268737535AA5C3B47608B2C82E6CB62195FDD8ED2B0A8D77CFB014700EE008",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Licencia más segura: la caja reconoce su propia computadora (disco y tarjeta madre). Productos top (reporte, impreso y Excel) solo muestra producto y cantidad vendida, sin dinero ni IVA."
+  "version": "1.0.49+50",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.49-50/CafeteriaEF_1.0.49-50_arm32.apk",
+  "sha256": "2dab7ef83b714f44afb5fa02e9c71c4cdddafbe84e239d3d519fc85ee69c8882",
+  "firma": "C4335AF0953CA0C0372A84BF1C23F7F43EED55E013530795044B38CA9EC7774DA9422B28224B65979EE1420B2F4545E913565EE3457AF870D9AA674E4C803D09",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Licencia más segura: la caja avisa a Empresa EF desde qué computadora trabaja (con códigos, sin números de serie), para detectar copias del programa."
 }
