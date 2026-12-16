@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef_android_arm64",
-  "version": "1.0.6+7",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.6-7/TaqueriaEF_1.0.6-7_arm64.apk",
-  "sha256": "5c5258d6af3af1f1fa296c47af1e8499756640c46bfdbb12978ae91ee7905574",
-  "firma": "8130D7835A51933D5F54EDF23540D8968CCE640D5B955C0F33C22250EF1AA7D79CF6478338BB9744F046E246982640A41741B82A1C7923FB515D60B872500704",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al AGREGAR existencia o insumos se guarda QUIEN AUTORIZO, y se ve en la bitacora y en el historial."
+  "version": "1.0.7+8",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.7-8/TaqueriaEF_1.0.7-8_arm64.apk",
+  "sha256": "7c2a65c3c0303d17d693403ebe3d326c7a2466535b20ad97f069baaf33db5b78",
+  "firma": "4F82B4898C14C419AE3CB49D8ADF4CBF84BA96E593365334F8221547364EC61D21D3B36A0CF81F7C17532C26DB223D43E768C83C12DA6D8617B3793DB867600F",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Inventario: los ingredientes se restan al enviar la orden; al cancelar, NO SALIÓ los regresa al inventario (queda en Regresos) y SÍ, ES MERMA no. Lo que ya no alcanza sale suspendido, y sus sabores y extras tachados. La cadena de Inventario sale en verde con el número de productos donde se descuenta cada insumo."
 }
