@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.50+51",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.50-51/RestauranteBarEF_1.0.50-51_arm64.apk",
-  "sha256": "d281331adccbab1b399f30cb4bce7fd53da74c8d10a81f98be0028e80f93001c",
-  "firma": "69538F2AD42BDED58781986263605459F30F2CF61BAB00FD6FA64EC87679952213544F6BE093C9A38F1C448CF0CF2CF3048F43FD514C94258D4D9529FD62450F",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Licencia más segura: la caja reconoce su propia computadora (disco y tarjeta madre). Productos top (reporte, impreso y Excel) solo muestra producto y cantidad vendida, sin dinero ni IVA. La cadena de Inventario sale en verde con el número de productos donde se descuenta cada insumo."
+  "version": "1.0.51+52",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.51-52/RestauranteBarEF_1.0.51-52_arm64.apk",
+  "sha256": "9d92cbfe5d6ee11796c2f65e4ba38e12202612608b889a2fd62cd9f5acbc1325",
+  "firma": "3D6F28CB8EF51732CA64CE27F200D880CAF659DFC87CFADE973C395DA1394E97E0643EA2EDEF070736BD666D23B68ED219A3C203C25B2593E7CAE85AE14D5103",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Licencia más segura: la caja avisa a Empresa EF desde qué computadora trabaja (con códigos, sin números de serie), para detectar copias del programa."
 }
