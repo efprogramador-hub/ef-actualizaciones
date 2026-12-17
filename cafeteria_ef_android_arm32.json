@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.49+50",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.49-50/CafeteriaEF_1.0.49-50_arm32.apk",
-  "sha256": "2dab7ef83b714f44afb5fa02e9c71c4cdddafbe84e239d3d519fc85ee69c8882",
-  "firma": "C4335AF0953CA0C0372A84BF1C23F7F43EED55E013530795044B38CA9EC7774DA9422B28224B65979EE1420B2F4545E913565EE3457AF870D9AA674E4C803D09",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Licencia más segura: la caja avisa a Empresa EF desde qué computadora trabaja (con códigos, sin números de serie), para detectar copias del programa."
+  "version": "1.0.50+51",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.50-51/CafeteriaEF_1.0.50-51_arm32.apk",
+  "sha256": "5dd1c2375483b5b730bbf00816544b3d03a9bf293799e1b1401452cf9c9a65d5",
+  "firma": "3658CE85778D9C2833DBD38FCDFEC4EA3A000F1C4E0898655A6C7AB1952619C9A6481E88F0D42516ADF3FBF901AE0F29736B5002839F916330402EFF0FA8D608",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Corrección: las cuentas abiertas con artículos de Tienda enviadas con la 1.0.44 ahora bajan sus piezas una sola vez al actualizar, y al cobrar quedan bien."
 }
