@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef_android_arm64",
-  "version": "1.0.23+24",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.23-24/TiendaEF_1.0.23-24_arm64.apk",
-  "sha256": "ba2ee8ac992826e4c55b9487ed8ea83bd97cc8b9ab0601211c8924ea20e3aab6",
-  "firma": "18A5975F7944A10DC1E0FD88BF8088B80BB541400621B610A5D2027937268AB130102DFE2DC7086FB4415ACE8D1B006F255C77987B3DF005A017D2C8C677E300",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Al AGREGAR existencia o insumos se guarda QUIEN AUTORIZO, y se ve en la bitacora y en el historial."
+  "version": "1.0.24+25",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.24-25/TiendaEF_1.0.24-25_arm64.apk",
+  "sha256": "a9dd69cbdb0bd56e8b71a93475fa6e77ce16200cf4f6ff1cbc658c73612b7c45",
+  "firma": "22C47B1EB19739D5D6953BCECED2089BA0D695EE15A7262598C0BDD3C55F039BDC8B988F2CDF06C1502DE84013C902E0C9A2643616FBFD193D92823B14EC9D00",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top ahora es para inventarios: solo producto y cantidad vendida, sin dinero ni IVA (pantalla y Excel); abre en Más vendidos."
 }
