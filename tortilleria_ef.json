@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.45+46",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.45-46/TortilleriaEF_1.0.45-46.zip",
-  "sha256": "dfbafbde659b527be0b826b7056945a18cf86d3308038f6b048ee43b0042a908",
-  "firma": "9F18EA0225F98BB2AE2F5B187D71757EAE5047147B47AEC9159E75EFA9CAB5EA60CB4560BE2620946ABF4619DE063B0A2A4A5ACA17CD9A3BF4BFA64E34AB3B09",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. No se puede reembolsar mas de lo que hay en el cajon; el vale y el reembolso guardan quien autorizo; el reembolso de cuenta completa es todo o nada."
+  "version": "1.0.46+47",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.46-47/TortilleriaEF_1.0.46-47.zip",
+  "sha256": "f1c48b31c164b5b44e6d9c87c89bc469299ccd02a46c2f313b5ea7e735741776",
+  "firma": "FC38AC25268D2F6DAC3C5AD63F83A1C925FF51A8C1A187B3C7D235EA91928C1A5562F40F58FB9E98CC509F6B219C1EACA8BD6B796FF4190D33302B6B3F423D02",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top ahora es para inventarios: solo producto y cantidad vendida, sin dinero ni IVA (pantalla y Excel); abre en Más vendidos."
 }
