@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.49+50",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.49-50/CafeteriaEF_1.0.49-50.zip",
-  "sha256": "f6f2a16bd69858c9034c93067aedfb0dd8138460718d74edbb4d01fc06195183",
-  "firma": "7358AD6CAF106AA9D0DD275AA756B9C501F668E355F34213DCFFA470437020BD44E780B50E48CDE46309C01CE2BF9BA1200ECDC2D2E4A24A71551879D594AC03",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Licencia más segura: la caja avisa a Empresa EF desde qué computadora trabaja (con códigos, sin números de serie), para detectar copias del programa."
+  "version": "1.0.50+51",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.50-51/CafeteriaEF_1.0.50-51.zip",
+  "sha256": "63998b6743cba01609e674fa2b0e600b73055ed31773166c5c776a67b4eda839",
+  "firma": "EDF066A91E62A361006B1DABD20B568EFE56CF3736EFA1120D9A70606508AB668C52BF48939D9F98440CCC76A94C229254FD5EDF1C5DAC09B042E8107770370E",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Corrección: las cuentas abiertas con artículos de Tienda enviadas con la 1.0.44 ahora bajan sus piezas una sola vez al actualizar, y al cobrar quedan bien."
 }
