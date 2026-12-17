@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.50+51",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.50-51/CafeteriaEF_1.0.50-51_arm32.apk",
-  "sha256": "5dd1c2375483b5b730bbf00816544b3d03a9bf293799e1b1401452cf9c9a65d5",
-  "firma": "3658CE85778D9C2833DBD38FCDFEC4EA3A000F1C4E0898655A6C7AB1952619C9A6481E88F0D42516ADF3FBF901AE0F29736B5002839F916330402EFF0FA8D608",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Corrección: las cuentas abiertas con artículos de Tienda enviadas con la 1.0.44 ahora bajan sus piezas una sola vez al actualizar, y al cobrar quedan bien."
+  "version": "1.0.51+52",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.51-52/CafeteriaEF_1.0.51-52_arm32.apk",
+  "sha256": "eb844202547ec428cde26cfeddd266c85024ca7e863e3af99063aac02101800f",
+  "firma": "09EDD9A595A3A4F20C456C17E608CA53FD5218E68AB3FAE407A477C872B05D6B01E610582DF38DE222456BB484B81F8A688235CD3D2658E82C4358014FD5B502",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Los Regresos al inventario (NO SALIÓ) ahora salen en el Corte X y Z, en pantalla e impresos, y viajan a OFIX_CAFE con las cancelaciones."
 }
