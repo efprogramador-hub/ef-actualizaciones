@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef_android_arm64",
-  "version": "1.0.7+8",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.7-8/TaqueriaEF_1.0.7-8_arm64.apk",
-  "sha256": "7c2a65c3c0303d17d693403ebe3d326c7a2466535b20ad97f069baaf33db5b78",
-  "firma": "4F82B4898C14C419AE3CB49D8ADF4CBF84BA96E593365334F8221547364EC61D21D3B36A0CF81F7C17532C26DB223D43E768C83C12DA6D8617B3793DB867600F",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Inventario: los ingredientes se restan al enviar la orden; al cancelar, NO SALIÓ los regresa al inventario (queda en Regresos) y SÍ, ES MERMA no. Lo que ya no alcanza sale suspendido, y sus sabores y extras tachados. La cadena de Inventario sale en verde con el número de productos donde se descuenta cada insumo."
+  "version": "1.0.8+9",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.8-9/TaqueriaEF_1.0.8-9_arm64.apk",
+  "sha256": "ea4ea3d39ab209379c86d3ea1af8240b3f6e5450c30fcc09e6753409104003c4",
+  "firma": "5CC87F59463631C9235D2A430287DDB74321B0D7D148012B253D1153B33A19D71518FC800097A3D7051BEE39718E2B2E4D5464DBBC5A6B80D8566FA68B212908",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top ahora es para inventarios: solo producto y cantidad vendida, sin dinero ni IVA (pantalla y Excel); abre en Más vendidos."
 }
