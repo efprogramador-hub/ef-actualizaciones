@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.40+41",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.40-41/BoutiqueEF_1.0.40-41_arm64.apk",
-  "sha256": "c796db1827d90b206af971bc4e0ef4d12d499d831c7415262ebe920c6a64b639",
-  "firma": "BFE51F0F1C849D5F7E4D8034A91EBCC65FF564E3E2E731C0E6501970ED09CDFF759439911F0BA9D73D816D9342907F9D0CF3684D32AE0CBA1E01D0E872EAD70C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Artículos: la existencia baja al ENVIAR la cuenta (ya no al cobrar). Si no alcanza, dice NO ALCANZA. Al cancelar un producto o la cuenta se pregunta NO SALIÓ (la pieza regresa a la existencia y queda en Regresos, con quién autorizó) o SÍ, ES MERMA (no regresa). Regresos: botón en Productos."
+  "version": "1.0.41+42",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.41-42/BoutiqueEF_1.0.41-42_arm64.apk",
+  "sha256": "a97ad755179409bdc8331a00f80649a345705561ce2049359312c8e0f1bc19e7",
+  "firma": "A5D9FB48F64C2477173BB08B18D5DB4718D3E3407ECA8E2A82D8C464C6154DCCA57FE8EDC2F77D0E828024AB9DBC80D94EBC05A01D3B23A5076AF01724D68508",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top ahora es para inventarios: solo producto y cantidad vendida, sin dinero ni IVA (pantalla y Excel); abre en Más vendidos."
 }
