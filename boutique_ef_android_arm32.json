@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.41+42",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.41-42/BoutiqueEF_1.0.41-42_arm32.apk",
-  "sha256": "3a99b1503be80abcca8a5a7ed1ad2eb4416a9c7bd21d34bad4cde7ef09541919",
-  "firma": "A60B2D6C9DEF56AD2EE01B7AA8A6E24A1C4E92BCDDC5951DD9213A17398946B371E99305A7A6A517F0F33DE9BA87B9DAA048E72ED1D232E9D1E70AF9504DA10A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top ahora es para inventarios: solo producto y cantidad vendida, sin dinero ni IVA (pantalla y Excel); abre en Más vendidos."
+  "version": "1.0.42+43",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.42-43/BoutiqueEF_1.0.42-43_arm32.apk",
+  "sha256": "fcfb0ed0bbb395cd81d1ce496954a86c7977672f4f5ef6009e16b198d45f3c6a",
+  "firma": "2FA5E99277DC13524F1BA3E29E6AA18D8CAEC8070A9409FED0A929CB2AF7A52C018E8856ABA6E122D908152FC0656BE94E68CBEF38B2D0176C02767F79AD010A",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. El corte (en pantalla y impreso) y OFIX ahora traen los Regresos al inventario (NO SALIÓ), con quién lo pidió y quién autorizó, sin dinero."
 }
