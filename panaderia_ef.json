@@ -1,0 +1,8 @@
+{
+  "programa": "panaderia_ef",
+  "version": "1.0.2+3",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/panaderia_ef-v1.0.2-3/PanaderiaEF_1.0.2-3.zip",
+  "sha256": "ac9d82948a3197e53639bee915814afbd1a94a0154b3094a7c14c48c1a6ffc32",
+  "firma": "3E420155782A766422D372728E66EC34A4648E43DD3B95E38646CAB7CA055777540619EED67E28A936101F69E0AA11228944EE1D524553FD51BED7DEFC12A409",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Insumos y recetas a mano: la caja manda a OFIX los movimientos de insumos y OFIX los muestra en su pantalla Insumos."
+}
