@@ -1,0 +1,8 @@
+{
+  "programa": "ofix_pan_android_arm64",
+  "version": "1.0.1+2",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_pan-android-v1.0.1-2/OFIX_PAN_1.0.1-2_arm64.apk",
+  "sha256": "7f8d78736234e1b3bcbbae7d1f0f765053ccab5e9b17c2f6195507c1ffae367c",
+  "firma": "E655541878270E97CDD66BF63FC5A84293CC1E265BB9FC5903A988088DC8E160FA7E9B7607B75D24B6BD4EC1A93A2C7F2DB0ECFC7E240F8BC9CD58725BEE0D0E",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Insumos y recetas a mano: la caja manda a OFIX los movimientos de insumos y OFIX los muestra en su pantalla Insumos."
+}
