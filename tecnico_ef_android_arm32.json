@@ -1,8 +1,8 @@
 {
   "programa": "tecnico_ef_android_arm32",
-  "version": "1.0.4+5",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tecnico_ef-android-v1.0.4-5/EFTecnico_1.0.4-5_arm32.apk",
-  "sha256": "71f9eb66d354733a25ea7776f0c7191327ef766442ff4cecc15081d69fafd18a",
-  "firma": "BC0AE6E0099CD7C50E19C4CDC46CBBCEA191D36CA4AF33D573531EE53867901CAF05168EFD88BBE6C3301AFDA6B0CDA8145C2BD5E5911B3154BF28B2D9173505",
-  "notas": "Ya puede pedir licencias para la Taqueria EF"
+  "version": "1.0.5+6",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tecnico_ef-android-v1.0.5-6/EFTecnico_1.0.5-6_arm32.apk",
+  "sha256": "4ba6e1ff1ef050a6948ec3e28427ec97d9329c2c18a7754240f3f2cf9fc1ffed",
+  "firma": "D6C5B8D17699F98D05D6DDE03B91E7587ED4F7C349119C4EC3762B93C774DCA77D1B4A20186377F26C29538B7496C230080033F334336733ED16FE8858878B03",
+  "notas": "Agrega panadería y agua purificada a las solicitudes de activación."
 }
