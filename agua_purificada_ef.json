@@ -1,0 +1,8 @@
+{
+  "programa": "agua_purificada_ef",
+  "version": "1.0.2+3",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/agua_purificada_ef-v1.0.2-3/AguaPurificadaEF_1.0.2-3.zip",
+  "sha256": "cf76a2c83460f1689b4089ddfb8031b4be74d485ff523f6a144693a5ff88e4db",
+  "firma": "72E64860CECBE4AB1AA26A872CA964C4F4D0B920F2D63045E304E128A86A174978BA06DFE72FDE1E24EF15CF38F09A167DFDDE08212C8ECC348AEC71AB1D5409",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Insumos y recetas a mano: la caja manda a OFIX los movimientos de insumos y OFIX los muestra en su pantalla Insumos."
+}
