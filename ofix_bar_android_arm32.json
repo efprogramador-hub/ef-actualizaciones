@@ -1,8 +1,8 @@
 {
   "programa": "ofix_bar_android_arm32",
-  "version": "1.0.13+14",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-android-v1.0.13-14/OFIX_BAR_1.0.13-14_arm32.apk",
-  "sha256": "4b5d0fc32d2cd6890516f8f0a8ac04774e0f1900b9f678b807949c4dec0dc1bc",
-  "firma": "F16177FEE751CC8645A49207E0DEB37BD03A7096797422B43C6C71B39CEB24367A55426D68910A680618EDC2192B6632395C807C2D94EE3BCC44E0D811BB070A",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REPORTE POR PARTE: la cifra que decía Venta bruta ahora dice Venta (ya con descuentos). Las cifras no cambian."
+  "version": "1.0.14+15",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-android-v1.0.14-15/OFIX_BAR_1.0.14-15_arm32.apk",
+  "sha256": "0fac993ea3417e34b593084ec5d09b449706e0d610655f394c0e3eaa6f1c4730",
+  "firma": "ACD45FC2EEA727AFA6558A26D69634D0F568D5E3BE007468D3B4548329B9AECB318751156492CF16032254B7E8C4555139628416ED520200B26AC75302203C07",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Pantalla Pérdidas: lo que regresó al inventario (NO SALIÓ) sale en su propia sección y hoja de Excel, sin importe."
 }
