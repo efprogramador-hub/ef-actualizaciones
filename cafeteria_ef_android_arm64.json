@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm64",
-  "version": "1.0.51+52",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.51-52/CafeteriaEF_1.0.51-52_arm64.apk",
-  "sha256": "a14f2a74d85f4f63651ed9a864682671d5ee3c83eefcdb84b3a237562eae8d5d",
-  "firma": "6C4DC610672BDCDDBD2F5A143E4E2871A07233EC33DD92D76157C25B771A150EAB7602D85A9A479D3D6853CC4C42947BCDD8329AC6B0C5C4EB846ACD63D58603",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Los Regresos al inventario (NO SALIÓ) ahora salen en el Corte X y Z, en pantalla e impresos, y viajan a OFIX_CAFE con las cancelaciones."
+  "version": "1.0.52+53",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.52-53/CafeteriaEF_1.0.52-53_arm64.apk",
+  "sha256": "5583a1115f827180d2f97aff0f00090eba906951d4be1821e199287894be62c8",
+  "firma": "E740CC7997E262CC7FDC14FAC0A192A8C3638FC788B593534F79199BBC8D14E4C1DFE879D11FB91E9492017D00CB1F967C7C1D9F686A8B26DD2D8CFA366F8507",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Pestaña nueva RECETA en el producto: se eligen los insumos que lleva y su cantidad; es la misma receta que Inventario → Vincular."
 }
