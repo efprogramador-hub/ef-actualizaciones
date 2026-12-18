@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef_android_arm32",
-  "version": "1.0.8+9",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.8-9/TaqueriaEF_1.0.8-9_arm32.apk",
-  "sha256": "beaf7cd1b5c78e833a26703145c328bfcb975699552bc8d1bd9041dafa162693",
-  "firma": "C19A2D1CEEE679A3B0B4F8D809B549713EF354D1DC4679FA299A82895C0CE2734261760B4C2DF9340C2C29657E7A8DAA18B8F9EADA6582AF8493BF97F83ECF07",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top ahora es para inventarios: solo producto y cantidad vendida, sin dinero ni IVA (pantalla y Excel); abre en Más vendidos."
+  "version": "1.0.9+10",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.9-10/TaqueriaEF_1.0.9-10_arm32.apk",
+  "sha256": "72fb2beecf5cd91a4857f98dc7aa1b7fce10c5c19559bc968d0d5a661200af96",
+  "firma": "E099F9344F882F75105B9545C0032A83DB41769017AAAC23C79CB24300FEF61E614511FB8ED7E3C8E58FAE6B9C5178D984B31D51E62852B605240CE0E9549B02",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. El corte (en pantalla y impreso) y OFIX ahora traen los Regresos al inventario (NO SALIÓ), con quién lo pidió y quién autorizó, sin dinero."
 }
