@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.51+52",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.51-52/RestauranteBarEF_1.0.51-52.zip",
-  "sha256": "15d09f770f117c04820b3cd7375ef59d73c5acfeb487183c182f2654f2dd67a6",
-  "firma": "A88F750A33E1EFBE93F561281E12CD6290101A932B6C8B666A11DC4D1D2953206B34298260FA9C7A6687D2849E4CCE856306CB1E77BD52D5C2386190995A1001",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Licencia más segura: la caja avisa a Empresa EF desde qué computadora trabaja (con códigos, sin números de serie), para detectar copias del programa."
+  "version": "1.0.52+53",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.52-53/RestauranteBarEF_1.0.52-53.zip",
+  "sha256": "dd15a9d202b1694b1376e0577b8f5698661750ad7eb77d54ea362f6c3fb3874c",
+  "firma": "68970B724FB5584C522FB1F69A470D6800C2110BAF2E91A8F0739EFE5213F253937991463850A315471725C4BC96A0E0079F4D5456F288ECA339EB9CDBC84E06",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. El corte (en pantalla y impreso) y OFIX ahora traen los Regresos al inventario (NO SALIÓ), con quién lo pidió y quién autorizó, sin dinero."
 }
