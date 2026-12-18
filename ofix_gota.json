@@ -1,0 +1,8 @@
+{
+  "programa": "ofix_gota",
+  "version": "1.0.1+2",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_gota-v1.0.1-2/OFIX_GOTA_1.0.1-2.zip",
+  "sha256": "f3c958e540f79ede489169bd9cf502f6b6f0fd041451f6850d4e138d31ba810d",
+  "firma": "C32000B98DDDFEB92CA07E4101D43E0B6FCBA26C5B0ABCF383957FD3E5725D8203FB362499A6A25987DD1DD301DBA7B456512E36DCD8FDE4BA2D95CC925CA80F",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Insumos y recetas a mano: la caja manda a OFIX los movimientos de insumos y OFIX los muestra en su pantalla Insumos."
+}
