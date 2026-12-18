@@ -1,8 +1,8 @@
 {
   "programa": "ofix_taco",
-  "version": "1.0.0+1",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_taco-v1.0.0-1/OFIX_TACO_1.0.0-1.zip",
-  "sha256": "e84a618d2305c215ac6bfa7b564adc02c1fda268bc198cfbc712277c05f6dfee",
-  "firma": "E1E2E978A6390C2E27AA5EA6737B001598BDF4211B4A0A57EB752B9CF1363FAA438632AB288F9D6FA98C284592FB9E5E935D2EE25BE44B4045D87D3006C09F07",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Primera versión de TAQUERIA EF: orden y pieza, extras, para llevar, comandas, propinas, huellas, asistencia, Vigía de la PC y visita del técnico."
+  "version": "1.0.1+2",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_taco-v1.0.1-2/OFIX_TACO_1.0.1-2.zip",
+  "sha256": "e02a8f60884abc729c3f5236ab9b3db0b0bb12d1a88257c1e7b59b4c27534c0f",
+  "firma": "D7AE0C05D73613E79538B956051CD932D38C964D8D7A321893D3E6BD599844453EC66C1496F2DD39DBC78367AE3A4C79DEF50CD88CB37CFB0D48783C239DBC02",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Pantalla Pérdidas: lo que regresó al inventario (NO SALIÓ) sale en su propia sección y hoja de Excel, sin importe."
 }
