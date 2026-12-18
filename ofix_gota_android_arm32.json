@@ -1,0 +1,8 @@
+{
+  "programa": "ofix_gota_android_arm32",
+  "version": "1.0.1+2",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_gota-android-v1.0.1-2/OFIX_GOTA_1.0.1-2_arm32.apk",
+  "sha256": "f8673b4b861ef49661ea04c6478071dbb304e84d610e690a4019ac7d22a87ea1",
+  "firma": "C05DF61E5BC9CD4070EE94A92FE0C757F9BD02F13B033379CA801C9997540850023AAF6AAFB7846F2BE1602B4A656BE940E6068A1DEBDBB9F71318CFB4638702",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Insumos y recetas a mano: la caja manda a OFIX los movimientos de insumos y OFIX los muestra en su pantalla Insumos."
+}
