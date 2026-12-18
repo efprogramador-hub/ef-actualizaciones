@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef",
-  "version": "1.0.8+9",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.8-9/TaqueriaEF_1.0.8-9.zip",
-  "sha256": "c4e712d487e1bddf2c6690fa81049c1f530a3c133cebde3f2af129bf961b0c7f",
-  "firma": "B5827A3A69512F591020E2098A460166148B9B84FDC358CEB3E9165A0EEB021DD4ECB8124BEA91BBB86624FAA74898A35FB897CDA3E0CE02FD9FDD38B0E90708",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top ahora es para inventarios: solo producto y cantidad vendida, sin dinero ni IVA (pantalla y Excel); abre en Más vendidos."
+  "version": "1.0.9+10",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.9-10/TaqueriaEF_1.0.9-10.zip",
+  "sha256": "44e37a4d1074b8626beb04e1456ffb13905f3ac53d73610c998099740534158d",
+  "firma": "FE85321AC48B494E1AC243A224C15D6BE923096392A8645F9F7FE383BC2AF5C4355A8949FD5F17A4EFB32D84963F48A300BC2AE5C726D116281F24C1DF30E00E",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. El corte (en pantalla y impreso) y OFIX ahora traen los Regresos al inventario (NO SALIÓ), con quién lo pidió y quién autorizó, sin dinero."
 }
