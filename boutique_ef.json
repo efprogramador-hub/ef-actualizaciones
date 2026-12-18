@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.41+42",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.41-42/BoutiqueEF_1.0.41-42.zip",
-  "sha256": "2f94bd4d41975e506f7cded8292e8717297fa4673a39b6562116e0ef1c190802",
-  "firma": "2B9F2EA48004BF78952A8220725184BF2B7F1C3B60F2F78ECACB7F51ACFF4E41053FF0A6A653065670D8965233A5D22C75BBA60DBA703AFCFF7DEB75CCAE8208",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top ahora es para inventarios: solo producto y cantidad vendida, sin dinero ni IVA (pantalla y Excel); abre en Más vendidos."
+  "version": "1.0.42+43",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.42-43/BoutiqueEF_1.0.42-43.zip",
+  "sha256": "cab0538e6dafc59ed651101cfaf3bdb29189c6c5dcd0f9068e853793b4f29b51",
+  "firma": "46574FBB0F74678A195795E4790FF33F3D6EA5EBF67770766C7181894480F32CEF892D1486D449C1D2C0C078BCBD30581CC4FABCC043511B22AB3AF143B46B0B",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. El corte (en pantalla y impreso) y OFIX ahora traen los Regresos al inventario (NO SALIÓ), con quién lo pidió y quién autorizó, sin dinero."
 }
