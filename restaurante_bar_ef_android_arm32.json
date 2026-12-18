@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm32",
-  "version": "1.0.51+52",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.51-52/RestauranteBarEF_1.0.51-52_arm32.apk",
-  "sha256": "4747f8033e19fb51859d8b6ae11d220ad1c493893dc9be4c4ba7b7a52788b3e4",
-  "firma": "A6F5B627FF037365761362F9A93D039E872BA0525FF24E512BBEE54A33D4A500952C1916034BB90A3409B3BEB3B6016B16BC0B8EADECA01415CB2FBA82DE2409",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Licencia más segura: la caja avisa a Empresa EF desde qué computadora trabaja (con códigos, sin números de serie), para detectar copias del programa."
+  "version": "1.0.52+53",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.52-53/RestauranteBarEF_1.0.52-53_arm32.apk",
+  "sha256": "6ce71c7cc9d6591d4d01df5f19d0bc915ca31450a0d9330d55fc34aafc75b721",
+  "firma": "05A8DBEB5A3E6FD955A005EF3A7D9693EE4CE2E1EE3E3A135D6331A0105D0FDC215670DB506AC5E430F2F8D280ACFEA67C1F5A54BE698D9C2FE49DC84C1EFC08",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. El corte (en pantalla y impreso) y OFIX ahora traen los Regresos al inventario (NO SALIÓ), con quién lo pidió y quién autorizó, sin dinero."
 }
