@@ -1,0 +1,8 @@
+{
+  "programa": "ofix_pan",
+  "version": "1.0.1+2",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_pan-v1.0.1-2/OFIX_PAN_1.0.1-2.zip",
+  "sha256": "43eb20df1e3b9ff7d61222e917bfe8cb7ae724cbf3e100b9c3261df095e1e6c8",
+  "firma": "4E0CC04EFD7CB76754A20A3825A8C4137D00C84EE9C9CA84091507C32626D7A961E685AC3B7C544A149B5B3C5869D93360516184D8A93B0F8361F1C6CC5B5B00",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Insumos y recetas a mano: la caja manda a OFIX los movimientos de insumos y OFIX los muestra en su pantalla Insumos."
+}
