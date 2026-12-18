@@ -1,8 +1,8 @@
 {
   "programa": "ofix_bar",
-  "version": "1.0.13+14",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.13-14/OFIX_BAR_1.0.13-14.zip",
-  "sha256": "ce9da4dd7b87154002b2f06d8b21ddeabbe8887493d2b27ca244dfd3a7e55564",
-  "firma": "8FC3910A55F1F8F103E76DD0D7AE99D3D742A08EBBCDFB387701DF55135FB6056B47F921D0BC7B6BE1B34DF603D4324D0311277849134B62ACAD7EBBB4998102",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. REPORTE POR PARTE: la cifra que decía Venta bruta ahora dice Venta (ya con descuentos). Las cifras no cambian."
+  "version": "1.0.14+15",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/ofix_bar-v1.0.14-15/OFIX_BAR_1.0.14-15.zip",
+  "sha256": "b02e769582bfd5cbc9834bebe1124a762d132eb416ba78a8c7a29f2a6658018c",
+  "firma": "34C58D94B614129F8745AF64B2348D9C76E37D6E699446B027FB0BE3AF1C0AB49D3F0A8511BB7C86077449335D3B409BBC783C6AB502A5C4036FBF0F5BA86707",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Pantalla Pérdidas: lo que regresó al inventario (NO SALIÓ) sale en su propia sección y hoja de Excel, sin importe."
 }
