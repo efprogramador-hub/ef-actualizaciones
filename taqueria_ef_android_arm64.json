@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef_android_arm64",
-  "version": "1.0.9+10",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.9-10/TaqueriaEF_1.0.9-10_arm64.apk",
-  "sha256": "dcc46add21dce199295269824970a49b3e7903c172063a12735fe2ffd0be6f38",
-  "firma": "2EDA11184287C265C0CF673F385C5769AA151DFD35A189B9995B313E655DEE7F41CE74476A275AD1CF2FBB9CB72C04F899BB35CE187C820807120D52FAA6820C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. El corte (en pantalla y impreso) y OFIX ahora traen los Regresos al inventario (NO SALIÓ), con quién lo pidió y quién autorizó, sin dinero."
+  "version": "1.0.10+11",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.10-11/TaqueriaEF_1.0.10-11_arm64.apk",
+  "sha256": "87cec7d74ca4d1440825ae70fce3aed3686f94f715cb1d28ef0c978c4fcc76f8",
+  "firma": "969924D16B46E669B00C70BF6DE578FCE459E93C909068DC1F8CFB80295B2F776A43DA27309100C7DBE96805CA8F5F3C374746330FD9C8C7F853505007642805",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Pestaña nueva RECETA en el producto: se eligen los insumos que lleva y su cantidad; es la misma receta que Inventario → Vincular."
 }
