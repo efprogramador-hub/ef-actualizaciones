@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.52+53",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.52-53/RestauranteBarEF_1.0.52-53.zip",
-  "sha256": "dd15a9d202b1694b1376e0577b8f5698661750ad7eb77d54ea362f6c3fb3874c",
-  "firma": "68970B724FB5584C522FB1F69A470D6800C2110BAF2E91A8F0739EFE5213F253937991463850A315471725C4BC96A0E0079F4D5456F288ECA339EB9CDBC84E06",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. El corte (en pantalla y impreso) y OFIX ahora traen los Regresos al inventario (NO SALIÓ), con quién lo pidió y quién autorizó, sin dinero."
+  "version": "1.0.53+54",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.53-54/RestauranteBarEF_1.0.53-54.zip",
+  "sha256": "99b730b9b6af921ca5984877c940c9d3879e8de787d344dd3546376f440d0161",
+  "firma": "26C5BA8096E0E1F275CA59269DA555741148DCEF3D5137D8AA206DFB46DC731644523F2B4432009057E4199E71E0BBA3E923A3B248DC5BFC6286806828E9D407",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Pestaña nueva RECETA en el producto: se eligen los insumos que lleva y su cantidad; es la misma receta que Inventario → Vincular."
 }
