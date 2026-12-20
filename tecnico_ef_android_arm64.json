@@ -1,8 +1,8 @@
 {
   "programa": "tecnico_ef_android_arm64",
-  "version": "1.0.5+6",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tecnico_ef-android-v1.0.5-6/EFTecnico_1.0.5-6_arm64.apk",
-  "sha256": "3e69da23f7b3e5e5eb3cb9490eced2fd9919bcaae362eeb8d6cc6add81f621f6",
-  "firma": "755527C33D4532EF308516CC1E21BB2B893DFB815E7B400F6C3FE93071969FA28206CA6F08B98F9F3B75AAFE887EFB7AF25A9168914CCDAB962B32472276A604",
-  "notas": "Agrega panadería y agua purificada a las solicitudes de activación."
+  "version": "1.0.6+7",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tecnico_ef-android-v1.0.6-7/EFTecnico_1.0.6-7_arm64.apk",
+  "sha256": "0503f63a1a48479edc94d1b075882860ae277ad60f0b7437081fc6c2c6fa2cba",
+  "firma": "7E3BF84BA99C145D9CB3D165A52E42305EE779919A8DC5F07AABE32C9F5DAD1A095683B5B6AB875F50A994D2EC5636FADBAF807A22A3CB8A35C258456885440D",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO: LIBRERÍA EF en Productos (junto a Lista): el técnico baja menú e insumos de la librería en la nube con autorización por QR desde EF Técnico. Solo agrega, nunca borra."
 }
