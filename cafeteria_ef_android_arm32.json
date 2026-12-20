@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.53+54",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.53-54/CafeteriaEF_1.0.53-54_arm32.apk",
-  "sha256": "14abad6100f13553cc902b37ee3a29d6d0c7413a5d3f2612e2ea39c3183d8bd5",
-  "firma": "AD3531E017918DBB537CB75804FD756C4A7FC3441B80B196F74092DCB59EA36FCA6F39BB77B034773E5EEE7D522BD16BABFF2F2B09181EACD59E898CF0F16005",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO: LIBRERÍA EF en Productos (junto a Lista): el técnico baja menú e insumos de la librería en la nube con autorización por QR desde EF Técnico. Solo agrega, nunca borra."
+  "version": "1.0.54+55",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.54-55/CafeteriaEF_1.0.54-55_arm32.apk",
+  "sha256": "b5aa527579007e415cbfee8c4d187844b80b8099f633f53b324d5177bd4fc386",
+  "firma": "D307E89AF127F735E96C296342C69F25D1D5AB38BD7A6AEEEF2370AE596C3CD693F50FB7EFA4DDF4080C0042DA0F3FB4C883B9534CCC546B97E7F142FA352500",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIBRERÍA EF: cada producto lleva su precio (sin precio queda suspendido) y sus insumos, cada presentación es un insumo aparte, la carpeta se manda a la categoría que ya tienes y Productos se recarga solo al volver."
 }
