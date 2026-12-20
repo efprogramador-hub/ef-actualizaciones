@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm64",
-  "version": "1.0.52+53",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.52-53/CafeteriaEF_1.0.52-53_arm64.apk",
-  "sha256": "5583a1115f827180d2f97aff0f00090eba906951d4be1821e199287894be62c8",
-  "firma": "E740CC7997E262CC7FDC14FAC0A192A8C3638FC788B593534F79199BBC8D14E4C1DFE879D11FB91E9492017D00CB1F967C7C1D9F686A8B26DD2D8CFA366F8507",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Pestaña nueva RECETA en el producto: se eligen los insumos que lleva y su cantidad; es la misma receta que Inventario → Vincular."
+  "version": "1.0.53+54",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.53-54/CafeteriaEF_1.0.53-54_arm64.apk",
+  "sha256": "a4fbcb91ab3b0973507b213a4dfecf9c0d51ebec328d754e1dd842e8f2a9d661",
+  "firma": "B8A9011326CAE8801283B9DD490A433838286C709A2E266F91FB6A4EC5A73E2290E2A917EDBC66229B3575EDC5AD1B6E063017342A0B5A9A60D2F1BA5E423905",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO: LIBRERÍA EF en Productos (junto a Lista): el técnico baja menú e insumos de la librería en la nube con autorización por QR desde EF Técnico. Solo agrega, nunca borra."
 }
