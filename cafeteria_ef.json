@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.53+54",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.53-54/CafeteriaEF_1.0.53-54.zip",
-  "sha256": "d56aef8fa41942a5221bca3bbfe41b577b06b665563b54a106cf4145950fa45f",
-  "firma": "7F35BBE1096BBBC2359CA4868115749FF1379CD6AF65256E058BBC506A8EE509FC2ACBB94DB85DD3A2FC95591C823F3DA66C29C34BD0E0FC72D011BE22EC4D07",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. NUEVO: LIBRERÍA EF en Productos (junto a Lista): el técnico baja menú e insumos de la librería en la nube con autorización por QR desde EF Técnico. Solo agrega, nunca borra."
+  "version": "1.0.54+55",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.54-55/CafeteriaEF_1.0.54-55.zip",
+  "sha256": "5dd9bda6cfe726a2456132ef12d11395ab2de104844f15aab653048106ed3507",
+  "firma": "6D425D7AD9C277B2C809F87B2E73CB7CFBFC76B70A3064BA000D842053D3A813E482EC0F3B7BC4B8FE8C59EAC51AE36D08287BBBE1AB001A5E3292DAED75C600",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIBRERÍA EF: cada producto lleva su precio (sin precio queda suspendido) y sus insumos, cada presentación es un insumo aparte, la carpeta se manda a la categoría que ya tienes y Productos se recarga solo al volver."
 }
