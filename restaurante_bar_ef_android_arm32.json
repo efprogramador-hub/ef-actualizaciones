@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm32",
-  "version": "1.0.53+54",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.53-54/RestauranteBarEF_1.0.53-54_arm32.apk",
-  "sha256": "9660aeabc965d1e6ce48962cee38d3b2dff5f04fcba170fa4ff497fb033410f3",
-  "firma": "9B4718C0038D2183CEFD91486A487E6FF31AAC405B5051D057D630A476529A8DB4A86DBABCB207E8AE070B844C57695C8E2E6CE1C9620DB29C8586AE4B5B4C09",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Pestaña nueva RECETA en el producto: se eligen los insumos que lleva y su cantidad; es la misma receta que Inventario → Vincular."
+  "version": "1.0.54+55",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.54-55/RestauranteBarEF_1.0.54-55_arm32.apk",
+  "sha256": "d1034802988c79b0f57904131418a37a615c5bed20287c23f6619bc4650b4596",
+  "firma": "401D237A979666DDDF2CB1E95E80DD15389A7DCE016AAE2D45FF3EBFBD2F90BA52D69E05C096874EB19565263E8B8BDC7667C146B371E0B31A8EB6239A33CE02",
+  "notas": "LIBRERÍA EF: acceso común por QR y catálogo del giro RESTAURANTE BAR desde Productos"
 }
