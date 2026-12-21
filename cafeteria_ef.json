@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.55+56",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.55-56/CafeteriaEF_1.0.55-56.zip",
-  "sha256": "cc9f8b76b1861eaad54f49f0e224ee8044296d8feb71d7ceb9e739e228fb465c",
-  "firma": "399366DCE7ACF8D783EBBEAF328E5ABBD1F6B945C9A1849322C1BC2745784A449997ADF0F4CD2AF8EF17D908BA8B42144EF5B327DF8BD00BB639BD37EE338C0C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIBRERÍA EF: ahora se puede vender un insumo como producto (mismo nombre, receta de 1 unidad), gastar por unidad o por porción, ver el resumen antes de importar y filtrar lo que ya está en la caja. Nuevas marcas de refrescos, jugos y energizantes."
+  "version": "1.0.56+57",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.56-57/CafeteriaEF_1.0.56-57.zip",
+  "sha256": "3c0fded7a7e313cca30f3899e11966249e623e44652a6f1961bb7df94701f857",
+  "firma": "5C925033069ADB91F459B1219FFCE1A28E89999752FDA5F34AA9F632155EA75E7A40A05632B3A8A2722926131370B0E9EBD544D32B423ABAD1C54515A2CDE403",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIBRERÍA EF: menú de giro, la receta se llena solo con insumo y cantidad (como en la caja), preinventario con stock y mínimo de los insumos nuevos (los que ya están se muestran sin tocarse), el resumen cuenta bien los insumos y el buscador de insumos encuentra por marca."
 }
