@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm32",
-  "version": "1.0.56+57",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.56-57/CafeteriaEF_1.0.56-57_arm32.apk",
-  "sha256": "72997bd00012afa8f809d004b7daf036f995eab1bf9936788e4aa03a3008ce31",
-  "firma": "A615FE88B08385445F589A7BE493884BD3E6825233B7BF1994C31FFF4F246861314BFB116265EC6C36575B38704F73A30E52EF3C73E77ADABDA951078251800C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIBRERÍA EF: menú de giro, la receta se llena solo con insumo y cantidad (como en la caja), preinventario con stock y mínimo de los insumos nuevos (los que ya están se muestran sin tocarse), el resumen cuenta bien los insumos y el buscador de insumos encuentra por marca."
+  "version": "1.0.57+58",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.57-58/CafeteriaEF_1.0.57-58_arm32.apk",
+  "sha256": "cd44fce16f66dd7b00078dd7b77b4976b2d57830ac722046f0242c62d735f34f",
+  "firma": "67120C06C153277B5E72E0F4F217B7614F2BFB749CF795700B6310AC9E90EBB6D9745C0BC88E5C3565E0E83F8C9D29297E947D18F8329662D3E949D570AB8502",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIBRERÍA EF: RECETA SUGERIDA. Los productos pueden traer su receta clásica (insumos y cantidades); al marcar el producto sale llena, con el insumo que ya tienes en tu caja si lo hay. Cada línea trae un menú para cambiar de insumo (o dejar NINGUNO) y la cantidad se puede cambiar."
 }
