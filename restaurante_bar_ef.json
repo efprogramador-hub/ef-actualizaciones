@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.53+54",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.53-54/RestauranteBarEF_1.0.53-54.zip",
-  "sha256": "99b730b9b6af921ca5984877c940c9d3879e8de787d344dd3546376f440d0161",
-  "firma": "26C5BA8096E0E1F275CA59269DA555741148DCEF3D5137D8AA206DFB46DC731644523F2B4432009057E4199E71E0BBA3E923A3B248DC5BFC6286806828E9D407",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Pestaña nueva RECETA en el producto: se eligen los insumos que lleva y su cantidad; es la misma receta que Inventario → Vincular."
+  "version": "1.0.54+55",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.54-55/RestauranteBarEF_1.0.54-55.zip",
+  "sha256": "f0efb9eaf6c7906e904a3f51de7fc6e9559a88b69735edd4b0699d537a006467",
+  "firma": "83E9FFAEBBC1385CBDB32EEE882F6BB505CF3B0154A46D8DE9B6A7E3229A10C0F2F7AE70B4E23FAC36584DCD1C9CBC66DEDD3D4FA1E4847AAF200CC462B43A0C",
+  "notas": "LIBRERÍA EF: acceso común por QR y catálogo del giro RESTAURANTE BAR desde Productos"
 }
