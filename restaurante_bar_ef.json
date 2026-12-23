@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.55+56",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.55-56/RestauranteBarEF_1.0.55-56.zip",
-  "sha256": "cdbf307aa85be7a7a8c581913aa4e82e8e01caa3af1af54da371120a5082dece",
-  "firma": "1A1B4DE3D2B77BE7D087744D767FBCF918B19492C52E30C50FAB60DB78C29F97F5B4EA1907EE2CFA7EA84C7648B3DC540F4B80FE888660F738DFF6D3409E640B",
-  "notas": "La importacion de la libreria ahora crea subcategorias del catalogo tambien en categorias existentes que no tenian subcategorias."
+  "version": "1.0.57+57",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.57-57/RestauranteBarEF_1.0.57-57.zip",
+  "sha256": "a21baa7f4f59ca3002901fb37bcfd9ad68fb934cba8104c13703a1e624fdf711",
+  "firma": "808F6E44B07B2A354AE75A0F4B774569D67FB8BB821A5B98453CF04C6220C2A03A9563F7BFA31CC99AFC5089B9A27319867A416F49A2A1A9677E089407297B0E",
+  "notas": "Importaci?n de la librer?a: completa v?nculos de receta y categor?as faltantes sin duplicar ni reemplazar asignaciones existentes. Permite elegir categor?a y subcategor?a local para productos del men? y categor?a local para insumos; las presentaciones se eligen en un solo men? desplegable."
 }
