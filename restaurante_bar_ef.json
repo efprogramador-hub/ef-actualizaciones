@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.54+55",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.54-55/RestauranteBarEF_1.0.54-55.zip",
-  "sha256": "f0efb9eaf6c7906e904a3f51de7fc6e9559a88b69735edd4b0699d537a006467",
-  "firma": "83E9FFAEBBC1385CBDB32EEE882F6BB505CF3B0154A46D8DE9B6A7E3229A10C0F2F7AE70B4E23FAC36584DCD1C9CBC66DEDD3D4FA1E4847AAF200CC462B43A0C",
-  "notas": "LIBRERÍA EF: acceso común por QR y catálogo del giro RESTAURANTE BAR desde Productos"
+  "version": "1.0.55+56",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.55-56/RestauranteBarEF_1.0.55-56.zip",
+  "sha256": "cdbf307aa85be7a7a8c581913aa4e82e8e01caa3af1af54da371120a5082dece",
+  "firma": "1A1B4DE3D2B77BE7D087744D767FBCF918B19492C52E30C50FAB60DB78C29F97F5B4EA1907EE2CFA7EA84C7648B3DC540F4B80FE888660F738DFF6D3409E640B",
+  "notas": "La importacion de la libreria ahora crea subcategorias del catalogo tambien en categorias existentes que no tenian subcategorias."
 }
