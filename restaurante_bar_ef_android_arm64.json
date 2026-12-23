@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.54+55",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.54-55/RestauranteBarEF_1.0.54-55_arm64.apk",
-  "sha256": "8a25a66c21e6b8c39d5ee7c12687fd6d35820941950294902ae14395b070e346",
-  "firma": "6B184364AFA4D57CC0938F6AC7D38CF6F13DE5B5B42D9AB5FA7932DA221FC13A464883AE67B90A737FA612AB3895614069F535858399DCA43A49F74BE8C2AB09",
-  "notas": "LIBRERÍA EF: acceso común por QR y catálogo del giro RESTAURANTE BAR desde Productos"
+  "version": "1.0.55+56",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.55-56/RestauranteBarEF_1.0.55-56_arm64.apk",
+  "sha256": "207f08f14705eefed0d69e8bf07940f1b7c653ccab932666ce22c77c93c1d216",
+  "firma": "C6043E1BC36AA3C61AD54660D1A3FE9491DEA86980EB1C25933F56AEAB96B30F8650AD8C37B1449371CF10BE3BA61C18B51410BF771DEAB4D2055DC3FCFECD00",
+  "notas": "La importacion de la libreria ahora crea subcategorias del catalogo tambien en categorias existentes que no tenian subcategorias."
 }
