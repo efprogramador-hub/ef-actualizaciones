@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.55+56",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.55-56/RestauranteBarEF_1.0.55-56_arm64.apk",
-  "sha256": "207f08f14705eefed0d69e8bf07940f1b7c653ccab932666ce22c77c93c1d216",
-  "firma": "C6043E1BC36AA3C61AD54660D1A3FE9491DEA86980EB1C25933F56AEAB96B30F8650AD8C37B1449371CF10BE3BA61C18B51410BF771DEAB4D2055DC3FCFECD00",
-  "notas": "La importacion de la libreria ahora crea subcategorias del catalogo tambien en categorias existentes que no tenian subcategorias."
+  "version": "1.0.57+57",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.57-57/RestauranteBarEF_1.0.57-57_arm64.apk",
+  "sha256": "2986de5873ed6699853715387eb9e65d1424726ec2bd9df43f817fc3512cb2ce",
+  "firma": "4285ED7926F8DDA41D0DBAAE20A71566419F1365612A7CE42BD4387FAABB7FA909C94B135FBCFEBE09F21C187BE87F6B993B5A06A070F6FF7A4F4AC6CAD5B808",
+  "notas": "Importaci?n de la librer?a: completa v?nculos de receta y categor?as faltantes sin duplicar ni reemplazar asignaciones existentes. Permite elegir categor?a y subcategor?a local para productos del men? y categor?a local para insumos; las presentaciones se eligen en un solo men? desplegable."
 }
