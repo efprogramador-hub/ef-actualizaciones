@@ -4,5 +4,5 @@
   "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.57-57/RestauranteBarEF_1.0.57-57_arm32.apk",
   "sha256": "24a521adfa930e812d0c47863ffe5dbe6d0bc7ea1c10aee9060f9a0b5c38d597",
   "firma": "13F08025053C4AADBFB3C11DAECA4E846AF13D5E5C98483058DF5F6490AFF6B4C5F5242DB37CD51A0BD08B91DBDD81AF398EB4DE358AD9A048718641246F9F08",
-  "notas": "Importaci?n de la librer?a: completa v?nculos de receta y categor?as faltantes sin duplicar ni reemplazar asignaciones existentes. Permite elegir categor?a y subcategor?a local para productos del men? y categor?a local para insumos; las presentaciones se eligen en un solo men? desplegable."
+  "notas": "Importación de la librería: completa vínculos de receta y categorías faltantes sin duplicar ni reemplazar asignaciones existentes. Permite elegir categoría y subcategoría local para productos del menú y categoría local para insumos; las presentaciones se eligen en un solo menú desplegable."
 }
