@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm64",
-  "version": "1.0.57+58",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.57-58/CafeteriaEF_1.0.57-58_arm64.apk",
-  "sha256": "abd7fcebe3cdef739b7c0835e103b0a97fccd74236a9f1e68091e0c1cd97fa1a",
-  "firma": "A6B344C27503013E6600881543BB342BEAA0BC3B300B2AF702657C358C46A776600F57BF84353FCE09A753012B03262E63F3A5E418FCA6974682B6EA5930680B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. LIBRERÍA EF: RECETA SUGERIDA. Los productos pueden traer su receta clásica (insumos y cantidades); al marcar el producto sale llena, con el insumo que ya tienes en tu caja si lo hay. Cada línea trae un menú para cambiar de insumo (o dejar NINGUNO) y la cantidad se puede cambiar."
+  "version": "1.0.58+59",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.58-59/CafeteriaEF_1.0.58-59_arm64.apk",
+  "sha256": "0061e780aa484f5cd7a4d385ef105769a578ac15e4626cc632ee0f1656020050",
+  "firma": "8DEB27761F6E3AA80FD3EC67649329872E3CF20A8E6A0537EE45F1115F4F199E043EDE970D567942F3E153B92658FEA78366BA6C0CEDD110F4B8D828A4195104",
+  "notas": "LIBRERIA EF: selector de categoria y subcategoria local al importar (menu e insumos)"
 }
