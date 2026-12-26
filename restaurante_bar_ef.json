@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.57+57",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.57-57/RestauranteBarEF_1.0.57-57.zip",
-  "sha256": "a21baa7f4f59ca3002901fb37bcfd9ad68fb934cba8104c13703a1e624fdf711",
-  "firma": "808F6E44B07B2A354AE75A0F4B774569D67FB8BB821A5B98453CF04C6220C2A03A9563F7BFA31CC99AFC5089B9A27319867A416F49A2A1A9677E089407297B0E",
-  "notas": "Importación de la librería: completa vínculos de receta y categorías faltantes sin duplicar ni reemplazar asignaciones existentes. Permite elegir categoría y subcategoría local para productos del menú y categoría local para insumos; las presentaciones se eligen en un solo menú desplegable."
+  "version": "1.0.58+58",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.58-58/RestauranteBarEF_1.0.58-58.zip",
+  "sha256": "1e6f223912e9932730f92ea470deaaf3f4a98b8b81d08260f6e1ed2b833c2b55",
+  "firma": "0D863BE533AD842BDDAFF24F11E6DC4F557D25088D778C60B5C45491960F9D1AFF5116B3AD4779950ADAE4D6041A5CF738A238D2E204F77E2192E9C2D7D0CF08",
+  "notas": "Receta intocable al importar producto existente; mismo selector de categoria/subcategoria local"
 }
