@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm32",
-  "version": "1.0.57+57",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.57-57/RestauranteBarEF_1.0.57-57_arm32.apk",
-  "sha256": "24a521adfa930e812d0c47863ffe5dbe6d0bc7ea1c10aee9060f9a0b5c38d597",
-  "firma": "13F08025053C4AADBFB3C11DAECA4E846AF13D5E5C98483058DF5F6490AFF6B4C5F5242DB37CD51A0BD08B91DBDD81AF398EB4DE358AD9A048718641246F9F08",
-  "notas": "Importación de la librería: completa vínculos de receta y categorías faltantes sin duplicar ni reemplazar asignaciones existentes. Permite elegir categoría y subcategoría local para productos del menú y categoría local para insumos; las presentaciones se eligen en un solo menú desplegable."
+  "version": "1.0.58+58",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.58-58/RestauranteBarEF_1.0.58-58_arm32.apk",
+  "sha256": "37881ba379831672093e1fd26f1a88d55f9d7ef81817ac4ec372a3f8afec8b08",
+  "firma": "1B78B867AF7E06902B81EA856ECDFD45E52887C8A9ACD2F0B6F53AC4E1D960655E20905BD975D02E7E82939A356653B5137C9896EB82E2346C0199A46CA13807",
+  "notas": "Receta intocable al importar producto existente; mismo selector de categoria/subcategoria local"
 }
