@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm64",
-  "version": "1.0.60+61",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.60-61/CafeteriaEF_1.0.60-61_arm64.apk",
-  "sha256": "4739a969cfc4fb23703cc55d3b8a7546c0ad732f9ba8565ae3507ef662cfa8e5",
-  "firma": "2718E562B23EB9A4F6B8A09084939F940D54FF27E16185CF7C1D0EB0C69ABFFA39F10B90AE8566B84D2BFEF3710EA5AB4A558911F9FE5E9A55E03E405B3E1703",
-  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
+  "version": "1.0.61+62",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.61-62/CafeteriaEF_1.0.61-62_arm64.apk",
+  "sha256": "13ab1b38da4cfeea5bfac741158725b1d1cfa0b5a5a69dda1ba2ba29f78f83f1",
+  "firma": "A1EFA75B2ADBFB9DB53944F44ACE9CB4159C39DA3286C7A25C791233A93CD43BA3D7D77D955F3DD67B4B22420E2ECFB814537A8C3801F119EEE7FBAFF1700303",
+  "notas": "En la tablet, el buscador de Productos ya no se mueve: solo los botones (categoria, producto, publicar, lista, libreria) deslizan aparte."
 }
