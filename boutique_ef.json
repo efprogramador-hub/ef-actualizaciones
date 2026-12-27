@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef",
-  "version": "1.0.44+45",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.44-45/BoutiqueEF_1.0.44-45.zip",
-  "sha256": "d325a8268b1947469fada4a3afef73d4c043909f4635d5d8aee0a9116c2fab31",
-  "firma": "FA612FB7330A2A7348DA8A6E8A29B46743AE3981E84B4CD3A73921CB949DEB7805F893E20E19B597351968B59A59CB6B7D998FA7898E02A6593C7021E6E8D10A",
-  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
+  "version": "1.0.45+46",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-v1.0.45-46/BoutiqueEF_1.0.45-46.zip",
+  "sha256": "503b2204bbf8b6a7cdc35e67193b96d0da3843b7509d081f42bf50a8df84df0a",
+  "firma": "FD1AB37B1F950354827E488673297A21B1018B93AB503125E517D34905DE2504E90104F2271BF30EE03B19ECEF81D47BF588988C84B5424565F70507C9FA980A",
+  "notas": "En la tablet, el buscador de Productos ya no se mueve: solo los botones (categoria, producto, publicar, lista, libreria) deslizan aparte."
 }
