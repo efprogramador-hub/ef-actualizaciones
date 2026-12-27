@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.58+59",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.58-59/CafeteriaEF_1.0.58-59.zip",
-  "sha256": "586204bdc6c16e7a321fd578c93f453786ad586e30083e04f2274a60727619d2",
-  "firma": "E03F2A7508BB40B2CDAAD212490FFA03F6259C1DAA01F70A912A3ADEFE45552AD7921641DB23483FF3B96BBC61A103B00849EA607B5DA516C404F2190C95A303",
-  "notas": "LIBRERIA EF: selector de categoria y subcategoria local al importar (menu e insumos)"
+  "version": "1.0.59+60",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.59-60/CafeteriaEF_1.0.59-60.zip",
+  "sha256": "e7661e9e95727f34774468c45f4f0bd1c162ff6621305635bb2ec16d55f56934",
+  "firma": "25694E5E7BBB34E926E2C2E787918855501F4A1456B670FFCC798D4FB50B07E13BA03AD1A909C5A856F89A489F4EB52944736255F4524A9A115C258EC759BE0F",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
 }
