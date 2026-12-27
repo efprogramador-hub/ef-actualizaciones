@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef_android_arm64",
-  "version": "1.0.59+60",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.59-60/CafeteriaEF_1.0.59-60_arm64.apk",
-  "sha256": "d9d3cc96c7519dae29f208364678842817ec57eee47d82ee3ca6d8fd127265f9",
-  "firma": "AFB41A86064BDBD41F93382E2D688CD7C3ED9908BD106E556057ECBA5D38835BE1B061238EDCE24BDA2942DB8C873CE4259497D1109CEBA54DDD932257ECA70C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
+  "version": "1.0.60+61",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-android-v1.0.60-61/CafeteriaEF_1.0.60-61_arm64.apk",
+  "sha256": "4739a969cfc4fb23703cc55d3b8a7546c0ad732f9ba8565ae3507ef662cfa8e5",
+  "firma": "2718E562B23EB9A4F6B8A09084939F940D54FF27E16185CF7C1D0EB0C69ABFFA39F10B90AE8566B84D2BFEF3710EA5AB4A558911F9FE5E9A55E03E405B3E1703",
+  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
 }
