@@ -1,8 +1,8 @@
 {
   "programa": "tienda_ef_android_arm32",
-  "version": "1.0.24+25",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.24-25/TiendaEF_1.0.24-25_arm32.apk",
-  "sha256": "a41a7d0be846b8907ce18733d5dbbb8dc773a3b94bdfc01a53704c2b8dd52885",
-  "firma": "7066B93B71988FD937544821C06B77512349C24208DC5797073CD686D1552D9CF29E65324AF3EEB293CA8C3339FC02BDD23C904E0DE803812926E224D55A3107",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top ahora es para inventarios: solo producto y cantidad vendida, sin dinero ni IVA (pantalla y Excel); abre en Más vendidos."
+  "version": "1.0.25+26",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tienda_ef-android-v1.0.25-26/TiendaEF_1.0.25-26_arm32.apk",
+  "sha256": "eb3e8800d992a52ab509b6b3227dee4d73b68a1b6eb9e3c529997179387d6b2a",
+  "firma": "C9F7251848607BD49043D82D6FE487717B975BF2184C2AB0BE7E9E448550D00877C8A761B036B7696527A6BDD4BF7FC2C5FDC2DD799083C2C8D41DDF1DD69401",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Nueva sección VIGÍAS en Configuración (cuida los equipos, igual que en las demás cajas). En Configuración → Perfiles: los permisos de vendedor (cambiar de vendedor, renombrar el ticket, dividir/juntar cuentas) ya aparecen en su pestaña correcta y se pueden asignar; antes no se veían. Corregido el aviso al restaurar un respaldo de otro programa (ya dice \"la tienda\")."
 }
