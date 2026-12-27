@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm32",
-  "version": "1.0.60+60",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.60-60/RestauranteBarEF_1.0.60-60_arm32.apk",
-  "sha256": "649cf5ff938afe53b08a0eb6c3386cd01797a10f1b5ebf5b5c724e2d1499c5f0",
-  "firma": "0FD8F2CF2C037C606BC914DF3A897380B34EF7154B1E1D1BED38CE8C9BAB34D225BE7E9AE2D1C533DEE37A8B8C7E540718E36C5F600B5C796B787E20A7BD1A00",
-  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
+  "version": "1.0.61+61",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.61-61/RestauranteBarEF_1.0.61-61_arm32.apk",
+  "sha256": "b32a914a75058b824396a29352f7bc22e39991aa4230e777834463eef7b35100",
+  "firma": "52EA05384688DBB56C3C2CD298DCB897D88A6AD12FAC7E3BC429E874E4F1BD00DA2CE599755BA78647CEB61DD402F9512C5E3F246E5C46E0510713A57573E20A",
+  "notas": "En la tablet, el buscador de Productos ya no se mueve: solo los botones (categoria, producto, publicar, lista, libreria) deslizan aparte."
 }
