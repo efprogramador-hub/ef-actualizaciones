@@ -1,8 +1,8 @@
 {
   "programa": "cafeteria_ef",
-  "version": "1.0.59+60",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.59-60/CafeteriaEF_1.0.59-60.zip",
-  "sha256": "e7661e9e95727f34774468c45f4f0bd1c162ff6621305635bb2ec16d55f56934",
-  "firma": "25694E5E7BBB34E926E2C2E787918855501F4A1456B670FFCC798D4FB50B07E13BA03AD1A909C5A856F89A489F4EB52944736255F4524A9A115C258EC759BE0F",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
+  "version": "1.0.60+61",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/cafeteria_ef-v1.0.60-61/CafeteriaEF_1.0.60-61.zip",
+  "sha256": "7c2f3e81a04fbf6eaa6cb7b3baf24258b5aa95288b0f5ca0ec9bccfb5f390ffe",
+  "firma": "C231B54895883B197510C3EF88C767F246B2A539008C51F790DE971987975AB6FAF13197206EEDDF4A5B0D1AE05E0AB371071F950AEAC42A4CDA9B4A014E5B0A",
+  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
 }
