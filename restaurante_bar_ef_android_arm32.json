@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm32",
-  "version": "1.0.59+59",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.59-59/RestauranteBarEF_1.0.59-59_arm32.apk",
-  "sha256": "b4eeb4902f2e7d471d028349e18a38e416a6a986d7ba73c5199d374b898a96bb",
-  "firma": "D6B1C22681F0555FAEB23C4160ADBA49B69A503290710447D1D81CE0596614D5574BE57FE2C8DAAB5B9BBB5366107A2E3D0C85C93C7896EC748A7B1A77907D05",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
+  "version": "1.0.60+60",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.60-60/RestauranteBarEF_1.0.60-60_arm32.apk",
+  "sha256": "649cf5ff938afe53b08a0eb6c3386cd01797a10f1b5ebf5b5c724e2d1499c5f0",
+  "firma": "0FD8F2CF2C037C606BC914DF3A897380B34EF7154B1E1D1BED38CE8C9BAB34D225BE7E9AE2D1C533DEE37A8B8C7E540718E36C5F600B5C796B787E20A7BD1A00",
+  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
 }
