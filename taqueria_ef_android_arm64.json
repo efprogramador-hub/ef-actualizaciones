@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef_android_arm64",
-  "version": "1.0.10+11",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.10-11/TaqueriaEF_1.0.10-11_arm64.apk",
-  "sha256": "87cec7d74ca4d1440825ae70fce3aed3686f94f715cb1d28ef0c978c4fcc76f8",
-  "firma": "969924D16B46E669B00C70BF6DE578FCE459E93C909068DC1F8CFB80295B2F776A43DA27309100C7DBE96805CA8F5F3C374746330FD9C8C7F853505007642805",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Pestaña nueva RECETA en el producto: se eligen los insumos que lleva y su cantidad; es la misma receta que Inventario → Vincular."
+  "version": "1.0.11+12",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.11-12/TaqueriaEF_1.0.11-12_arm64.apk",
+  "sha256": "7a3a956a5dc25cb740e73b6e79731f5223e33985c0d2c4a85dc3ac4ae2140f43",
+  "firma": "C21B979D845C02201C995A5ADC2369A424AB27AE5ABBD680DA04C1B5461FD9B1B83252EFE702CEF091AE0A48CDE6DEBA58CA9C800A9A47731BF74F00BBE16009",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
 }
