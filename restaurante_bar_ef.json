@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.59+59",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.59-59/RestauranteBarEF_1.0.59-59.zip",
-  "sha256": "dc77a560a9a20a4ee46da740de89c374adf56e8635974495e6e958019581c086",
-  "firma": "7D0D26F4479B6CA16DB93AFDDD57DE7CF81B1BFE01593C0BF1A54FB97984B45E2C8382DA9A00E42AF004EDF81122B9BC285DB4F0B2AE23CEF752E8BC080D1602",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
+  "version": "1.0.60+60",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.60-60/RestauranteBarEF_1.0.60-60.zip",
+  "sha256": "39b9a62663389e53f4506cb45aa0385eb4825dccfb9feef86d93924d5799efd3",
+  "firma": "FCCF96B37DF761F24C2838F3AA3B5FA7AF2E190B2671C3DAB8E932B56E06295D945AF43925BF1B3617BAE978243499508FA766BD8144A97B1F76E5225E210400",
+  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
 }
