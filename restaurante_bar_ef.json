@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.58+58",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.58-58/RestauranteBarEF_1.0.58-58.zip",
-  "sha256": "1e6f223912e9932730f92ea470deaaf3f4a98b8b81d08260f6e1ed2b833c2b55",
-  "firma": "0D863BE533AD842BDDAFF24F11E6DC4F557D25088D778C60B5C45491960F9D1AFF5116B3AD4779950ADAE4D6041A5CF738A238D2E204F77E2192E9C2D7D0CF08",
-  "notas": "Receta intocable al importar producto existente; mismo selector de categoria/subcategoria local"
+  "version": "1.0.59+59",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.59-59/RestauranteBarEF_1.0.59-59.zip",
+  "sha256": "dc77a560a9a20a4ee46da740de89c374adf56e8635974495e6e958019581c086",
+  "firma": "7D0D26F4479B6CA16DB93AFDDD57DE7CF81B1BFE01593C0BF1A54FB97984B45E2C8382DA9A00E42AF004EDF81122B9BC285DB4F0B2AE23CEF752E8BC080D1602",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
 }
