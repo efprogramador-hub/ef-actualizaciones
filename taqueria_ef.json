@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef",
-  "version": "1.0.11+12",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.11-12/TaqueriaEF_1.0.11-12.zip",
-  "sha256": "59c344215349c89e2faf4142efbca0beccfead1cdb913aec058d0edb8b2a859d",
-  "firma": "A9627A5CEE0823E90B56DFADD0AF12BCA38467549749570C964996E22DA664358666F1D5694FF970FB0901729B39C988A6F1163C6A608CD3A0F68FA65EB3270E",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
+  "version": "1.0.12+13",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.12-13/TaqueriaEF_1.0.12-13.zip",
+  "sha256": "3933b010799d2891842bd5fd70d127ffe4cff9dc4956cf6a7c012114984518f1",
+  "firma": "95FA50E9FFA4D0000D64EEC53B99A65129991A87070A99BE932CAA2830E685CB1821E008A0D0053959C4762A921FBB85DED048B62AD660E2229738429ED3BF04",
+  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
 }
