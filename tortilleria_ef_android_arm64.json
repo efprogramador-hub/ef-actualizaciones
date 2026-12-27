@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm64",
-  "version": "1.0.47+48",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.47-48/TortilleriaEF_1.0.47-48_arm64.apk",
-  "sha256": "790032c09f6774e43271db1fedb20f57a594aad2d570817c22d63f4d0e0d0bff",
-  "firma": "C4E768945E7CF66E9260249BBAF5C6B63CC21B3AEB5B31504BD5F7A4C7A51735A17C58D5A83C432CE5EF9945DC399D89C7EEBE8E8E27AC5D51AD5114A263800D",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
+  "version": "1.0.48+49",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.48-49/TortilleriaEF_1.0.48-49_arm64.apk",
+  "sha256": "ba9fff1d281b9fb0a840d53c07268191303f8e8450b5d8117dd11b1e2329e31f",
+  "firma": "0E4B4A1385C830043A74FEED65704F4214DD2404364D17D532CEA56A1758A7CDEB69AFE0C4E1AA5BC3453DCB3AB4FB55D5216569ECF8D74DF49E06C7F31D2F00",
+  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
 }
