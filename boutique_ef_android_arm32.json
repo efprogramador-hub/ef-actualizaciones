@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.43+44",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.43-44/BoutiqueEF_1.0.43-44_arm32.apk",
-  "sha256": "90cbcdb0a36721dd584832479381df037ea06557db1bf5a0be15e9cd4cc5a0ce",
-  "firma": "3EE39F816729FC85E3020E16619C403AA71D4B480CBD5E11C4DE5F014416FD09F9F9FA7F89171043D4BD66E7EE33847D684DDD095D2A8B169DFB2E9EF1BBF607",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. En Configuración → Perfiles: los permisos de vendedor (cambiar de vendedor, renombrar el ticket, dividir/juntar cuentas, pagar o posponer propinas) ya aparecen en su pestaña correcta y se pueden asignar; antes no se veían."
+  "version": "1.0.44+45",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.44-45/BoutiqueEF_1.0.44-45_arm32.apk",
+  "sha256": "cf35d5e1136f89c49f014efc3b180e3f8ec2ee7882ec850c4a8d90356eef1a3d",
+  "firma": "9013E64C99B5C1EEE41FE6CDBE74378F73660CC678B26524127ED150019E5AFB23BED1D07C83AD04A5CF0965FF8F75425CD08E21E5803F53D45DAEFF40E19903",
+  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
 }
