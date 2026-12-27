@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef",
-  "version": "1.0.60+60",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.60-60/RestauranteBarEF_1.0.60-60.zip",
-  "sha256": "39b9a62663389e53f4506cb45aa0385eb4825dccfb9feef86d93924d5799efd3",
-  "firma": "FCCF96B37DF761F24C2838F3AA3B5FA7AF2E190B2671C3DAB8E932B56E06295D945AF43925BF1B3617BAE978243499508FA766BD8144A97B1F76E5225E210400",
-  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
+  "version": "1.0.61+61",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-v1.0.61-61/RestauranteBarEF_1.0.61-61.zip",
+  "sha256": "863bae43ecd8761a4981b470d8405e58587722c4802c8c5b53d60da9257b9cb5",
+  "firma": "FC4ABF42B48340497BB7F9B0C7DE73AD410E44646F8EA8C97C1A9C29B46428E9A5D0D75268DFC8155F4BD7BB51D68DBB5C8E75A9B1814965848297AC20BA2807",
+  "notas": "En la tablet, el buscador de Productos ya no se mueve: solo los botones (categoria, producto, publicar, lista, libreria) deslizan aparte."
 }
