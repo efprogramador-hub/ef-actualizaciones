@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef_android_arm64",
-  "version": "1.0.11+12",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.11-12/TaqueriaEF_1.0.11-12_arm64.apk",
-  "sha256": "7a3a956a5dc25cb740e73b6e79731f5223e33985c0d2c4a85dc3ac4ae2140f43",
-  "firma": "C21B979D845C02201C995A5ADC2369A424AB27AE5ABBD680DA04C1B5461FD9B1B83252EFE702CEF091AE0A48CDE6DEBA58CA9C800A9A47731BF74F00BBE16009",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
+  "version": "1.0.12+13",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-android-v1.0.12-13/TaqueriaEF_1.0.12-13_arm64.apk",
+  "sha256": "c0b92d15212aec2c60ff2923773c8b9b74b149ffb8202ed08cd79fef9e06441d",
+  "firma": "847F3910D598AB461ECF27FCA09DEA3EEE0BD7055DA5960CB4F83CFFD0400DBEC1BE83A212447E0D6FF19968A2375F1987D0F0C311807CB7A88E4E71E6713D0F",
+  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
 }
