@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.48+49",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.48-49/TortilleriaEF_1.0.48-49_arm32.apk",
-  "sha256": "cb0a4e719c453d2c05d5aefa2cd6c9611f768e2f608fb4aa09e52de917dded25",
-  "firma": "C655AFF2774903CA356075805041B7948FCD0EAE68BC1907759A5A5D9461EAB4DAF7D5EA23B25C24D1797E1BB15C3E89F7CDC58D3594FDF8DE84ED72FD0AE604",
-  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
+  "version": "1.0.49+50",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.49-50/TortilleriaEF_1.0.49-50_arm32.apk",
+  "sha256": "7e8b3ad08e0ca1e55ba1b58dde18e4eaf778b4dc2da02aef16a168316cbb10b4",
+  "firma": "3200410BD706CA449BF2C2333ED24AEC2AD510F93981686A01CB44EB4D79EEBEA5FB3F7EFECFF25FAD6196A7E5DA46C0DB0A28C0C8269B694CF197248AFF0D03",
+  "notas": "En la tablet, el buscador de Productos ya no se mueve: solo los botones (categoria, producto, publicar, lista, libreria) deslizan aparte."
 }
