@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.47+48",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.47-48/TortilleriaEF_1.0.47-48.zip",
-  "sha256": "9f10e2b2f6e0ef88042d288eb69df229abd6eeba3f986eb817bf35f062584c43",
-  "firma": "28BA3A9ABEAB1ED6FFA58D7C2C372BA34FBC0685A36B4F0BAD5752EF1F6E522D0D0DC39449B39EC95C2008AD4F66A68EA5BE9F618F0DDB95FD0CD1E627F9240C",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
+  "version": "1.0.48+49",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.48-49/TortilleriaEF_1.0.48-49.zip",
+  "sha256": "de48abed6d2a832597884e2604d8a312ef7b02715571c8eda74ec8b272addce8",
+  "firma": "0D30F8EA4FAD82555B4F319E9BA1185A0805286869C9971BED883D00CBC6F06ACEEF1DF3F5BAEFC494EE4C9F6597F41DDDF217FDDC1CBFA6453997441D5F7307",
+  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
 }
