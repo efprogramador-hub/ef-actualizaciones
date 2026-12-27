@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm64",
-  "version": "1.0.42+43",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.42-43/BoutiqueEF_1.0.42-43_arm64.apk",
-  "sha256": "ee588792b15e361c698c8085167aa0ff91312d8403e30af56da6c61dc03a74f4",
-  "firma": "A5A5BAE2F2E834DCCD7DA7E60E1A0355F7420C2D41F5141D174BB1B5F8A0831F3F6EF178BFC030088E10E749E475F92CED3C0B579C1416EF65BB5F85C35BDB0B",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. El corte (en pantalla y impreso) y OFIX ahora traen los Regresos al inventario (NO SALIÓ), con quién lo pidió y quién autorizó, sin dinero."
+  "version": "1.0.43+44",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.43-44/BoutiqueEF_1.0.43-44_arm64.apk",
+  "sha256": "4aba215dc80980dfe96229795bf33bfad54bb2a043f8a8083734f7ceff387444",
+  "firma": "3C76913B0EC1E2D7AD79BEF005F4FB6A0932C973B643DC9DD1CD101AA7001A07DF4C34BF92AD58C352D297F67504A83A5C265C3976B667372417B6B7767C2F02",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. En Configuración → Perfiles: los permisos de vendedor (cambiar de vendedor, renombrar el ticket, dividir/juntar cuentas, pagar o posponer propinas) ya aparecen en su pestaña correcta y se pueden asignar; antes no se veían."
 }
