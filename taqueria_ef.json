@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef",
-  "version": "1.0.12+13",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.12-13/TaqueriaEF_1.0.12-13.zip",
-  "sha256": "3933b010799d2891842bd5fd70d127ffe4cff9dc4956cf6a7c012114984518f1",
-  "firma": "95FA50E9FFA4D0000D64EEC53B99A65129991A87070A99BE932CAA2830E685CB1821E008A0D0053959C4762A921FBB85DED048B62AD660E2229738429ED3BF04",
-  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
+  "version": "1.0.13+14",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.13-14/TaqueriaEF_1.0.13-14.zip",
+  "sha256": "27cd1aa083a0333031c56d664524748125fadf5e3e5d0adf7a5e857161afe22c",
+  "firma": "8E4F7100345759A7D5EDB9842E6F5538D0597A0EF88865E5AE11061CCB5563A4B2EB68F2BA18CE651CB5A2A8ADD73B7EB091E144C889C21BAC93A5B78D466A0B",
+  "notas": "En la tablet, el buscador de Productos ya no se mueve: solo los botones (categoria, producto, publicar, lista, libreria) deslizan aparte."
 }
