@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.58+58",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.58-58/RestauranteBarEF_1.0.58-58_arm64.apk",
-  "sha256": "7f17daa5bb35b7b976f919a6678aa73ac71d2091fa17eb898127fa31dffce107",
-  "firma": "4F2141798B6E520DAF22F58133EB006239074C5A19039D499E242A6CA1D621E6F5018A9E1C37837488C70AB9248887646C0154618629A4FE86CC2C0BA9724B08",
-  "notas": "Receta intocable al importar producto existente; mismo selector de categoria/subcategoria local"
+  "version": "1.0.59+59",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.59-59/RestauranteBarEF_1.0.59-59_arm64.apk",
+  "sha256": "bc62f746f9f00d7650eaf348c17fab4719c25574d8c9ce08425add3fbf858f39",
+  "firma": "F43342D84022594DFD8DAB6D48D2791DDF9C4EF801C64D6452651B810505E6EA1A04109333100ED992A8C18A055C0932861663504529360904D06793006BEF0E",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
 }
