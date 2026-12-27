@@ -1,8 +1,8 @@
 {
   "programa": "boutique_ef_android_arm32",
-  "version": "1.0.44+45",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.44-45/BoutiqueEF_1.0.44-45_arm32.apk",
-  "sha256": "cf35d5e1136f89c49f014efc3b180e3f8ec2ee7882ec850c4a8d90356eef1a3d",
-  "firma": "9013E64C99B5C1EEE41FE6CDBE74378F73660CC678B26524127ED150019E5AFB23BED1D07C83AD04A5CF0965FF8F75425CD08E21E5803F53D45DAEFF40E19903",
-  "notas": "Panel de categorias a un lado (como en Reportes/Configuracion): nunca se desborda aunque haya muchas categorias."
+  "version": "1.0.45+46",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/boutique_ef-android-v1.0.45-46/BoutiqueEF_1.0.45-46_arm32.apk",
+  "sha256": "4eefa7e00b3b19a1d90423dab024f3105a5e9b2da45833e89a91ac8195c001d2",
+  "firma": "C90B38211A14061F4934EDA731C6AAFF5A86995CB70012D230744F8892081F0C3A46B69841C6E67DA007BFD4108BF9557515B01C96C97C43F9523F2935CF2704",
+  "notas": "En la tablet, el buscador de Productos ya no se mueve: solo los botones (categoria, producto, publicar, lista, libreria) deslizan aparte."
 }
