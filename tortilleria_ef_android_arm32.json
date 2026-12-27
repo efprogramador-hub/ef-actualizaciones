@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef_android_arm32",
-  "version": "1.0.46+47",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.46-47/TortilleriaEF_1.0.46-47_arm32.apk",
-  "sha256": "2739ab9a65ab98dbe66d32ea60cf2cd87d104615d09e5ee843c5a55df5d2c3b6",
-  "firma": "84379A32A4BCC0410B06CBD213A0AC6EB358D75D52139336F1F8A4E5FB6EC80420D63F658D9FE998C16FE5D2C24B9848EEFEE1E64C5018373E471A11BA4A2F06",
-  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Productos top ahora es para inventarios: solo producto y cantidad vendida, sin dinero ni IVA (pantalla y Excel); abre en Más vendidos."
+  "version": "1.0.47+48",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-android-v1.0.47-48/TortilleriaEF_1.0.47-48_arm32.apk",
+  "sha256": "a94a8266d76a9d91d22d6d61325f08dcb63fc77f7a765ebbd3991c19cba544eb",
+  "firma": "BA9F191C9CEC680410465D73C0BABF979681C1C1E9743F6B9D6DA34270CFBE78B65C4848B81FF357B489456F06E119B55109F4F62B6D3D2F022C477F4A357507",
+  "notas": "ACTUALIZACIÓN AUTOMÁTICA: la app revisa GitHub una vez al día, descarga la versión nueva y avisa. Botón Buscar actualización y Actualizar ahora. Sin cambios visibles en esta versión."
 }
