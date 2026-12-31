@@ -1,8 +1,8 @@
 {
   "programa": "tortilleria_ef",
-  "version": "1.0.49+50",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.49-50/TortilleriaEF_1.0.49-50.zip",
-  "sha256": "3958a0705e9c93f0d43bc54a9d7c472006f033b597d489fd43118bd499c681b2",
-  "firma": "03045A463C6E7F91EA541D0A235F59EBD1B73063737E7B4B5559B3D27F3B8804008B109CC004A16F48928FC8AF840A1D392CFFF289E9812DAB954292F6BB9100",
-  "notas": "En la tablet, el buscador de Productos ya no se mueve: solo los botones (categoria, producto, publicar, lista, libreria) deslizan aparte."
+  "version": "1.0.50+51",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/tortilleria_ef-v1.0.50-51/TortilleriaEF_1.0.50-51.zip",
+  "sha256": "0c6d743d63fb6768ee53117cb8d8aa52380e9f5aaa1ac9f10e5ee75272e0c985",
+  "firma": "E368AB17FB7E9EF8ABD588A60DD970BF1C6EE1BB9001F95AFBF0A2D88AEB30E5B30A48EF139F564F3C49A1C1691529AB200D9B768144A02723E6D0B8987C6B0C",
+  "notas": "Devoluciones: al reabrir una cuenta cobrada, lo que el cliente regresa vuelve al stock y la pantalla dice cuánto dinero regresarle. Botón nuevo Cancelar cuenta. El cajón ya no queda en negativo y el descuento se regresa completo. En Inventario: botón Merma, e Historial con cuánto había y cuánto quedó."
 }
