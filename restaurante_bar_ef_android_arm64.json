@@ -1,8 +1,8 @@
 {
   "programa": "restaurante_bar_ef_android_arm64",
-  "version": "1.0.61+61",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.61-61/RestauranteBarEF_1.0.61-61_arm64.apk",
-  "sha256": "04c1bd5338264558471274096eb6cb5fb3753f9be5c7adac88bfbd8800d9bd2a",
-  "firma": "7ECCC6BC67E18C51F2B46DD5220240862BEA3D7F9AEB0F87BF91DB537B208AA37A232209873BDFF923804A6B304C952D65919C7A7215E740F04693F6F044D000",
-  "notas": "En la tablet, el buscador de Productos ya no se mueve: solo los botones (categoria, producto, publicar, lista, libreria) deslizan aparte."
+  "version": "1.0.62+62",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/restaurante_bar_ef-android-v1.0.62-62/RestauranteBarEF_1.0.62-62_arm64.apk",
+  "sha256": "72ffcb7df7546735915ff511ce39f506bc52c6a1b5e1c697770fd4cbc52dfe7f",
+  "firma": "48149F6447658532655C4D34822466E334C559ECEBFF893C450F64092C3C9301693BC64E98C4F0943997F53D96EEAF080C2398983E255E7954B2CF8B6B01E809",
+  "notas": "Propinas: el reparto por áreas (cocina, barra, caja...) ahora se saca de la venta completa del mesero en el turno, haya tenido propina o no. En Caja > Propinas cada mesero tiene su botón Reparto para imprimir el ticket al final de su turno. Las áreas aceptan porcentajes como 1.25% y el recibo de propina dice bien el 10, 15 o 20%."
 }
