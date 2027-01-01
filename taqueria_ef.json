@@ -1,8 +1,8 @@
 {
   "programa": "taqueria_ef",
-  "version": "1.0.13+14",
-  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.13-14/TaqueriaEF_1.0.13-14.zip",
-  "sha256": "27cd1aa083a0333031c56d664524748125fadf5e3e5d0adf7a5e857161afe22c",
-  "firma": "8E4F7100345759A7D5EDB9842E6F5538D0597A0EF88865E5AE11061CCB5563A4B2EB68F2BA18CE651CB5A2A8ADD73B7EB091E144C889C21BAC93A5B78D466A0B",
-  "notas": "En la tablet, el buscador de Productos ya no se mueve: solo los botones (categoria, producto, publicar, lista, libreria) deslizan aparte."
+  "version": "1.0.14+15",
+  "archivo": "https://github.com/efprogramador-hub/ef-actualizaciones/releases/download/taqueria_ef-v1.0.14-15/TaqueriaEF_1.0.14-15.zip",
+  "sha256": "3d4b460a51586a6d854a2a51e70662ce2f98691af178fb3eb03156494ce9bf0d",
+  "firma": "16D711CA706846C57D9E96EF1F24452F64A5C67B0433439C9D783610547464371F9B5F897C24A10AA0FC2C04AAD622534D4A7BD0EA596FF9230F28F994642E09",
+  "notas": "Propinas: el reparto por áreas (cocina, barra, caja...) ahora se saca de la venta completa del mesero en el turno, haya tenido propina o no. En Caja > Propinas cada mesero tiene su botón Reparto para imprimir el ticket al final de su turno. Las áreas aceptan porcentajes como 1.25% y el recibo de propina dice bien el 10, 15 o 20%."
 }
